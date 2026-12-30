@@ -1,3 +1,6 @@
+Token Hand (tokeni.woff2) is a modified version of Gamja Flower: strokes thickened and rounded, spacing changed.
+Gamja Flower: Copyright (c) YoonDesign Inc. All Rights Reserved.
+Two symbols come from Jua:
 Copyright 2018 The Jua Project Authors
 
 This Font Software is licensed under the SIL Open Font License, Version 1.1.
