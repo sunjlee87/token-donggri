@@ -144,7 +144,7 @@ html{text-rendering:geometricPrecision;-webkit-font-smoothing:antialiased}
 #ticket span{font-size:14.5px}
 .tools{display:flex;gap:6px}
 .tools button{width:44px;height:44px;border-radius:50%;background:var(--paper);display:grid;place-items:center;box-shadow:0 4px 0 #0003}
-.tools button[aria-pressed=false]{opacity:.62}#snd.off{position:relative}#snd.off:after{content:'';position:absolute;width:26px;height:3px;border-radius:3px;background:#d9486a;transform:rotate(45deg)}#sndm{position:absolute;right:12px;top:62px;z-index:30;width:236px;padding:10px;border-radius:18px;background:var(--paper);box-shadow:0 8px 24px #0004;display:grid;gap:8px;pointer-events:auto}#sndm[hidden]{display:none}.sws{display:grid;gap:8px}.sw9{display:flex;align-items:center;justify-content:space-between;gap:10px;min-height:52px;padding:8px 10px 8px 14px;border-radius:14px;background:#e6ecf7;color:#22375e;text-align:left;font-size:17px}.sw9 b{font-weight:400}.sw9 small{display:block;font-size:13.5px;opacity:.75;margin-top:2px}.sw9 i{font-style:normal;font-size:14.5px;flex:none;padding:6px 11px;border-radius:99px;background:#8792a8;color:#fff}.sw9[aria-checked=true] i{background:#d9486a}
+.tools button[aria-pressed=false]{opacity:.62}#snd.off{position:relative}#snd.off:after{content:'';position:absolute;width:26px;height:3px;border-radius:3px;background:#d9486a;transform:rotate(45deg)}#sndm{position:absolute;right:12px;top:62px;z-index:30;width:236px;padding:10px;border-radius:18px;background:var(--paper);box-shadow:0 8px 24px #0004;display:grid;gap:8px;pointer-events:auto}#sndm[hidden]{display:none}.sws{display:grid;gap:8px}.sw9{display:flex;align-items:center;justify-content:space-between;gap:10px;min-height:52px;padding:8px 10px 8px 14px;border-radius:14px;background:#e6ecf7;color:#22375e;text-align:left;font-size:17px}.sw9 b{font-weight:400}.lt9{display:grid;gap:8px}.lt9 .sw9{width:100%}.sw9 small{display:block;font-size:13.5px;opacity:.75;margin-top:2px}.sw9 i{font-style:normal;font-size:14.5px;flex:none;padding:6px 11px;border-radius:99px;background:#8792a8;color:#fff}.sw9[aria-checked=true] i{background:#d9486a}
 #joy{position:absolute;right:12px;top:64px;background:var(--deep);color:#fff;border-radius:22px;padding:6px 12px;display:flex;gap:4px;align-items:center;box-shadow:0 4px 0 #0003}
 #joy b{font:400 17px var(--big);margin-left:5px}
 #joy i{width:9px;height:9px;border-radius:50%;background:#ffffff38}
@@ -293,7 +293,7 @@ return{rpc,open:t=>{if(t)tab=t;open()},get uid(){return s?.uid},get on(){return!
     <div id="sndm" hidden role="group" aria-label="소리 켜고 끄기"><button class="sw9 mBg" role="switch" aria-checked="true"><b>배경음</b><i>켜짐</i></button><button class="sw9 mFx" role="switch" aria-checked="true"><b>효과음<small>말소리 · 박수 · 피아노 · 기타</small></b><i>켜짐</i></button></div>
     <div id="joy" role="img" aria-label="행복"></div>
     <div id="gm"><button id="gDay" aria-label="별과 오늘의 할 일"><span class="e9" aria-hidden="true" style="background-position:27.273% 36.364%"></span><b id="stN">0</b></button><button data-l="상점" id="gShop"><span class="e9" aria-hidden="true" style="background-position:9.091% 54.545%"></span>상점</button><button data-l="친구" id="gFr" aria-label="친구"><span class="e9" aria-hidden="true" style="background-position:81.818% 90.909%"></span>친구</button><button data-l="사진" id="gPic"><span class="e9" aria-hidden="true" style="background-position:18.182% 54.545%"></span>사진</button><button data-l="티켓북" id="gTix"><span class="e9" aria-hidden="true" style="background-position:63.636% 0.000%"></span>티켓북</button><button data-l="나가기" id="gBy"><span class="e9" aria-hidden="true" style="background-position:45.455% 45.455%"></span>나가기</button></div>
-    <canvas id="arr" hidden aria-label="공연장 도착"></canvas><div id="sh9" hidden><div class="tt"><b id="shT"></b><span id="shC" role="status"></span><i><u id="shP"></u></i></div><div id="shL" hidden></div><div class="bb"><button id="shB">박수 치기</button><button id="shK">커튼콜로</button></div></div>
+    <canvas id="arr" hidden aria-label="공연장 도착"></canvas><div id="sh9" hidden><div class="tt"><b id="shT"></b><span id="shC" role="status"></span><i><u id="shP"></u></i></div><div id="shL" hidden></div><button id="shK" aria-label="공연 그만 보기">나가기</button></div>
     <div id="dc9" hidden><div class="dch"><b id="dcN">방 꾸미기</b><button id="dcU">되돌리기</button><button id="dcR">처음 자리로</button></div><p id="dcM" role="status"></p><div class="dcb"><button id="dcA"><span class="e9" aria-hidden="true" style="background-position:54.545% 54.545%"></span>왼쪽</button><button id="dcB"><span class="e9" aria-hidden="true" style="background-position:63.636% 54.545%"></span>오른쪽</button><button id="dcP"><span class="e9" aria-hidden="true" style="background-position:45.455% 54.545%"></span>넣어 두기</button></div><div id="dcL" class="dcl" aria-label="보관함"></div><div class="mub"><button id="dcS">상점 가기</button><button id="dcX">다 꾸몄어요</button></div></div>
     <div id="mu9" hidden><div class="rowx" id="muT"></div><div class="rowx" id="muL"></div><div class="mub"><button id="muC">지우기</button><button id="muX">완성!</button></div></div>
     <button id="hid" aria-pressed="false" aria-label="버튼 감추기"><span class="e9 e0" aria-hidden="true" style="background-position:27.273% 54.545%"></span><span class="e9 e1" aria-hidden="true" style="background-position:36.364% 54.545%"></span><span>감추기</span></button><button id="dcb9" aria-label="방 꾸미기" title="방 꾸미기"><span>방 꾸미기</span></button><div id="vs8" role="group" aria-label="친구 방" hidden><b></b><div><button data-v="hi">인사하기</button><button data-v="star">별 보내기</button><button data-v="home">집으로</button></div></div><div id="talk"><div id="bubble" role="status">막이 내리면, 우리끼리 쉬는 시간이야.</div><div id="choices"></div></div>
@@ -346,6 +346,7 @@ label{font-size:15px;display:block;margin:4px 0 3px}
   <h3>계정</h3><p class="note" id="acW"></p><button class="go2" id="acB">이어하기 코드 · 로그인</button>
   <h3>소리</h3><div class="sws"><button class="sw9 mBg" role="switch" aria-checked="true"><b>배경음</b><i>켜짐</i></button><button class="sw9 mFx" role="switch" aria-checked="true"><b>효과음<small>말소리 · 박수 · 피아노 · 기타</small></b><i>켜짐</i></button></div>
   <h3>처음 안내</h3><button class="quiet" id="tuS" type="button">집 구경 다시 하기</button> <button class="quiet" id="rdS" type="button">오는 길 다시 보기</button>
+  <h3>가볍게 하기</h3><p class="note">버벅일 때 쉬게 할 것을 골라요. 다시 누르면 돌아와요.</p><div class="sws lt9" id="ltS"></div>
   <h3>날씨</h3><button class="go2" id="wReal" aria-pressed="true">실제 서울 종로구 날씨 따라가기</button><p class="note" id="wSrc" role="status"></p><div class="seg" id="wSeg"></div>
   <h3>시간</h3><div class="seg" id="tSeg"></div>
   <h3>탁자 위 액자</h3><p class="note">좋아하는 사진을 골라 걸어 두세요.</p><input class="f" id="photo" type="file" accept="image/*" aria-label="액자에 걸 사진"><button class="quiet" id="noPhoto">사진 내리기</button><p class="note" id="pmsg" role="status"></p>
@@ -353,6 +354,7 @@ label{font-size:15px;display:block;margin:4px 0 3px}
   <p class="note">거리의 건물, 길, 공원, 성곽 자리: <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">© OpenStreetMap contributors</a> (ODbL). 층수와 겉모습은 새로 그린 것이고, 지도에 건물이 없는 곳은 길을 따라 채웠어요. 공연장 이름과 자리는 지금과 다를 수 있어요.</p>
   <p class="note">피아노 소리: Salamander Grand Piano V3, Alexander Holm (CC BY 3.0, 길이와 음량을 다듬음). 기타 소리: tonejs-instruments guitar-nylon (CC BY 3.0, 길이와 음량을 다듬음). 연주곡은 저작권 보호 기간이 끝난 곡이고, 배경음은 이 게임을 위해 새로 만든 멜로디예요.</p>
 </div></dialog>
+<dialog id="dLt"><div class="in" tabindex="-1" autofocus><div class="hd"><h2>조금 무거워졌어요</h2><button class="x" aria-label="닫기">×</button></div><p class="note">무엇을 쉬게 할까요? 고르면 바로 바뀌고, 설정에서 언제든 되돌릴 수 있어요.</p><div class="sws lt9" id="ltD"></div></div></dialog>
 <dialog id="dAcc"><div class="in" tabindex="-1" autofocus><div class="hd"><h2 id="acH">계정</h2><button class="x" id="acX" aria-label="닫기">×</button></div><div id="acR"></div></div></dialog>
 <dialog id="dTaro"><div class="in" tabindex="-1" autofocus><div class="hd"><h2 id="tT">오늘의 한 장</h2><button class="x" aria-label="닫기">×</button></div><div id="taro"></div></div></dialog>
 <dialog id="dEmo"><div class="in" tabindex="-1" autofocus><div class="hd"><h2>표정 놀이</h2><button class="x" aria-label="닫기">×</button></div><p class="note">고르면 토큰이와 동그리가 12초 동안 그 표정을 지어요. 그때 사진 찍기를 누르면 표정 그대로 찍혀요.</p><div id="ml"></div></div></dialog><dialog id="dDye"><div class="in" tabindex="-1" autofocus><div class="hd"><h2>머리 색</h2><button class="x" aria-label="닫기">×</button></div><div id="yl"></div></div></dialog><dialog id="dHair"><div class="in" tabindex="-1" autofocus><div class="hd"><h2>머리 모양</h2><button class="x" aria-label="닫기">×</button></div><div id="hl"></div></div></dialog><dialog id="dEat"><div class="in" tabindex="-1" autofocus><div class="hd"><h2>오늘의 메뉴</h2><button class="x" aria-label="닫기">×</button></div><div id="fl"></div></div></dialog><input id="aud" type="file" accept="audio/*" hidden>
@@ -362,7 +364,7 @@ label{font-size:15px;display:block;margin:4px 0 3px}
 #gm{position:absolute;right:12px;top:162px;display:grid;gap:7px;justify-items:end}#gm button{position:relative;display:grid;justify-items:center;align-content:center;gap:0;width:50px;height:50px;padding:0;border-radius:16px;background:var(--paper);box-shadow:0 4px 0 #0003;font-size:13px;line-height:1.15}#gm .i{width:22px;height:22px}#gm .sta{width:23px;height:23px;vertical-align:0}#gm b{font:400 15px/1.1 var(--big)}body.s1 #acts{grid-template-columns:repeat(3,minmax(0,1fr))}#gm .dot::after{content:'';position:absolute;right:1px;top:0;width:12px;height:12px;border-radius:50%;background:#e2475b;border:2px solid #fff}#strt:not([hidden])~#gm,#info:not([hidden])~#gm,html.tl #gm{display:none}
 .fly{position:absolute;left:50%;top:34%;transform:translateX(-50%);font:400 24px var(--big);color:#fff3c4;text-shadow:0 0 5px #7a3f2a,0 2px 0 #7a3f2a,2px 0 0 #7a3f2a,-2px 0 0 #7a3f2a;pointer-events:none;animation:fly 1.700s ease-out both;white-space:nowrap;z-index:5}@keyframes fly{0%{opacity:0;transform:translate(-50%,18px) scale(.7)}18%{opacity:1;transform:translate(-50%,0) scale(1.120)}100%{opacity:0;transform:translate(-50%,-80px) scale(1)}}
 html.on #dock,html.on #side,html.on #top,html.on #gm,html.on #joy,html.on #choices,html.on #strt{display:none!important}
-#sh9{position:absolute;inset:0;pointer-events:none;color:#fff;text-align:center;word-break:keep-all}#sh9 .tt{padding:max(20px,env(safe-area-inset-top,0px)) 18px 30px;background:linear-gradient(#1a0a16f5,#1a0a16ee 74%,#1a0a1600);display:grid;gap:4px;justify-items:center}#shT{font:400 27px/1.2 var(--big);color:#ffe3a0}#shC{font-size:17px;line-height:1.42;max-width:560px;min-height:2.84em;text-wrap:balance}html.hsh9 #bubble,html.hsh9 #shB{visibility:hidden!important;opacity:0!important;pointer-events:none}html.hsh9 #shB{display:none}#shL{position:absolute;left:0;top:0;width:max-content;max-width:min(74vw,320px);background:#fffdf6;color:#3a2430;border:3px solid #4a2f2c;border-radius:20px;padding:8px 15px 10px;font-size:17px;line-height:1.35;text-wrap:balance}#shL[hidden]{display:none}#shL b{display:block;font:400 15px/1.3 var(--big);color:#c2334f}#shL[data-w=B] b{color:#2f6a9c}#shL:after{content:'';position:absolute;left:calc(50% + var(--t,0px) - 8px);bottom:-10px;width:14px;height:14px;background:#fffdf6;border:solid #4a2f2c;border-width:0 3px 3px 0;transform:rotate(45deg)}#sh9 .tt i{width:150px;height:5px;border-radius:3px;background:#ffffff38;overflow:hidden;margin-top:6px}#shP{display:block;height:100%;width:0;background:#ffd35c}#sh9 .bb{position:absolute;left:0;right:0;bottom:max(18px,env(safe-area-inset-bottom,0px));display:flex;justify-content:center;gap:9px}#sh9 button{pointer-events:auto;min-height:48px;padding:8px 22px;border-radius:24px;background:#fff3d8;color:#5d1026;font-size:17px;box-shadow:0 4px 0 #0005}#sh9 #shK{background:#ffffff2e;color:#fff}html.on #talk{bottom:84px}
+#sh9{position:absolute;inset:0;pointer-events:none;color:#fff;text-align:center;word-break:keep-all}#sh9 .tt{padding:max(20px,env(safe-area-inset-top,0px)) 18px 30px;background:linear-gradient(#1a0a16f5,#1a0a16ee 74%,#1a0a1600);display:grid;gap:4px;justify-items:center}#shT{font:400 27px/1.2 var(--big);color:#ffe3a0}#shC{font-size:17px;line-height:1.42;max-width:560px;min-height:2.84em;text-wrap:balance}html.hsh9 #bubble,html.hsh9 #shB{visibility:hidden!important;opacity:0!important;pointer-events:none}html.hsh9 .fly{display:none}#shL{position:absolute;left:0;top:0;width:max-content;max-width:min(74vw,320px);background:#fffdf6;color:#3a2430;border:3px solid #4a2f2c;border-radius:20px;padding:8px 15px 10px;font-size:17px;line-height:1.35;text-wrap:balance}#shL[hidden]{display:none}#shL b{display:block;font:400 15px/1.3 var(--big);color:#c2334f}#shL[data-w=B] b{color:#2f6a9c}#shL:after{content:'';position:absolute;left:calc(50% + var(--t,0px) - 8px);bottom:-10px;width:14px;height:14px;background:#fffdf6;border:solid #4a2f2c;border-width:0 3px 3px 0;transform:rotate(45deg)}#sh9 .tt i{width:150px;height:5px;border-radius:3px;background:#ffffff38;overflow:hidden;margin-top:6px}#shP{display:block;height:100%;width:0;background:#ffd35c}#sh9 .bb{position:absolute;left:0;right:0;bottom:max(18px,env(safe-area-inset-bottom,0px));display:flex;justify-content:center;gap:9px}#sh9 button{pointer-events:auto;min-height:48px;padding:8px 22px;border-radius:24px;background:#fff3d8;color:#5d1026;font-size:17px;box-shadow:0 4px 0 #0005}#sh9 #shK{position:absolute;right:14px;bottom:max(16px,env(safe-area-inset-bottom,0px));min-height:44px;padding:6px 18px;background:#ffffff24;color:#ffe9d0;box-shadow:none;font-size:17px}html.on #talk{bottom:84px}
 #mu9{position:absolute;inset:auto 0 0;background:#fff4f1;border-radius:24px 24px 0 0;padding:12px 0 max(12px,env(safe-area-inset-bottom,0px));box-shadow:0 -6px 20px #0003;color:#5a1f2c}.rowx{display:flex;gap:7px;overflow-x:auto;padding:0 14px 9px;scrollbar-width:none}.rowx::-webkit-scrollbar{display:none}.rowx button{flex:none;min-height:44px;padding:6px 14px;border-radius:22px;background:#fbdcd6;font-size:16px}#muT .dn::after{content:' ✓';color:#d9364f}#muT [aria-pressed=true]{background:#d9486a;color:#fff}#muT [aria-pressed=true].dn::after{color:#fff}#muL button{display:grid;justify-items:center;gap:5px;width:78px;padding:9px 4px;border-radius:17px;background:#fff;font-size:14px;line-height:1.2;word-break:keep-all;align-content:start;min-height:88px}#muL i{width:40px;height:40px;border-radius:50%;box-shadow:inset 0 0 0 2px #0000001a}#muL .pre{width:auto;min-height:60px;align-content:center;padding:8px 18px;font-size:17px}#muL [aria-pressed=true]{box-shadow:0 0 0 3px #d9486a inset}.mub{display:flex;gap:8px;padding:0 14px}.mub button{flex:1;min-height:48px;border-radius:16px;background:#fbdcd6;font-size:17px}.mub #muX{flex:2;background:#d9486a;color:#fff}html.on:has(#mu9:not([hidden])) #talk{inset:18px 12px auto}
 @media(min-width:900px){html.on #app{grid-template:minmax(0,1fr)/minmax(0,1fr)}#mu9{left:50%;right:auto;width:560px;margin-left:-280px;border-radius:24px;bottom:18px}}
 .att{display:grid;grid-template-columns:repeat(4,1fr);gap:7px}.att div{display:grid;justify-items:center;gap:3px;padding:9px 3px;border-radius:14px;background:var(--soft);line-height:1.2}.att div:last-child{grid-column:span 2}.att .sta{width:28px;height:28px}.att b{font:400 16px var(--big)}.att small{font-size:14px}.att .got{opacity:.45}.att .now{box-shadow:0 0 0 3px var(--hot) inset;background:#fff6d8;color:#5d1026}
@@ -1329,7 +1331,7 @@ function setPhoto(){if(!R3)return;const u=L.vs?'':S.photo;if(!u){frame3.pic.mate
 
 /* 캔버스를 실제 화면 픽셀에 딱 맞춘다: PC는 정확히 두 배로 그려 줄이고, 휴대폰은 한 점에 한 점 */
 function size3(w,h){cam.aspect=w/h;cam.fov=40;cam.updateProjectionMatrix();const D=devicePixelRatio||1,W=Math.floor(w*D+.01),H=Math.floor(h*D+.01),c=R3.domElement;R3.setSize((W+.02)/D,(H+.02)/D,false);c.style.width=W/D+'px';c.style.height=H/D+'px';aim()}
-const PRS=()=>{const D=devicePixelRatio||1;return innerWidth>=900?(D<1.7?[D*2,D]:[D,D*.75]):[D,D*.75]};
+const PRS=()=>{const D=devicePixelRatio||1;if(S.lt?.p)return[Math.max(1,D*.66),Math.max(1,D*.55)];return innerWidth>=900?(D<1.7?[D*2,D]:[D,D*.75]):[D,D*.75]};
 function init3(){if(!T)return false;try{R3=new T.WebGLRenderer({antialias:L.aa9=(()=>{const q=/[?&]aa=([01])/.exec(location.search);if(q)return q[1]==='1';if(innerWidth<900||devicePixelRatio>=1.7)return true;try{const c=document.createElement('canvas').getContext('webgl'),x=c.getExtension('WEBGL_debug_renderer_info'),n=x?c.getParameter(x.UNMASKED_RENDERER_WEBGL):'';c.getExtension('WEBGL_lose_context')?.loseContext();return!/intel|basic render/i.test(n)}catch{return false}})(),preserveDrawingBuffer:false})}catch{return false}
  L.pc9=matchMedia('(min-width:900px)').matches;L.pr=PRS()[0];{const q=+new URLSearchParams(location.search).get('pr');if(q>.5&&q<4){L.pr=q;L.prf=1}}R3.setPixelRatio(L.pr);R3.shadowMap.enabled=true;R3.shadowMap.autoUpdate=false;R3.shadowMap.type=T.PCFSoftShadowMap;scene3=new T.Scene;cam=new T.PerspectiveCamera(40,1,.4,420);
  L.glow=new T.SpriteMaterial({map:tex(64,64,c=>{const g=c.createRadialGradient(32,32,0,32,32,32);g.addColorStop(0,'rgba(255,225,150,.75)');g.addColorStop(1,'rgba(255,205,110,0)');c.fillStyle=g;c.fillRect(0,0,64,64)}),depthWrite:false,blending:T.AdditiveBlending});
@@ -1394,8 +1396,8 @@ function rend9(ms){if(L.ride&&rfix9(ms))return;const R=LY9,sm=R3.shadowMap;R.no?
 const p9v=window.THREE?new THREE.Vector3:0;
 /* 이 기기가 버거워하면 움직일 때만 살짝 가볍게 */
 function pace9(g){const R=LY9;if(L.prf)return;const k=R.mo?'fm':'fs';R[k]=(R[k]||16)*.92+g*.08;R[k+'n']=(R[k+'n']||0)+1;const D=devicePixelRatio||1;
- if(R.mo&&R.fmn>25){const T0=L.pc9?26:42;if(R.fm>T0){if(!R.sl)R.sl=L.pc9?Math.min(1.25,L.pr/D):.8;else if(R.sl>(L.pc9?.8:.6))R.sl=Math.max(L.pc9?.8:.6,R.sl*.8);else R.fmn=-1e9;if(R.fmn>0)R.fmn=0;R.fm=16}}
- if(!R.mo&&R.fsn>90&&R.fs>(L.pc9?34:50)&&L.pr>PRS()[1]+.01){L.pr=PRS()[1];R.fsn=0;R.fs=16;R3.setPixelRatio(L.pr);const r=$('scene').getBoundingClientRect();size3(r.width,r.height)}}
+ if(R.mo&&R.fmn>25){const T0=L.pc9?26:42;if(R.fm>T0){if(!R.sl)R.sl=L.pc9?Math.min(1.25,L.pr/D):.8;else if(R.sl>(L.pc9?.8:.6))R.sl=Math.max(L.pc9?.8:.6,R.sl*.8);else{R.fmn=-1e9;hvy9()}if(R.fmn>0)R.fmn=0;R.fm=16}}
+ if(!R.mo&&R.fsn>90&&R.fs>(L.pc9?34:50)&&L.pr>PRS()[1]+.01){L.pr=PRS()[1];R.fsn=0;R.fs=16;R3.setPixelRatio(L.pr);const r=$('scene').getBoundingClientRect();size3(r.width,r.height)}else if(!R.mo&&R.fsn>240&&R.fs>70){R.fsn=0;hvy9()}}
 
 function draw3(ms){if(!R3)return;const s=still?1.300:ms/1000,e=still?.9:(ms-t0)/1000,P=cur.pose,sl=P==='sleep',ease=Math.min(1,e*3),q=who;
  const dt=Math.min(.25,Math.max(0,(ms-(L.ms??ms))/1000));L.ms=ms;if(!L.shot&&!L.ride)step6(dt);if(spin&&!PV()&&!FT())ct.az+=.006;if(!PV()&&!FT())tgt();const E=still?1:1-Math.exp(-Math.max(dt,.004)*8.300);for(const k in ct){cs[k]+=(ct[k]-cs[k])*E;if(Math.abs(ct[k]-cs[k])<(k==='az'||k==='el'?3e-4:3e-3))cs[k]=ct[k]}const ce=Math.cos(cs.el),X=Math.sin(cs.az),Z=Math.cos(cs.az);cam.position.set(cs.x+X*ce*cs.d,cs.y+Math.sin(cs.el)*cs.d,cs.z+Z*ce*cs.d);cam.lookAt(cs.x,cs.y,cs.z);if(L.ride)rcam9(ms);L.sun.position.set(cs.x-5*Z+10*X,11,cs.z+10*Z+5*X);L.sun.target.position.set(cs.x,0,cs.z);L.spot.position.set(me.x+X*4,9,me.z+Z*4);L.spot.target.position.set(me.x,.6,me.z);L.cur.scale.x+=((L.cu?1:.24)-L.cur.scale.x)*Math.min(1,dt*7+(still?1:0));clothStep(dt,s);
@@ -1949,10 +1951,11 @@ tube:['동네책방 TV','M4 5h16v11H4zM9 20h6M12 16v4M10.500 8v5l4-2.500z','',''
 ACT.deco=['방 꾸미기','M4 11.500V8a3 3 0 0 1 3-3h10a3 3 0 0 1 3 3v3.500M3 12.500a2 2 0 0 1 4 0V15h10v-2.500a2 2 0 0 1 4 0V19H3zM6 19v2M18 19v2','','',6,'방을 꾸미고','방을 꾸몄다'];ACT.tarot[0]='오늘의 한 장';ACT.listen[0]='창밖 보기';ACT.listen[5]='창밖을 구경하고';ACT.listen[6]='창밖을 구경했다';ACT.dress[0]='피팅룸';ACT.makeup[0]='메이크업';ACT.cut[0]='헤어 스타일';ACT.massage[0]='두피 마사지';ACT.wash[0]='머리 감기';ACT.brush[0]='머리 빗기';
 Object.assign(ACT.brush,{2:'',3:''});Object.assign(ACT.massage,{2:'',3:''});Object.assign(ACT.wash,{2:'',3:'foam'});Object.assign(ACT.dry,{2:'',3:''});ACT.makeup[2]=ACT.makeup[3]='';
 /* 별: 함께한 일마다 쌓인다. 행복할수록 더 많이 */
-let gT=0;const gsave=()=>{S.ga=Date.now();save();clearTimeout(gT);gT=setTimeout(gpush,2500)},GK=['gc','star','own','eq','att','tix','mc','md','alb','mu','ga','fp','name','nmok','hs','hc','fit','rb','ho','hn','gm','kh','jx','tu'],BQ9=()=>JSON.parse(JSON.stringify({eq:(L.vs||S).eq||{},fp:(L.vs||S).fp||{},hs:S.hs,hc:S.hc,fit:S.fit,rb:!!S.rb,ho:!!S.ho,hn:!!S.hn}));/* 갈림길에서 합치기: 이 기기에서 바꾼 것만 내 것, 나머지는 다른 기기 것 */function mg9(g,q,nw){if(g.gc){const c={...g.gc};for(const k in S.gc||{})c[k]=Math.max(c[k]||0,S.gc[k]);S.gc=c}if(g.tu>0&&!(S.tu>=g.tu))S.tu=g.tu;const J=v=>JSON.stringify(v??null);for(const k of['hs','hc','fit','rb','ho','hn'])if(g[k]!=null&&(q?J(S[k])===J(q[k]):nw))S[k]=g[k];for(const n of['eq','fp']){const a=S[n]||{},t=g[n]||{},o=q?.[n],r={};for(const k of new Set([...Object.keys(t),...Object.keys(a)])){const v=(o?J(a[k])!==J(o[k]):!nw)?a[k]:t[k];if(v!=null)r[k]=v}S[n]=r}{const a=S.gm,t=g.gm;if(t?.b){const b={...t.b};for(const k in a?.b||{})b[k]=Math.max(b[k]||0,a.b[k]);const da=a?.d||'',dt=t.d||'',c={...(dt>=da?t.c:{})};if(da>=dt)for(const k in a?.c||{})c[k]=Math.max(c[k]||0,a.c[k]);S.gm={b,d:da>dt?da:dt,c}}{const a=S.jx,t=g.jx;if(t?.d&&(!a?.d||t.d>a.d||t.d===a.d&&t.n>a.n))S.jx=t}}}
+let gT=0;const gsave=()=>{S.ga=Date.now();save();clearTimeout(gT);gT=setTimeout(gpush,2500)},GK=['nb','gc','star','own','eq','att','tix','mc','md','alb','mu','ga','fp','name','nmok','hs','hc','fit','rb','ho','hn','gm','kh','jx','tu'],BQ9=()=>JSON.parse(JSON.stringify({eq:(L.vs||S).eq||{},fp:(L.vs||S).fp||{},hs:S.hs,hc:S.hc,fit:S.fit,rb:!!S.rb,ho:!!S.ho,hn:!!S.hn}));/* 갈림길에서 합치기: 이 기기에서 바꾼 것만 내 것, 나머지는 다른 기기 것 */function mg9(g,q,nw){if(g.gc){const c={...g.gc};for(const k in S.gc||{})c[k]=Math.max(c[k]||0,S.gc[k]);S.gc=c}if(g.tu>0&&!(S.tu>=g.tu))S.tu=g.tu;const J=v=>JSON.stringify(v??null);for(const k of['hs','hc','fit','rb','ho','hn'])if(g[k]!=null&&(q?J(S[k])===J(q[k]):nw))S[k]=g[k];for(const n of['eq','fp']){const a=S[n]||{},t=g[n]||{},o=q?.[n],r={};for(const k of new Set([...Object.keys(t),...Object.keys(a)])){const v=(o?J(a[k])!==J(o[k]):!nw)?a[k]:t[k];if(v!=null)r[k]=v}S[n]=r}{const a=S.gm,t=g.gm;if(t?.b){const b={...t.b};for(const k in a?.b||{})b[k]=Math.max(b[k]||0,a.b[k]);const da=a?.d||'',dt=t.d||'',c={...(dt>=da?t.c:{})};if(da>=dt)for(const k in a?.c||{})c[k]=Math.max(c[k]||0,a.c[k]);S.gm={b,d:da>dt?da:dt,c}}{const a=S.jx,t=g.jx;if(t?.d&&(!a?.d||t.d>a.d||t.d===a.d&&t.n>a.n))S.jx=t}}}
 const gpush=()=>{if(!col||!S.ga)return;const g={};for(const k of GK)g[k]=(k==='eq'||k==='fp')&&L.vs?L.vs[k]:S[k];const n9={at:S.ga,star:S.star,q:BQ9()};S.sb=n9;save();return col.doc('game').set({kind:'game',at:n9.at,g:JSON.stringify(g)}).then(()=>{S.sc=n9;save()},()=>{S.sb=S.sc||null;save()})};window.GP9=()=>{clearTimeout(gT);return gpush()};
 /* 다른 기기에서 모은 별과 산 물건을 이어받는다. 양쪽에서 놀았으면 합친다 */
-function gpull(d){if(L.vs){L.vs.d=d;return}if(!d){gpush();return}const b=S.sb;if(b&&d.at===b.at){if(S.ga>d.at)gpush();return}try{const g=JSON.parse(d.g),mine=(S.ga||0)>(b?.at||0),nw9=d.at>(S.ga||0);if(L.nmx&&g.nmok){S.name=g.name||'';S.nmok=1;S.tu=g.tu>0?g.tu:1;setTimeout(()=>L.nmx?.(),0)}if(mine){const st=(+g.star||0)+Math.max(-1e6,S.star-(b?.star??20)),own=[...new Set([...(g.own||[]),...S.own])],key=x=>JSON.stringify(x),al=new Map([...(g.alb||[]),...S.alb].map(x=>[key(x),x])),att=(g.att?.n||0)>=S.att.n?{n:g.att.n,d:g.att.d>S.att.d?g.att.d:S.att.d}:S.att;Object.assign(S,{star:Math.max(0,st),own,alb:[...al.values()],att,tix:Math.max(S.tix||0,g.tix||0),ga:Date.now()});L.lk9=null;mg9(g,b?.q,nw9);gpush()}else{for(const k of GK)if(g[k]!=null)S[k]=g[k];L.lk9=null;S.sb=S.sc={at:d.at,star:S.star,q:BQ9()};save()}L.lk9=lk9();look10();skin10();hud();who.fk=null;paint()}catch(e){console.error(e)}}
+function gpull(d){if(L.vs){L.vs.d=d;return}if(!d){gpush();return}const b=S.sb;if(b&&d.at===b.at){if(S.ga>d.at)gpush();return}try{const g=nbk9(JSON.parse(d.g)),mine=(S.ga||0)>(b?.at||0),nw9=d.at>(S.ga||0);if(L.nmx&&g.nmok){S.name=g.name||'';S.nmok=1;S.tu=g.tu>0?g.tu:1;setTimeout(()=>L.nmx?.(),0)}if(mine){const st=(+g.star||0)+Math.max(-1e6,S.star-(b?.star??20)),own=[...new Set([...(g.own||[]),...S.own])],key=x=>JSON.stringify(x),al=new Map([...(g.alb||[]),...S.alb].map(x=>[key(x),x])),att=(g.att?.n||0)>=S.att.n?{n:g.att.n,d:g.att.d>S.att.d?g.att.d:S.att.d}:S.att;Object.assign(S,{star:Math.max(0,st),own,alb:[...al.values()],att,tix:Math.max(S.tix||0,g.tix||0),ga:Date.now()});L.lk9=null;mg9(g,b?.q,nw9);gpush()}else{for(const k of GK)if(g[k]!=null)S[k]=g[k];L.lk9=null;S.sb=S.sc={at:d.at,star:S.star,q:BQ9()};save()}L.lk9=lk9();look10();skin10();hud();who.fk=null;paint()}catch(e){console.error(e)}}
+const nbk9=o=>{if(o.nb)return o;let c=0;for(const i of new Set(o.own||[]))c+=SHOP.find(x=>x[0]===i)?.[4]||0;c+=(o.alb||[]).length*60;o.star=(+o.star||0)+c;o.nb=1;return o};
 const mul9=()=>S.joy>=80?2:S.joy>=60?1.500:1;
 function earn(n,why){n=Math.round(n);if(!n)return;S.star=Math.max(0,(S.star||0)+n);gsave();hud();if(n>0){const b=el('span','fly',' +'+n+(why?' '+why:''));b.insertAdjacentHTML('afterbegin',stp);$('stage').append(b);setTimeout(()=>b.remove(),1700)}}
 const star9=(k,rep)=>earn([3,2,1][rep]*mul9()||0);
@@ -1962,11 +1965,11 @@ const mis=()=>{const d=iso();if(S.md!==d){S.md=d;S.mc=[]}let h=0;for(const c of 
 const ATT=[10,15,20,25,30,40,60],attOn=()=>S.att.d!==iso();
 function hud10(){if(!$('stN'))return;$('stN').textContent=(S.star||0).toLocaleString();$('gDay').classList.toggle('dot',attOn()||mis().some(m=>m.ok&&!m.got))}
 function openDay(){newDay();const r=$('dayB'),n=S.att.n||0,on=attOn(),c=on?n%7:(n-1)%7;r.replaceChildren();
- r.append(el('h3','',on?'오늘의 선물이 도착했어요':'내일 또 선물이 와요'));const w=el('div','att');ATT.forEach((v,i)=>{const d=el('div',i<c||i===c&&!on?'got':i===c?'now':'');d.append(el('small','',i+1+'일째'));d.insertAdjacentHTML('beforeend',i===6?thTix:stp);d.append(el('b','',i===6?'60 + 초대권':'+'+v));w.append(d)});r.append(w);
- if(on)r.append(btn('선물 받기','go2',()=>{S.att={n:n+1,d:iso()};if(c===6)S.tix=(S.tix||0)+1;earn(ATT[c]);[523,659,784,1047].forEach((f,i)=>tone(f,i*.1,.5,.12));openDay()}));
+ r.append(el('h3','',on?'오늘의 선물이 도착했어요':'내일 또 선물이 와요'));const w=el('div','att');ATT.forEach((v,i)=>{const d=el('div',i<c||i===c&&!on?'got':i===c?'now':'');d.append(el('small','',i+1+'일째'));d.insertAdjacentHTML('beforeend',stp);d.append(el('b','','+'+v));w.append(d)});r.append(w);
+ if(on)r.append(btn('선물 받기','go2',()=>{S.att={n:n+1,d:iso()};earn(ATT[c]);[523,659,784,1047].forEach((f,i)=>tone(f,i*.1,.5,.12));openDay()}));
  else r.append(el('p','note','빠진 날이 있어도 처음으로 돌아가지 않아요. 온 날만 차곡차곡 세요.'));
  r.append(el('h3','','오늘의 할 일'));const m=mis(),l=el('div','mis');for(const x of m){const b=el('div','');b.append(el('span','',x.t),el('i','',x.got?'받았어요':x.n+' / '+x.g));if(x.ok&&!x.got)b.append(btn('★ 10 받기','',()=>{S.mc.push(x.k);earn(10);if(mis().every(y=>y.got)&&!S.mc.includes('all')){S.mc.push('all');setTimeout(()=>earn(15,'모두 완료'),500)}tone(784,0,.3);tone(1047,.1,.5);openDay()}));else if(!x.ok)b.append(btn('하러 가기','',()=>{$('dDay').close();act(x.k)}));l.append(b)}r.append(l);
- r.append(el('p','note','함께 노는 일마다 별이 모여요. 행복이 60을 넘으면 1.5배, 80을 넘으면 2배예요. 별 60개면 공연을 보러 가요.'));if(!$('dDay').open)$('dDay').showModal();hud10()}
+ r.append(el('p','note','함께 노는 일마다 별이 모여요. 행복이 60을 넘으면 1.5배, 80을 넘으면 2배예요. 별은 모으기만 하고, 물건을 데려오거나 공연을 봐도 줄지 않아요.'));if(!$('dDay').open)$('dDay').showModal();hud10()}
 const ic9=(f,n)=>(...a)=>{const b=f(...a);b.insertAdjacentHTML('afterbegin',e9(n));return b};
 const thTix=e9('admission-tickets');
 /* ── 토로 상점: 물건은 모두 이 게임을 위해 새로 그린 것 ── */
@@ -1999,6 +2002,7 @@ const SHOP=[
 ['b0','wall','blk','이불 · 분홍 별',50,'폭신폭신.',['#eea7b6','#f4bcc8','#fff6ee','#c9708a']],['b1','wall','blk','이불 · 초록 숲',50,'나무 냄새가 나요.',['#7fae86','#90bd96','#fff0b0','#f0d2ae']],['b2','wall','blk','이불 · 밤하늘',60,'덮으면 우주.',['#3f4a86','#4a5698','#ffe08a','#c9a4e0']],['b3','wall','blk','이불 · 크림',50,'갓 구운 식빵처럼.',['#f3e2c4','#faefd9','#e79a4e','#f0b98c']],['b4','wall','blk','이불 · 라벤더',50,'잠이 솔솔 와요.',['#b9a3dc','#c8b5e6','#fff3c4','#f3b9c4']],
 ['m0','music','bg','달빛 산책',80,'느릿느릿 걷는 밤의 배경 음악.','moon'],['m1','music','bg','비 오는 대학로',80,'통통, 우산 위 빗방울 같은 배경 음악.','rain']];
 const SHC=[['dong','동그리'],['token','토큰이'],['room','가구'],['wall','벽지·러그'],['music','음악']],SI=Object.fromEntries(SHOP.map(i=>[i[0],i]));
+if(!S.nb){const a9=S.star||0;nbk9(S);const d9=S.star-a9;for(const b of new Set([S.sb,S.sc]))if(b?.star!=null)b.star+=d9;save()}
 let shC='dong',shI=null,shF='all';
 const swt=(c,n)=>{const e=el('span','swt');e.innerHTML=c.map(x=>`<i style="background:${x}"></i>`).join('')+(n?'<b>♪</b>':'');return e};
 const shPic=(b,i)=>typeof i[6]==='function'?pict(b,'shop'+i[0],s=>{const g=G(s),K=['blk','cl','cv','cb9','pw'].map(k=>[k,L[k]]),f3=frame3;i[6](g);if(ACG[i[2]])fin8(g);for(const[k,v]of K)L[k]=v;frame3=f3;fit9(g,s,.3);return()=>{g.traverse(e=>{if(e.isMesh)e.geometry.dispose()});s.remove(g)}}):(b.prepend(swt(Array.isArray(i[6])?i[6]:i[6]==='moon'?['#3f4a86','#ffe08a']:['#6fa3d8','#dcebf8'],!Array.isArray(i[6]))),b.classList.add('pb'),b);
@@ -2007,8 +2011,8 @@ function*ownS8(a,l){const h=i=>S.own.includes(i[0]),n=a.filter(i=>!h(i)),o=a.fil
 function openShop(){const r=$('shB2');r.replaceChildren();const t=el('div','seg');for(const[k,l]of SHC){const b=ic9(btn,{dong:'dong',token:'tok',room:'chair',wall:'framed-picture',music:'musical-notes'}[k])(l,'',()=>{shC=k;shI=null;openShop()});b.setAttribute('aria-pressed',k===shC);t.append(b)}const h=el('p','mine');h.innerHTML=stp;h.append(' 내 별 '+(S.star||0).toLocaleString());r.append(h,t);
  if(shC==='room'){const w=el('div','dcs');for(const[k,n]of FC9){const b=ic9(btn,{all:'house-with-garden',sit:'chair',keep:'package',play:'teddy-bear',lamp:'light-bulb',nature:'potted-plant'}[k])(n,'',()=>{shF=k;shI=null;openShop()});b.setAttribute('aria-pressed',k===shF);w.append(b)}r.append(w)}
  if(!$('dShop').open)for(const k in cq9)delete cq9[k];if(shC==='wall'){cds9(r);if(!$('dShop').open){$('dShop').showModal();$('dShop').scrollTop=0}return}
- const l=el('div','shl');for(const i of ownS8(SHOP.filter(i=>i[1]===shC&&(shC!=='room'||shF==='all'||i[8]===shF)),l)){const b=btn(i[3],'',()=>{shI=i[0];openShop()});shPic(b,i);const own=S.own.includes(i[0]),p=el('small','');if(own)p.textContent=onI(i)?shC==='room'?'놓여 있어요':'쓰는 중':'가지고 있어요';else{p.innerHTML=stp;p.append(i[4])}b.append(p);if(own&&onI(i))b.classList.add('on');b.setAttribute('aria-pressed',shI===i[0]);l.append(b)}r.append(l);
- const i=SI[shI];if(i&&i[1]===shC){const f=el('div','buy'),own=S.own.includes(i[0]);f.append(el('b','',i[3]),el('p','',i[5]));if(own&&onI(i)&&shC==='room')f.append(btn('자리 옮기기','go2',()=>deco9(i[0])));f.append(own?btn(shC==='room'?onI(i)?'넣어 두기':'방에 놓기':onI(i)?'빼기':'쓰기',shC==='room'&&onI(i)?'quiet':'go2',()=>{if(onI(i)){S.eq[i[2]]=''}else S.eq[i[2]]=i[0];gsave();look10();room9(i);tone(660,0,.3);openShop()}):btn((S.star||0)>=i[4]?'별 '+i[4]+'개로 사기':'별 '+(i[4]-(S.star||0))+'개가 더 필요해요','go2',()=>{if((S.star||0)<i[4]){tone(220,0,.3);return}S.star-=i[4];S.own.push(i[0]);S.eq[i[2]]=i[0];gsave();hud();look10();[659,784,988,1319].forEach((f,j)=>tone(f,j*.08,.4,.12));say(i[1]==='dong'?'동:이거 진짜 내 거야? 데굴데굴 자랑하고 올게!':pick(['와, 우리 방에 새 식구가 생겼다!','골라 줘서 고마워. 마음에 쏙 들어!','동:반짝반짝 새 물건 냄새!']));room9(i);openShop()}));r.append(f)}
+ const l=el('div','shl');for(const i of ownS8(SHOP.filter(i=>i[1]===shC&&(shC!=='room'||shF==='all'||i[8]===shF)),l)){const b=btn(i[3],'',()=>{shI=i[0];openShop()});shPic(b,i);const own=S.own.includes(i[0]),p=el('small','');if(own)p.textContent=onI(i)?shC==='room'?'놓여 있어요':'쓰는 중':'가지고 있어요';else{p.innerHTML=stp;p.append((S.star||0)>=i[4]?'데려오기':i[4]+' 모으면')}b.append(p);if(own&&onI(i))b.classList.add('on');b.setAttribute('aria-pressed',shI===i[0]);l.append(b)}r.append(l);
+ const i=SI[shI];if(i&&i[1]===shC){const f=el('div','buy'),own=S.own.includes(i[0]);f.append(el('b','',i[3]),el('p','',i[5]));if(own&&onI(i)&&shC==='room')f.append(btn('자리 옮기기','go2',()=>deco9(i[0])));f.append(own?btn(shC==='room'?onI(i)?'넣어 두기':'방에 놓기':onI(i)?'빼기':'쓰기',shC==='room'&&onI(i)?'quiet':'go2',()=>{if(onI(i)){S.eq[i[2]]=''}else S.eq[i[2]]=i[0];gsave();look10();room9(i);tone(660,0,.3);openShop()}):btn((S.star||0)>=i[4]?'데려오기':'별 '+(i[4]-(S.star||0))+'개 더 모으면 데려올 수 있어요','go2',()=>{if((S.star||0)<i[4]){tone(220,0,.3);return}S.own.push(i[0]);S.eq[i[2]]=i[0];gsave();hud();look10();[659,784,988,1319].forEach((f,j)=>tone(f,j*.08,.4,.12));say(i[1]==='dong'?'동:이거 진짜 내 거야? 데굴데굴 자랑하고 올게!':pick(['와, 우리 방에 새 식구가 생겼다!','골라 줘서 고마워. 마음에 쏙 들어!','동:반짝반짝 새 물건 냄새!']));room9(i);openShop()}));r.append(f)}
  if(!$('dShop').open)$('dShop').showModal()}
 /* 산 물건을 입히고 놓는다 */
 const ACG={dh:()=>who.dr,dn:()=>who.dr,th:()=>who.h,tb:()=>who.up};
@@ -2099,14 +2103,14 @@ function hall10(th){const g=L.sg,v=THEA[th][2],z=-RR,cm=THEA[th][1];if(g.ht===th
 let sw={i:0,th:1,h:0,f:0};
 const PLAYS=WORKS.map((w,i)=>i).filter(i=>!/더빙/.test(WORKS[i][1])),fitsOf=t=>FIT.filter(f=>f.t===t);
 const SCN=[[/은하|시데|문스토리|퍼센트|스타크|로빈/,'space'],[/웨스턴|머더|그리스/,'west'],[/고래/,'sea'],[/정원|풍월|너를 위한|빈센트/,'field'],[/파리|랭보|캣츠비|캐롤|김종욱|투모로우|사랑은|개츠비|레드북|윌 락/,'city'],[/캐슬|드라큘라|메피스토|오페라|포핀스|에드거|나폴레옹|인터뷰/,'castle'],[/세종|삼천/,'palace']],scnOf=t=>(SCN.find(s=>s[0].test(t))||[0,'room'])[1];
-function openShow(){const r=$('swB');r.replaceChildren();const h=el('p','mine');h.innerHTML=stp;h.append(' 내 별 '+(S.star||0)+(S.tix?' · 초대권 '+S.tix+'장':''));r.append(h);
+function openShow(){const r=$('swB');r.replaceChildren();const h=el('p','mine');h.innerHTML=stp;h.append(' 내 별 '+(S.star||0)+'개');r.append(h);
  const V=THEA[sw.th][2];if(L.swp==null){r.append(el('h3','','어디로 갈까'));const t=el('div','thl');THEA.forEach((a,i)=>{const b=btn('','',()=>{sw.th=i;sw.h=0;const x=$('swB').querySelector('.thl').scrollLeft;openShow();$('swB').querySelector('.thl').scrollLeft=x}),m=el('img');m.src=faceU(i);m.alt='';b.append(m,el('b','',a[0]));if(a[2].d)b.append(el('i','','정상윤 배우가 섰던 곳'));b.setAttribute('aria-pressed',i===sw.th);t.append(b)});r.append(t);if(V.h){const u=el('div','seg');V.h.forEach((n,i)=>{const b=btn(n,'',()=>{sw.h=i;const x=$('swB').querySelector('.thl').scrollLeft;openShow();$('swB').querySelector('.thl').scrollLeft=x});b.setAttribute('aria-pressed',i===sw.h);u.append(b)});r.append(u)}if(V.a||V.n)r.append(el('p','note',[V.a&&'서울 종로구 '+V.a+'.',V.n].filter(Boolean).join(' ')));const dd=i=>V.d?.find(x=>x[0]===WORKS[i][0]);
   const card=i=>{const w=WORKS[i],n=S.alb.filter(a=>a.w===w[0]).length,D9=dd(i),b=btn('','',()=>{L.swp=i;sw.i=i;sw.f=0;if(D9)sw.h=D9[2];openShow();$('dShow').scrollTop=0});b.append(el('b','',w[0]),el('small','',D9?D9[1]:w[1]+(w[2]?' · '+w[2]:'')),el('small','',w[3]));if(n)b.append(el('i','',n+'번 봤어요'));return pict(b,'prop'+i,thProp(i))};
   if(V.d){const l=el('div','swl');l.append(...V.d.map(x=>PLAYS.find(i=>WORKS[i][0]===x[0])).filter(i=>i!=null).map(card));r.append(el('h3','','정상윤 배우가 이곳에서 한 작품'),l)}
   r.append(el('h3','',V.d?'다른 작품도 볼 수 있어요':'오늘의 작품'),el('p','note','정상윤 배우의 필모그래피예요. 배역 이름과 연도는 플레이DB, 위키백과, 나무위키에서, 공연장은 NOL, 예스24, 더뮤지컬, 플레이DB와 공연 기사에서 확인했어요. 건물과 무대는 분위기만 빌려 새로 그린 것이라 실제와 달라요.'));
   const q=el('input','f');q.placeholder='작품이나 배역 찾기';q.setAttribute('aria-label','작품이나 배역 찾기');q.autocomplete='off';const l=el('div','swl'),fill9=()=>{const k=q.value.trim().toLowerCase();l.replaceChildren(...PLAYS.filter(i=>k?(WORKS[i][0]+WORKS[i][3]).toLowerCase().includes(k):!dd(i)).map(card))};q.oninput=fill9;fill9();r.append(q,l)}
- else{const i=L.swp,w=WORKS[i],F=fitsOf(w[0]),free=S.tix>0,ok=free||(S.star||0)>=60,c=el('div','tkt');c.append(el('small','',hallN(sw.th,sw.h)),el('b','',w[0]),el('span','',w[1]+(w[2]?' · '+w[2]:'')+' · '+w[3]),el('span','','나오는 사람: '+[PLY9[w[0]].a[0],...PLY9[w[0]].o].map(o=>o.n).join(', ')));pict(c,'prop'+i,thProp(i));r.append(c);if(F.length>1){r.append(el('h3','','어떤 의상으로 볼까'));const t=el('div','seg');F.forEach((f,j)=>{const b=btn(f.n,'',()=>{sw.f=j;openShow()});b.setAttribute('aria-pressed',j===sw.f);t.append(b)});r.append(t)}
-  r.append(btn(free?'초대권으로 보러 가기':ok?'별 60개로 보러 가기':'별이 '+(60-(S.star||0))+'개 더 모이면 갈 수 있어요','go2',()=>{if(!ok){$('dShow').close();openDay();return}if(free)S.tix--;else S.star-=60;gsave();hud();$('dShow').close();arrive10(i,sw.th,sw.h,F[sw.f]?.id)}),btn('다른 작품 고르기','quiet',()=>{L.swp=null;openShow()}))}
+ else{const i=L.swp,w=WORKS[i],F=fitsOf(w[0]),c=el('div','tkt');c.append(el('small','',hallN(sw.th,sw.h)),el('b','',w[0]),el('span','',w[1]+(w[2]?' · '+w[2]:'')+' · '+w[3]),el('span','','나오는 사람: '+[PLY9[w[0]].a[0],...PLY9[w[0]].o].map(o=>o.n).join(', ')));pict(c,'prop'+i,thProp(i));r.append(c);if(F.length>1){r.append(el('h3','','어떤 의상으로 볼까'));const t=el('div','seg');F.forEach((f,j)=>{const b=btn(f.n,'',()=>{sw.f=j;openShow()});b.setAttribute('aria-pressed',j===sw.f);t.append(b)});r.append(t)}
+  r.append(btn('공연 보러 가기','go2',()=>{$('dShow').close();arrive10(i,sw.th,sw.h,F[sw.f]?.id)}),btn('다른 작품 고르기','quiet',()=>{L.swp=null;openShow()}))}
  if(!$('dShow').open)$('dShow').showModal()}
 /* 무대 위 배우: 배역 의상을 입은 인형. 실제 배우의 얼굴을 옮기지 않는다 */
 function scenery(c,W,H,k,A,B){const R=i=>rnd(i+3),gr=(a,b)=>{const g=c.createLinearGradient(0,0,0,H);g.addColorStop(0,a);g.addColorStop(1,b);c.fillStyle=g;c.fillRect(0,0,W,H)},star=(x,y,r)=>{c.beginPath();for(let i=0;i<10;i++){const a=i*Math.PI/5-Q,q=i%2?r*.45:r;c.lineTo(x+Math.cos(a)*q,y+Math.sin(a)*q)}c.closePath();c.fill()},sky=()=>{c.fillStyle='#fff3c4';for(let i=0;i<46;i++)star(R(i)*W,R(i+60)*H*.6,2+R(i+9)*6)},hill=(y,h,col,s=1)=>{c.fillStyle=col;c.beginPath();c.moveTo(0,H);for(let x=0;x<=W;x+=16)c.lineTo(x,y-Math.sin(x/W*Math.PI*2*s+s)*h);c.lineTo(W,H);c.fill()};
@@ -2120,97 +2124,97 @@ function scenery(c,W,H,k,A,B){const R=i=>rnd(i+3),gr=(a,b)=>{const g=c.createLin
  else{gr(A,B);c.fillStyle='#ffffff1c';for(let i=0;i<9;i++)c.fillRect(i*W/9,0,W/18,H);c.fillStyle='#2a1a2a';c.fillRect(W*.34,H*.16,W*.32,H*.5);const g=c.createLinearGradient(0,H*.16,0,H*.66);g.addColorStop(0,'#33457f');g.addColorStop(1,'#f0a08a');c.fillStyle=g;c.fillRect(W*.355,H*.19,W*.29,H*.44);c.fillStyle='#fff3c4';for(let i=0;i<12;i++)star(W*(.37+R(i)*.26),H*(.21+R(i+5)*.2),2+R(i)*4);c.fillStyle='#2a1a2a';c.fillRect(W*.495,H*.19,8,H*.44);c.fillRect(W*.355,H*.4,W*.29,8);c.fillStyle='#00000030';c.fillRect(0,H*.86,W,H*.14)}}
 function stage10(){if(L.sg)return L.sg;const g=L.sg=G(base3),z=-RR;g.visible=false;const t=L.sgt=tex(1024,512,()=>{});g.bd=put(g,new T.PlaneGeometry(6.900,3.450),new T.MeshBasicMaterial({map:t}),0,2.020,z+.62);const pm=g.pm=new T.MeshStandardMaterial({color:'#6d1730',roughness:.85});g.cm=[new T.MeshStandardMaterial({color:'#a52a45',roughness:.95}),new T.MeshStandardMaterial({color:'#c03a4f',roughness:.95})];const f=G(g);bx(f,7,.32,1.650,'#8a5a3a',0,.16,z+.98);bx(f,7,.33,.09,'#5d1026',0,.16,z+1.820);for(let i=0;i<13;i++)bulb(f,-3.200+i*.533,.36,z+1.760,.045);bx(f,7.900,.8,.5,pm,0,4.080,z+1.980);bx(f,8,.1,.56,'#e0a03c',0,3.700,z+1.980);for(let i=0;i<9;i++)sp(f,.46,g.cm[i%2],-3.300+i*.825,3.620,z+2.020,sc(1,.5,.4));for(const e of[-1,1]){bx(f,.5,4.100,.5,pm,e*3.750,2.050,z+1.980);bx(f,.1,4.100,.52,'#e0a03c',e*3.480,2.050,z+1.990)}bake(f);
  g.cu=[-1,1].map(e=>{const q=G(g,e*3.500,0,z+1.900);for(let i=0;i<13;i++)put(q,cap(.16,3.100),g.cm[i%2],-e*(.14+i*.277),1.980,(i%2)*.06);bake(q);return q});
- g.seat=G(g);for(const x of[-.95,.95]){const c=G(g.seat,x,0,z+4.500);put(c,box(.86,.2,.62,.08),g.cm[1],0,.42);put(c,box(.86,.72,.16,.08),g.cm[0],0,.72,.34);for(const q of[-1,1])bx(c,.09,.3,.5,'#4a2c2a',q*.46,.5);bx(c,.8,.32,.5,'#4a2c2a',0,.16)}bake(g.seat);{const l=['공연'],n=redraw.length;board(g,4.600,.62,'#2b1a24','#ffe9b0',l,0,4.080,z+2.260);g.bn=[l,redraw[n]]}{const l=[''],n=redraw.length;board(g,6.600,1.420,'#5d1026','#ffe9b0',l,0,5.330,z+.240);g.vn=[l,redraw[n]]}
+ row9p(g);{const l=['공연'],n=redraw.length;board(G(g),4.600,.62,'#2b1a24','#ffe9b0',l,0,4.080,z+2.260);g.children.at(-1).visible=false;g.bn=[l,redraw[n]]}{const l=[''],n=redraw.length,q9=G(g);q9.visible=false;board(q9,6.600,1.420,'#5d1026','#ffe9b0',l,0,5.330,z+.240);g.vn=[l,redraw[n]]}
  g.slot=G(g,2.150,.33,z+1.050);const m=new T.MeshBasicMaterial({color:'#fff1c4',transparent:true,opacity:.13,depthWrite:false,blending:T.AdditiveBlending,side:T.DoubleSide});g.bm=put(g,new T.ConeGeometry(1.050,4.300,32,1,true),m,0,2.450,z+1.100);g.bm.castShadow=g.bm.receiveShadow=false;return g}
 const R10={in:['휴대전화 껐지? 이제부터 조용히 보자.','동:쉿! 말도 안 하고 움직이지도 않기. 약속!','등은 의자에 꼭 붙이고. 관크는 안 돼!','동:나 오늘은 절대 안 굴러다닐 거야. 진짜로.','두근두근. 박수는 커튼콜 때 크게 치자.'],a:['와, 나왔다. 숨 쉬는 것도 잊을 뻔했어.','동:저 옷 봐. 조명 받으니까 반짝반짝해.','첫 등장은 늘 떨려. 내가 다 떨려.'],b:['이 장면이야. 눈을 못 떼겠어.','동:나 지금 울어도 돼? 아직 아니야?','목소리가 객석 끝까지 온다.'],c:['손에 땀이 났어.','동:토큰아, 내 볼 좀 잡아 줘. 심장이 튀어나올 것 같아.','아, 끝나지 않았으면 좋겠다.'],e:['브라보! 커튼콜은 매번 봐도 매번 울컥해.','동:박수! 박수! 나는 손이 없으니까 온몸으로 칠게!','오늘 공연, 오래오래 기억할 거야.']};
 function play10(i,th,fit,hl=0){if(!R3)return;hush();calm();if(sel>=0)closeProp();L.st=null;const w=WORKS[i],g=stage10(),F=FIT.find(f=>f.id===fit)||fitsOf(w[0])[0],A=F?.c[0]||'#8c1f38',col9=THEA[th][1];fo9();
- const P=PLY9[w[0]];bdp9(L.sgt.image.getContext('2d'),P.sc[0].bg);L.sgt.needsUpdate=true;g.cm[0].color.set(col9[0]);g.cm[1].color.set(col9[1]);g.bn[0][0]=w[0];g.bn[1]();g.vn[0][0]=hallN(th,hl);g.vn[1]();g.pm.color.set(THEA[th][2].m);hall10(th);propG.forEach((q,j)=>{if(BIGP[WORKS[j][0]]?.[0]===0)q.visible=false});
- g.duo8?.forEach(a=>a.off());P.fA=F?.id;const C9=cast9(g,P);g.slot.clear();{const p=propG[i].clone(true);p.position.set(0,0,0);p.rotation.set(0,0,0);p.scale.setScalar(p.scale.x>1?2.100:.9);g.slot.add(p)}
- mood('t');mood('d');L.sh={i,th,hl,t:0,ph:-1,F,clap:0,P,C:C9,bg:P.sc[0].bg};L.shr=L.rm;L.rm=0;S.side='h';me.path=[];me.at='show';me.sit=1;me.lie=0;V={pose:'',prop:''};paint();roomLook();document.documentElement.classList.add('on');$('sh9').hidden=false;$('shT').textContent=w[0];$('shC').textContent=hallN(th,hl)+' · 곧 시작해요';cam10({x:0,y:1.560,z:-RR+2,w:[4.9,4.9,5.1,5.4][THEA[th][2].z],h:4.500,az:0,el:.17},true);$('choices').innerHTML='';veil10(1000);L.bz=L.nx=performance.now()+3e5;say(pick(R10.in));did('show')}
+ const P=PLY9[w[0]];bdp9(L.sgt.image.getContext('2d'),P.sc[0].bg);L.sgt.needsUpdate=true;g.cm[0].color.set(col9[0]);g.cm[1].color.set(col9[1]);g.bn[0][0]=w[0];g.bn[1]();g.vn[0][0]=hallN(th,hl);g.vn[1]();g.pm.color.set(THEA[th][2].m);set9p(g,P.sc[0].st);propG.forEach((q,j)=>{if(BIGP[WORKS[j][0]]?.[0]===0)q.visible=false});
+ g.duo8?.forEach(a=>a.off());P.fA=F?.id;const C9=cast9(g,P);g.slot.clear();
+ mood('t');mood('d');L.sh={i,th,hl,t:0,ph:-1,F,clap:0,P,C:C9,bg:P.sc[0].bg,hid:[],bk:scene3.background};scene3.background=L.shb??=new T.Color('#140a12');L.shr=L.rm;L.rm=0;S.side='h';me.path=[];me.at='show';me.sit=1;me.lie=0;V={pose:'',prop:''};paint();roomLook();document.documentElement.classList.add('on');$('sh9').hidden=false;$('shT').textContent=w[0];$('shC').textContent=hallN(th,hl)+' · 곧 시작해요';cam10({x:0,y:1.95,z:-RR+1.4,w:4.75,h:4.5,az:0,el:.1},true);$('choices').innerHTML='';veil10(1000);L.bz=L.nx=performance.now()+3e5;say(pick(R10.in));did('show')}
 /* ═══ 작품별 명장면: 이름난 장면 두 개를 새로 쓴 대사로 짧게. 실제 대본이나 가사를 옮기지 않는다 ═══
    @작품|A 배역|B 배역|B 의상(색;소매;모자;목;장식;머리색)|C 배역|C 의상   =갈아입는 역|의상   ~소개
    #배경 동작 나오는 사람 조명|장면   말하는 이 표정(A,B,C 순서)[+들어옴 -나감 /동작]|대사 */
 const PLY9=Object.fromEntries(`@사운드 오브 뮤직|폰 트랩 대령|마리아|#c9b48c,#fff8ea,#c9b48c,#6b4a33;s;;collar:#ffffff;robe sash:#7a5a3a hair:4;2
 ~견습 수녀 마리아가 엄격한 대령의 집에 가정교사로 온다.
-#hall tk AB n|첫날. 대령은 호루라기로 아이들을 줄 세운다.
+#hall tk AB n sofa|첫날. 대령은 호루라기로 아이들을 줄 세운다.
 A pw|아이들은 이 소리에 맞춰 움직입니다.
 B pw|이름이 있는 아이들이잖아요, 대령님.
 A ao|이 집에는 규칙이 있습니다.
 B wj|그럼 저는 어떤 소리로 부르실 건가요?
-#party dc AB p|무도회 밤, 정원에서 민속춤을 추던 두 사람.
+#party dc AB p col|무도회 밤, 정원에서 민속춤을 추던 두 사람.
 B oh|이 춤은 어릴 때 배웠어요.
 A ho|제가 상대해 드려도 되겠습니까?
 B hl/hg|…더는 기억이 안 나요. 다음 동작이요.
 A lh|얼굴이 붉습니다, 마리아.
 @드라큘라|닉|산드라|#6e1f30,#1f1e25,#6e1f30,#17161b;t;;;robe sash:#1f1e25 hair:6;1
 ~오랜 세월이 흐른 도시. 닉의 무리가 부유한 백작을 노린다.
-#night tk AB r|닉이 산드라에게 은밀한 일을 맡긴다.
+#night tk AB r lampb|닉이 산드라에게 은밀한 일을 맡긴다.
 A po|저 백작, 돈이 넘쳐난다더군.
 B on|그래서 나더러 다가가라고?
 A po|넌 웃기만 해. 나머지는 내가 하지.
 B ps|웃는 게 제일 어려운 일인데.
-#castle cl AB d|백작의 눈빛에 마음이 흔들린 산드라가 돌아선다.
+#castle cl AB d col|백작의 눈빛에 마음이 흔들린 산드라가 돌아선다.
 B ws|그 사람한테 다 말했어. 당신 계획.
 A as|네가 나를 배신해?
 B ac|나를 사람으로 봐 준 건 그 사람뿐이야.
 B wc-B|이제 내 마음대로 살래.
-@그리스|대니|샌디|#ffe28a,#ffffff,#ffe28a,#ffffff;s;;collar:#ffffff;robe sash:#ffffff hair:10;2
+@그리스|대니|샌디|#ffe28a,#ffffff,#ffe28a,#ffffff;s;;collar:#ffffff;robe sash:#ffffff hair:10;2|졸업식 샌디|#1f1e25,#1f1e25,#1f1e25,#e2475b;t;;;zip:#c9ced6 belt:#c9ced6 hair:14;2
 =졸업식 대니|#f3f0e8,#ffffff,#3f5f92,#ffffff;t;;collar:#c8364f;cardi buttons:#c8364f hair:16;0
 ~여름 바닷가에서 사랑에 빠진 두 사람이 같은 학교에서 다시 만난다.
-#school mt AB n|개학 날. 친구들 앞에서 대니가 딴사람처럼 군다.
+#school mt AB n chairs|개학 날. 친구들 앞에서 대니가 딴사람처럼 군다.
 B wj|대니? 정말 너야?
 A jj|샌디! …아니, 어, 안녕.
 A ps|뭐, 여름에 잠깐 본 사이지.
 B ns|네가 이런 애인 줄 몰랐어.
-#party dc AB p|졸업 축제. 서로에게 맞추려다 둘 다 달라져서 나타난다.
-A@졸업식 대니 oj|나 운동부 들어갔어. 너한테 어울리려고.
-B wj|난 용기를 내 보려고 꾸미고 왔는데!
-A@졸업식 대니 jj|우리 둘 다 바보다.
-B jj|그러니까 딱 맞지!
+#party dc AC p swag|졸업 축제. 가죽옷을 입은 샌디가 딴사람이 되어 나타난다.
+A@졸업식 대니 owj|샌디…? 진짜 샌디야?
+C ohp|왜, 나는 이런 거 입으면 안 돼?
+A@졸업식 대니 jwj|나는 너한테 맞추려고 운동부에 들어갔는데!
+C jhj|그러니까 우리, 딱 맞는 거지!
 @위대한 캣츠비|하운두|캣츠비|#e9b44c,#ffffff,#4a5f8a,#efe9df;t;;;hood:#d9a43c zip:#fff6ea hair:20;2
 ~달동네 옥탑방에 함께 사는 두 친구.
-#roof tk AB w|육 년 사귄 페르수의 청첩장이 날아온 밤.
+#roof tk AB w roof|육 년 사귄 페르수의 청첩장이 날아온 밤.
 B ws|이거… 장난이지? 날짜까지 적혀 있어.
 A ns|떡볶이 식는다. 일단 먹어.
 B nt|육 년이야. 육 년을 만났다고.
 A st|그러니까 더 먹어야지, 인마.
-#roof cl AB r|감춰 온 비밀이 드러난 날.
+#roof cl AB r roof|감춰 온 비밀이 드러난 날.
 B wa|너는 알고 있었어. 처음부터.
 A sa|말하려고 했어. 매일.
 B st|친구한테 제일 먼저 들었어야 했어.
 A tc|…미안하다. 이 말밖에 없다.
 @사랑은 비를 타고|동현|동욱|#a98a5f,#ffffff,#5a4a3c,#3a2a20;t;;tie:#6b4a33;cardi lapel:#937650 buttons:#fff6ea hair:15;0
 ~부모님을 일찍 여의고 동생들을 키운 형 동욱의 생일.
-#room tk B w|상을 차려 놓고 동생들을 기다리는 형. 문이 열린다.
+#room tk B w table|상을 차려 놓고 동생들을 기다리는 형. 문이 열린다.
 B oh|잡채는 됐고, 케이크도 됐고…
 A oj+A|형. 나 왔어.
 B ow|…동현이냐? 일곱 해 만에 불쑥?
 A ls|밥은 있지?
-#city hg AB b|빗소리가 들리는 창가, 피아노 앞에 나란히 앉은 형제.
+#city hg AB b piano|빗소리가 들리는 창가, 피아노 앞에 나란히 앉은 형제.
 A sc|나 이제 예전처럼 못 쳐, 형.
 B so|그럼 왼손은 네가, 오른손은 내가.
 A to|…아직도 잔소리는 그대로네.
 B jh|비 오는 날엔 우리 둘이 제일이지.
 @페드라의 사랑|히폴리투스|페드라|#7a1f33,#7a1f33,#7a1f33,#17161b;t;crown:#f1c25c:#e2475b;;robe sash:#4a1220 hair:13;1
 ~모든 것에 싫증 난 왕자와 그를 바라보는 왕비.
-#hall tk AB d|생일을 맞은 왕자의 어두운 방.
+#hall tk AB d bed|생일을 맞은 왕자의 어두운 방.
 B nl|생일 축하해. 선물이 산더미야.
 A no|읽지도 않을 카드들이네요.
 B ns|너는 무엇에 기뻐하니?
 A cn|그걸 알면 이러고 있겠어요?
-#castle bk AB r|마음을 고백한 왕비에게 왕자가 등을 돌린다.
+#castle bk AB r col|마음을 고백한 왕비에게 왕자가 등을 돌린다.
 B so|나는 너를 사랑해.
 A na|그러지 마세요. 나는 텅 비었으니까.
 B ts|그래도 멈춰지지가 않아.
 A cc-B|정직한 게 이렇게 아픈 거였나.
 @코뿔소|베랑제|데이지|#f0b9c4,#ffffff,#f0b9c4,#8a5636;t;;collar:#ffffff;robe sash:#d9607e hair:5;2
 ~마을 사람들이 하나둘 코뿔소로 변해 간다.
-#cafe tk AB w|평화로운 광장에 코뿔소가 지나간 직후.
+#cafe tk AB w table|평화로운 광장에 코뿔소가 지나간 직후.
 B nw|방금 그거, 코뿔소 맞죠?
 A nw|저는 아직 술이 덜 깬 줄 알았어요.
 B jo|다들 벌써 익숙해진 얼굴이에요.
 A wo|그게 더 무서운데요.
-#room tk AB b|단둘이 남은 방. 창밖의 발소리가 노래처럼 커진다.
+#room tk AB b sofa|단둘이 남은 방. 창밖의 발소리가 노래처럼 커진다.
 A so|우리 둘만은 사람으로 남아요.
 B wl|저 소리, 어쩐지 아름답지 않아요?
 A ws|데이지, 안 돼요. 듣지 말아요!
@@ -2218,13 +2222,13 @@ B wc-B|미안해요, 베랑제.
 A ac|나는 혼자라도 사람일 거야!
 @컴퍼니|폴|에이미|#ffffff,#ffffff,#ffffff,#ffffff;t;;;robe sash:#f7b3c1 hair:12;0
 ~결혼식 아침, 신부가 갑자기 겁을 먹었다.
-#room tk AB w|손님은 벌써 오고 있는데, 신부의 말이 점점 빨라진다.
+#room tk AB w sofa|손님은 벌써 오고 있는데, 신부의 말이 점점 빨라진다.
 A jw|오늘이야, 에이미! 우리 결혼해!
 B jw|손님들 보내. 꽃도 보내. 나도 보내 줘!
 A wa|물 마실래? 구두가 불편해?
 B ws|아니, 폴. 나 결혼 못 하겠어.
 A sc-A|…그래. 알았어.
-#night tk B b|폴이 비 오는 거리로 나가고, 혼자 남은 에이미.
+#night tk B b lampb|폴이 비 오는 거리로 나가고, 혼자 남은 에이미.
 B ss|우산도 안 가져갔네. 바보.
 B sw|잠깐. 바보는 나잖아?
 B jj|폴! 거기 서! 우산 가져가!
@@ -2232,47 +2236,47 @@ A wj+A|에이미, 신발을 안 신었어!
 B jj/hg|결혼하자. 지금 당장, 무서워지기 전에!
 @씨왓아이워너씨|강도|아내|#4f7a6a,#ffffff,#4f7a6a,#26201c;t;;;robe sash:#2f4a40 hair:6;1
 ~공원에서 한 남자가 죽었다. 본 사람마다 말이 다르다.
-#court tk A n|취조실. 강도가 어쩐지 신이 나서 자백한다.
+#black tk A n chairs|취조실. 강도가 어쩐지 신이 나서 자백한다.
 A po|내가 했소. 신문에 크게 써 주시오.
 A po|정정당당한 승부였지. 멋진 밤이었어.
 A no|…왜 다들 안 믿는 얼굴이지?
-#forest cl AB r|같은 밤을 기억하는 두 사람의 말이 부딪힌다.
+#forest cl AB r reed|같은 밤을 기억하는 두 사람의 말이 부딪힌다.
 B as|멋진 밤이라고요? 저는 울고 있었어요.
 A wa|당신은 나를 보고 웃었잖소.
 B ac|보고 싶은 것만 봤겠죠.
 A nn|그럼 당신이 본 건 진짜요?
 @쓰릴 미|나|그|#2b2a30,#ffffff,#2b2a30,#17161b;t;fedora:#2b2a30:#17161b;tie:#17161b;vest:#33323c lapel:#3a3944 hair:16;1
 ~오랜 세월 뒤, ‘나’가 가석방 심사장에서 그날을 떠올린다.
-#room tk AB r|피아노 한 대뿐인 어둠 속, 둘만의 계약서.
+#black tk AB r type|피아노 소리만 흐르는 어둠 속, 둘만의 계약서.
 B op|내가 원하는 걸 도와. 그럼 네가 원하는 걸 줄게.
 A ln|그 말, 글로 써 줘.
 B lw|변호사 될 사람답네. 좋아, 서명해.
 A lp|이제 약속 어기면 안 돼.
-#jail bk AB d|현장에 떨어진 안경 하나가 모든 것을 바꿨다.
+#jail bk AB d bars|현장에 떨어진 안경 하나가 모든 것을 바꿨다.
 B ca|안경을 왜 떨어뜨려? 넌 그런 실수 안 하잖아.
 A co|그러게. 내가 왜 그랬을까.
 B hw|…너, 설마 일부러?
 A hw|이제 아무 데도 못 가. 우리 둘 다.
 @오페라의 유령|라울|크리스틴|#fdf3f0,#ffffff,#fdf3f0,#ffffff;t;;;robe sash:#e8c8d0 hair:6;0|유령|#1b1a20,#ffffff,#1b1a20,#17161b;t;;bow:#ffffff;long lapel:#8c1f38 vest:#f3f0e8 mask hair:16;1
 ~파리의 오페라 극장. 무명 가수 크리스틴에게 보이지 않는 스승이 있다.
-#cave mt BC d|거울이 열리고, 촛불이 켜진 지하 호수로 배가 미끄러진다.
+#cave mt BC d boat|거울이 열리고, 촛불이 켜진 지하 호수로 배가 미끄러진다.
 C owp|이곳에 온 사람은 네가 처음이다.
 B owo|당신은… 천사인가요?
 C owc|천사라면 얼굴을 숨기지 않겠지.
 B osw|그 가면 뒤에 누가 있나요?
-#snow hg AB b|극장 지붕 위, 눈 내리는 밤의 약속.
+#snow hg AB b snow|극장 지붕 위, 눈 내리는 밤의 약속.
 B hso|그가 어디서든 듣고 있을 것만 같아요.
 A hso|그럼 나는 어디서든 곁에 있을게요.
 B hls|약속해 줘요, 라울.
 C hls+C|…내가 준 노래로 그에게 대답하는구나.
 @천국의 눈물|준|린|#f6f0e2,#ffffff,#f6f0e2,#8a5636;t;;;long high:#f6f0e2 trim:#e6c77a robe:#e6c77a hair:13;1
 ~1967년 베트남. 한국 병사 준과 노래하는 린.
-#stage mt AB p|클럽의 무대가 끝난 뒤, 둘의 첫 대화.
+#stage mt AB p mic|클럽의 무대가 끝난 뒤, 둘의 첫 대화.
 A lh|노래가 끝났는데 아직 들려요.
 B lh|전쟁터에서 그런 말을 하는 군인은 처음이에요.
 A jl|이름을 물어봐도 될까요?
 B hh|린. 잊지 말아요.
-#jungle hg AB b|준이 최전방으로 떠나는 새벽.
+#jungle hg AB b jung|준이 최전방으로 떠나는 새벽.
 B os|왜 하필 당신이죠?
 A so|편지할게요. 매일 한 줄씩이라도.
 B st|글씨가 안 오면 제가 갈게요.
@@ -2280,12 +2284,12 @@ A tt|꼭 살아서 읽어 줘요.
 @김종욱 찾기|사무소 남자|여자|#e8745f,#fff6ea,#4a6c9e,#ffffff;t;;scarf:#ffd98a;pocket:#d1604c hair:10;0
 =김종욱|#7a9a6a,#ffffff,#8a7a5a,#6b4a33;t;straw:#f0d08c:#7a5638;open:#8aaa7a;buttons:#fff6ea hair:20;0
 ~첫사랑 김종욱을 잊지 못한 여자가 ‘첫사랑 찾기 사무소’에 온다.
-#desert mt AB w|인도의 붉은 노을 아래, 첫 만남.
+#desert mt AB w rock|인도의 붉은 노을 아래, 첫 만남.
 A@김종욱 ho|또 만났네요. 이 넓은 인도에서.
 B ow|세 번째면 운명이라던데요?
 A@김종욱 jl|그럼 네 번째는 일부러 갈게요.
 B jl|…호두과자 드실래요?
-#office tk AB w|몇 해 뒤 서울. 의뢰인과 담당자의 말다툼.
+#office tk AB w desk|몇 해 뒤 서울. 의뢰인과 담당자의 말다툼.
 A no|키, 직업, 아무거나요. 턱선 말고요!
 B na|턱선의 각도가 정말 중요하다니까요.
 A wo|끝을 아니까 안 찾는 거죠? 그 사람.
@@ -2293,84 +2297,84 @@ B ws|…끝까지 가 본 적이 없어서요.
 A lh|이번엔 같이 가 봐요. 끝까지.
 @파리의 연인|한기주|강태영|#f7b3c1,#ffffff,#f7ead2,#e2475b;t;beret:#e2475b:#a8102c;scarf:#ffffff;robe:#f7ead2 sash:#e2475b hair:6;0
 ~까칠한 사장 한기주와 씩씩한 강태영.
-#party dc AB p|연인인 척하기로 한 파리의 파티.
+#party dc AB p swag|연인인 척하기로 한 파리의 파티.
 B nw|저 춤 못 춘다고 말했죠?
 A po|내 발만 밟지 마요.
 B lj|어머, 방금 밟았어요!
 A hl|…괜찮으니까 계속 있어요.
-#room hg AB w|서울. 말이 서툰 남자가 피아노 앞에 앉는다.
+#room hg AB w piano|서울. 말이 서툰 남자가 피아노 앞에 앉는다.
 A lo|말로 하면 꼭 화난 것처럼 들려서.
 B lo|그래서 노래로 하겠다고요?
 A lh|웃지 말고 끝까지 들어요.
 B ht|누가 웃어요. 우는 거예요.
 @블랙메리포핀스|한스|메리 슈미트|#3a3842,#ffffff,#3a3842,#17161b;t;top:#26252c:#8c1f38;collar:#ffffff;long buttons:#c9a45a robe hair:12;1
 ~1926년 독일의 저택 화재. 네 아이는 그날을 기억하지 못한다.
-#house tk AB w|한스의 기억 속, 다정했던 보모.
-B oh|무서우면 눈을 감고 열까지 세렴.
-A os|열을 세면 없어져요?
-B oh|아니. 내가 옆에 와 있을 거야.
-A hh|그럼 천천히 셀래요.
-#court cl AB b|어른이 된 한스가 마침내 진실 앞에 선다.
+#house tk AB w chairs|1926년의 저택. 메리가 의자에 앉아 책을 읽어 준다.
+B oh|옛날 어느 숲에 네 아이가 살았단다.
+A hh|우리도 넷인데!
+B hj|그럼 이건 너희 이야기인가 보다.
+A lh|다음 장도 읽어 줘요, 메리.
+#black cl AB b chairs|어른이 된 한스가 마침내 진실 앞에 선다.
 A ac|왜 도망쳤습니까! 우리를 두고!
 B as|너희가 잊어야만 살 수 있었으니까.
 A ws|그 기억은 우리 것이었어요.
 B tt/hg|그래. 이제 돌려줄게, 한스.
 @삼천|의자왕|연화|#f3dfe6,#ffffff,#f3dfe6,#8a5636;t;;;robe sash:#c2412f vcollar:#c2412f hair:11;1
 ~백제의 마지막 왕 의자와, 삼천이라 불린 한 사람.
-#moon tk AB v|전쟁을 앞둔 밤, 왕이 연화를 부른다.
+#moon tk AB v moon|전쟁을 앞둔 밤, 왕이 연화를 부른다.
 A no|네 이름이 삼천이라 들었다.
 B oo|과거와 지금과 내일의 하늘이라는 뜻입니다.
 A oh|그 하늘 아래 백제는 있느냐.
 B ss|…폐하께서 계신 동안은요.
-#cliff bk AB b|당의 군대가 강을 건너온 날.
+#cliff bk AB b rock|당의 군대가 강을 건너온 날.
 B ts|폐하를 무너뜨리러 온 사람이 저입니다.
 A cs|알고 있었다. 처음부터.
 B wt|그런데 왜 저를 곁에 두셨습니까?
 A tt|나를 속이는 동안엔 떠나지 않을 테니.
 @투모로우 모닝|존|캣|#ffffff,#ffffff,#ffffff,#f7b3c1;t;;;robe sash:#f7b3c1 hair:9;2
 ~내일 아침이면 결혼하는 두 사람의 마지막 밤.
-#night bk AB b|각자의 방에서 잠 못 드는 신랑과 신부.
+#night bk AB b bed|각자의 방에서 잠 못 드는 신랑과 신부.
 A wn|내가 누굴 평생 웃게 할 수 있을까?
 B nw|나 아직 존한테 말 못 한 게 있는데.
 A wn|결혼은 원래 다들 겁내는 거지?
 B nw|어떡해, 해가 뜨고 있어!
-#church hg AB w|문 앞에서 마주친 두 사람.
+#church hg AB w altar|문 앞에서 마주친 두 사람.
 B os|존, 우리 셋이 될 것 같아.
 A wo|셋? …셋!
 B wl|도망갈 거면 지금이야.
 A jt|안 가. 다리가 풀려서 못 가!
-@풍월주|열|사담|#dfe6ea,#ffffff,#5a6b78,#17161b;t;;;long high:#c9d4da trim:#5a6b78 hair:21;1|진성여왕|#8c1f38,#f1c25c,#8c1f38,#17161b;t;crown:#f1c25c:#e2475b;;robe sash:#f1c25c vcollar:#f1c25c hair:12;1
+@풍월주|열|사담|#232c48,#232c48,#1c2238,#17161b;t;;;long high:#2c375a trim:#f0ede4 hair:21;1|진성여왕|#8c1f38,#f1c25c,#8c1f38,#17161b;t;crown:#f1c25c:#e2475b;;robe sash:#f1c25c vcollar:#f1c25c hair:12;1
 ~신라의 운루. 이름난 풍월 열과 그의 벗 사담, 그리고 여왕.
-#palace tk AC r|여왕이 열을 궁으로 데려가려 한다.
+#moon tk AB v hanji|술에 취한 밤. 열과 사담이 마주 앉아 웃는다.
+B hj|너 또 술 엎질렀지?
+A ho|달이 흔들린 거다. 나는 멀쩡해.
+B lh|그래. 달이 취했나 보다.
+A tl|…이런 밤이 자꾸 꿈 같아서.
+#palace tk AC r throne|여왕이 열을 궁으로 데려가려 한다.
 C oop|내 곁에 있으라. 무엇이든 주겠다.
 A coo|마음은 드릴 수가 없습니다.
 C nos|왕의 명이라도?
 A cos|바람에게 명하실 수 있습니까, 폐하.
-#moon hg AB b|달이 뜬 밤, 사담의 아픈 거짓말.
-B oc|가. 궁에 가면 배는 안 곯잖아.
-A sc|너는?
-B sh|나야 뭐, 너 없으면 조용하고 좋지.
-A tt|거짓말할 때 웃는 버릇, 아직도 그대로네.
-@공동경비구역 JSA|김수혁|오경필|#7f7456,#7f7456,#7f7456,#1f1e25;t;kepi:#7f7456:#a82a35;;belt:#5a3a28 buttons:#d8c48a pocket:#6b6248 hair:17;1
+@공동경비구역 JSA|김수혁|오경필|#6b4238,#6b4238,#6b4238,#1f1e25;t;kepi:#6b4238:#a82a35;;belt:#3a2620 buttons:#e0b04a pocket:#5a362e hair:17;1
 ~판문점 공동경비구역. 총을 겨눠야 하는 두 병사가 만난다.
-#forest mt AB d|갈대밭에서 지뢰를 밟은 김수혁 앞에 북쪽 병사가 나타난다.
+#forest mt AB d reed|갈대밭에서 지뢰를 밟은 김수혁 앞에 북쪽 병사가 나타난다.
 A wo|가지 마요! 저 지뢰 밟았어요!
 B ww|기걸 와 이제 말하네!
 A ts|살려 주세요… 형.
 B so|움직이지 말라. 숨도 살살 쉬라.
-#bunker tk AB w|몰래 넘어온 밤, 초소의 작은 잔치.
+#bunker tk AB w sand|몰래 넘어온 밤, 초소의 작은 잔치.
 A jo|형, 이거 먹어 봐요. 초코 과자.
 B hj|…한 봉지만 더 내놓으라.
 A lh|다음엔 딸기맛도 가져올게요.
 B cs|우리한테 다음이 어디 있네. …딸기맛은 몇 개나?
 @썸걸즈|구영민|옛 연인|#d9607e,#ffffff,#f7ead2,#8c1f38;t;;scarf:#fff0f3;robe:#f7ead2 sash:#8c1f38 hair:6;0
 ~결혼을 앞둔 남자가 호텔 방으로 옛 연인을 부른다.
-#hotel mt AB w|문이 열리고, 어색한 인사.
+#hotel mt AB w bed|문이 열리고, 어색한 인사.
 A ho|하나도 안 변했다. 진짜로.
 B hn|너도. 그 말버릇까지.
 A oo|좋게 마무리하고 싶어서 불렀어.
 B op|누구한테 좋은데? 너한테?
-#hotel cl AB r|묻어 둔 질문이 기어이 튀어나온다.
+#hotel cl AB r bed|묻어 둔 질문이 기어이 튀어나온다.
 B wa|그날 왜 말도 없이 사라졌어?
 A so|그땐 어렸잖아, 우리.
 B sa|아니. 어렸던 건 너 하나였어.
@@ -2378,250 +2382,250 @@ B ch-B|이제 가 볼게. 나 진짜 잘 살아.
 A sh|…나, 나쁜 놈 아니잖아. 그렇지?
 @살리에르|살리에르|젤라스|#4a1f3a,#1f1e25,#2b1a26,#17161b;t;;cravat:#1f1e25;long lapel:#6b2b52 vest:#2b1a26 brooch:#e2475b hair:21;7
 ~빈의 궁정 악장 살리에르 앞에 낯선 사내가 나타난다.
-#hall tk AB r|모차르트의 악보를 펼쳐 든 살리에르.
+#hall tk AB r cemb|모차르트의 악보를 펼쳐 든 살리에르.
 A wp|고친 자국이 하나도 없어. 단 한 군데도.
 B sp|부럽지? 밤새 지우고 쓰는 당신으로서는.
 A ap|누구냐, 너는.
 B np|당신을 제일 잘 아는 사람.
-#fire cl AB d|질투가 이름을 얻는 순간.
+#black cl AB d cemb|질투가 이름을 얻는 순간.
 B ap|그가 사라지면 당신이 첫째야.
 A aw|나는 그런 걸 바란 적 없다!
 B wp|그럼 내가 왜 여기 있을까?
 A tc|…너는 나였구나. 내내.
 @프라이드|필립|올리버|#c98a5c,#fff6ea,#5a4a3c,#4a2c2a;t;;scarf:#7f9a72;lapel:#b5764a hair:20;2
 ~1958년과 오늘. 이름이 같은 두 사람의 이야기.
-#room tk AB b|1958년. 아내의 동료 올리버와 단둘이 남은 거실.
+#room tk AB b sofa|1958년. 아내의 동료 올리버와 단둘이 남은 거실.
 B nl|왜 제 눈을 안 보세요?
 A nl|볼 이유가 없으니까요.
 B so|볼까 봐 무서운 건 아니고요?
 A as|돌아가 주시죠. 부탁입니다.
-#party hg AB p|오늘의 런던, 축제의 거리.
+#party hg AB p swag|오늘의 런던, 축제의 거리.
 B ho|너, 오늘은 내 손 안 놓네.
 A lh|놓을 이유가 없으니까.
 B jt|있지, 옛날 사람들이 우리 보면 뭐랄까?
 A ht|괜찮아질 거라던 말이 맞았다고 하겠지.
 @바람과 함께 사라지다|애슐리 윌크스|스칼렛|#4f8f5c,#ffffff,#4f8f5c,#26201c;t;straw:#f0d08c:#4f8f5c;;robe sash:#2f6a40 hair:6;1
 ~미국 남부의 봄. 스칼렛은 애슐리를 사랑한다.
-#library tk AB w|파티 날 서재. 문을 닫자마자 쏟아지는 고백.
+#library tk AB w shelf|파티 날 서재. 문을 닫자마자 쏟아지는 고백.
 B wj|애슐리, 나 당신을 사랑해요!
 A so|…저는 멜라니와 결혼합니다.
 B sa|왜 저한테 미리 말 안 했어요?
 A sc|말하면 흔들릴까 봐요.
-#fire tk B r|전쟁이 지나간 뒤, 잿더미가 된 고향.
+#fire tk B r fire|전쟁이 지나간 뒤, 잿더미가 된 고향.
 B ns|아무것도 없네. 정말 아무것도.
 B sa|그래도 흙은 남았어.
 B oa|일어나, 스칼렛. 네가 다 살려 내는 거야.
 @쓰루 더 도어|레니|샬롯|#a9c4e4,#ffffff,#f7ead2,#8a5636;t;;collar:#ffffff;robe:#f7ead2 sash:#6b86b5 hair:8;0
 ~일에 지친 남편 레니와 소설이 막힌 아내 샬롯.
-#magic tk B v|이상한 소리에 다용도실 문을 열어 본 샬롯.
+#magic tk B v door|이상한 소리에 다용도실 문을 열어 본 샬롯.
 B ow|세탁기 소리가 왜 말발굽 같지?
 B ow|어머, 성이잖아. 내가 쓴 그 성!
 B oj|잠깐, 저 왕자님 턱도 내가 쓴 그대로야!
-#room tk AB b|문 이쪽, 자정이 다 되어 들어온 남편.
+#room tk AB b sofa|문 이쪽, 자정이 다 되어 들어온 남편.
 A so|미안. 회의가 또 길어졌어.
 B sn|괜찮아. 나도 멀리 갔다 왔거든.
 A wo|어디를? 나도 데려가지.
 B lh/hg|…그 말, 기다렸어.
 @고래고래|민우|영민|#8c1f38,#1f1e25,#2b2f3f,#efe9df;t;;open:#a83248;stripe:#4a0f1e hair:18;0
 ~고교 밴드 친구들이 목포에서 자라섬까지 걸어가기로 한다.
-#field wa AB w|버스킹을 하며 걷는 길. 영민은 말을 잃었다.
+#field wa AB w bench|버스킹을 하며 걷는 길. 영민은 말을 잃었다.
 A jn|야, 하늘 좀 봐라. 완전 우리 편이다.
 A oh|대답 안 해도 돼. 고개만 끄덕여.
 B jh|…
 A jj|봤다! 방금 웃었지?
-#stage du AB p|마침내 자라섬 무대. 모두가 영민을 바라본다.
+#stage du AB p mic|마침내 자라섬 무대. 모두가 영민을 바라본다.
 A oo|못 하겠으면 내가 할게.
 B oc|…아니.
 A wo|너 지금 말했어?
 B tj|내가 부를게. 목 터지게.
-@에드거 앨런 포|그리스월드|포|#26252c,#ffffff,#33323a,#17161b;t;;cravat:#8d8f98;long lapel:#3a3842 vest:#4a4b52 hair:20;1
+@에드거 앨런 포|그리스월드|포|#f4f2ee,#f4f2ee,#26252c,#17161b;t;;cravat:#26252c;long lapel:#26252c vest:#33323a hair:20;1
 ~천재 시인 포와 그를 견디지 못한 비평가 그리스월드.
-#library cl AB r|낭독회가 끝난 뒤, 두 사람의 첫 충돌.
+#library cl AB r shelf|포가 새 시 ‘까마귀’를 읽는다. 그리스월드가 책을 덮는다.
 B op|제 글이 불편하셨나 봅니다.
 A ap|어둠을 팔아 박수를 받는 글이더군.
 B ao|어둠은 원래 있었습니다. 저는 불만 켰지요.
 A an|그 불, 내가 꺼 주지.
-#night bk AB b|홀로 남은 그리스월드의 책상에 까마귀 그림자가 앉는다.
+#black bk AB b desk|홀로 남은 그리스월드의 책상에 까마귀 그림자가 앉는다.
 A no|이름을 지웠는데. 분명히 지웠는데.
 B nc|읽는 사람까지 지우지는 못하셨군요.
 A sc|…다들 당신만 읽어.
 B sh|그럼 당신은 누가 읽어 주지요?
 @오! 캐롤|델|마지|#f7a9b8,#ffffff,#f7a9b8,#ffffff;s;;collar:#ffffff;robe sash:#ffffff hair:7;2
 ~1960년대 휴양지. 신랑 없이 신혼여행을 온 마지와 인기 가수 델.
-#sea mf AB p|부잣집 아가씨라는 소문을 들은 델이 다가온다.
+#sea mf AB p table|부잣집 아가씨라는 소문을 들은 델이 다가온다.
 A po|이 해변에서 제일 빛나는 분이군요.
 B pw|저요? 저 지금 콧물 닦았는데요.
 A jw|그것마저 영화 같아요!
 B hl|…방금 그거, 연습한 말이죠?
-#stage cl AB r|델의 노래에 숨은 비밀이 들통난다.
+#stage cl AB r mic|델의 노래에 숨은 비밀이 들통난다.
 B oa|그 노래들, 당신이 쓴 게 아니라면서요?
 A wa|목소리는 내 거예요! 목소리는!
 B so|저는 진짜가 듣고 싶었어요.
 A ch|…반주 없이 한 곡, 불러 볼게요.
 @나폴레옹|탈레랑|나폴레옹|#24408c,#ffffff,#f3f0e8,#17161b;t;bicorne:#1f1e25:#f1c25c;cravat:#ffffff;tails lapel:#a82a35 epaul:#f1c25c vest:#f3f0e8 hair:14;0
 ~노련한 정치가 탈레랑이 야심 찬 장교를 알아본다.
-#paris tk AB w|둘의 위험한 악수.
+#paris tk AB w table|둘의 위험한 악수.
 A po|장군은 싸움을, 저는 식탁을 맡지요.
 B po|식탁에서 나라를 얻는다고?
 A pw|대개는 디저트가 나올 때쯤입니다.
 B pj|마음에 드는군, 탈레랑.
-#hall kn AB r|황제가 되는 날. 왕관을 스스로 집어 든다.
+#hall kn AB r throne|황제가 되는 날. 왕관을 스스로 집어 든다.
 A oa|교황께서 씌워 주실 차례입니다.
 B oa|내가 얻은 것을 왜 남의 손에 맡기지?
 A wp|…멋진 장면이군요, 폐하.
 A np/bk|멈출 줄 아는 분이었다면 더 좋았을 텐데.
-@붉은 정원|빅토르|지나|#c8364f,#ffffff,#c8364f,#26201c;t;;;robe sash:#7a1f33 hair:13;0|이반|#7fa3c9,#ffffff,#5a5f6a,#4a3326;s;;ribbon:#c2412f;buttons:#fff6ea hair:20;2
+@붉은 정원|빅토르|지나|#c8364f,#ffffff,#c8364f,#26201c;t;;;robe sash:#7a1f33 hair:13;0|이반|#33405f,#ffffff,#33405f,#26201c;t;;ribbon:#8a4a5a;vest:#4a5a80 buttons:#fff6ea hair:20;2
 ~1830년 여름. 소년 이반은 옆집 지나에게 첫눈에 반한다.
-#library mt BC w|아버지의 서재에서 원고를 몰래 읽는 두 사람.
-C ohl|아버지 책상은 만지면 안 되는데…
-B ohl|그러니까 더 재미있지. 다음 장!
-C ohj|지나, 당신에게 장미 정원을 만들어 줄게요.
-A cwn+A|거기, 내 원고를 들고 있군.
-#garden tk AB r|장미가 핀 정원. 이반은 담 뒤에서 둘을 본다.
-B nps|소설 속 그 여자, 저를 닮았던데요.
-A nls|소설은 소설일 뿐이오.
-B sls|그럼 왜 제 눈을 못 보세요?
+#garden mt BC w rose|장미가 가득한 옆집 정원. 이반이 지나를 처음 만난다.
+C owl|…장미가 말을 하는 줄 알았어요.
+B ohj|어머, 장미가 사람을 훔쳐보기도 하나요?
+C owj|제가 정원을 만들어 드릴게요. 더 붉은 걸로요.
+B ohl|그 약속, 꽃이 다 지기 전에 지켜요.
+#house dc AB r arch|무도회 밤. 빅토르와 붉은 드레스의 지나가 왈츠를 춘다.
+B npl|발을 보지 마세요. 저를 보세요.
+A lho|그게 더 위험한 일 같소만.
+B lhl|그럼 한 곡만 더 위험해져요.
 C sws+C|…아버지?
 @세종, 1446|세종|소헌왕후|#2f7a6a,#ffffff,#c2412f,#17161b;t;;;robe sash:#e8b84a vcollar:#e8b84a hair:12;1
 ~왕이 될 줄 몰랐던 셋째 아들 이도와 그의 왕후.
-#palace hg AB b|왕후의 아버지가 억울하게 세상을 떠난 밤.
-A sc|왕이 되어 그대의 아비 하나를 못 지켰소.
-B tc|우셔도 됩니다. 오늘은 아무도 안 봅니다.
-A tt|그대가 보고 있지 않소.
-B ch|저는 못 본 걸로 하겠습니다.
-#sarang tk AB w|눈이 멀어 가는 임금이 마지막 글자를 다듬는다.
+#palace mf AB n throne|즉위하는 날. 스물두 살의 이도가 왕좌 앞에 선다.
+A so|이 자리가 이렇게 무거운 줄 몰랐소.
+B oh|무거우시면 나누어 드시지요.
+A ls|…이 옷 안에서 나를 잃을까 겁이 나오.
+B ho|그때마다 제가 이름을 불러 드리겠습니다.
+#sarang tk AB w seo|눈이 멀어 가는 임금이 마지막 글자를 다듬는다.
 B so|전하, 불을 더 밝힐까요?
 A ho|밝히지 않아도 되오. 이미 다 외웠으니.
 B st|백성은 눈을 얻는데, 전하는…
 A ht|그럼 되었소. 셈이 맞지 않소?
-@랭보|베를렌느|랭보|#6a7a5a,#ffffff,#8a7a5a,#4a3326;t;;ribbon:#c2412f;vest:#4f5a3f lapel:#58674a hair:20;2|들라에|#b5764a,#fff6ea,#6b5a4c,#4a3326;t;newsboy:#8a7a5a:#6b5f48;;vest:#7a6a4a hair:14;0
+@랭보|베를렌느|랭보|#2b2a30,#ffffff,#8a6a4a,#4a3326;s;;ribbon:#5a4038;vest:#2b2a30 buttons:#c9a45a hair:20;2|들라에|#e6dcc4,#fff6ea,#d8ccb0,#4a3326;t;;tie:#5a4038;long lapel:#a5835c hair:14;0
 ~시인 베를렌느의 앞에 겁 없는 소년 시인 랭보가 나타난다.
-#cafe mt AB w|파리의 술집, 초록빛 술잔 앞의 첫 만남.
+#cafe mt AB w bar|파리의 술집, 초록빛 술잔 앞의 첫 만남.
 B npo|다들 죽은 시를 읽고 있네요.
 A wpo|…자네가 그 편지를 쓴 랭보인가?
 B wpo|진짜 시를 찾으러 가요. 지금 당장.
 A joo|비 오는데? …좋아, 가지!
-#desert tk AC v|세월이 흐른 뒤, 랭보의 마지막 시를 찾아온 두 사람.
-C sos|그 녀석이 정말 시를 그만뒀을까요?
-A cos|시가 그를 놓아주지 않았을 걸세.
-C sow|여기, 상자 안에 종이가 있어요!
-A tot|랭보… 이제야 답장을 읽는구나.
-@더 캐슬|하워드 홈즈|벤자민|#7a6a4f,#ffffff,#5a4a3c,#3a2a20;t;newsboy:#7a6a4f:#5f523c;;vest:#5f523c lapel:#6b5c44 hair:20;0
+#desert bk ABC v bench|나무 벤치 앞에 나란히 선 세 사람. 랭보의 시를 읽는다.
+C soh|여기, 상자 안에 종이가 있어요!
+A toh|…초록이라고 적었구나. 그 녀석답게.
+B ohl|거봐요. 시는 안 끝났다니까요.
+A tlh|랭보, 이제야 답장을 읽는구나.
+@더 캐슬|하워드 홈즈|벤자민|#4c4f5a,#ffffff,#3f424c,#2c2630;t;;tie:#7a3a40;vest:#5a5d68 lapel:#3f424c hair:20;0
 ~1893년 박람회로 들뜬 시카고. 친절한 신사의 호텔 ‘캐슬’.
-#night mt AB b|가방을 잃어버린 벤자민에게 홈즈가 다가온다.
+#night mt AB b lampb|가방을 잃어버린 벤자민에게 홈즈가 다가온다.
 B hs|전 재산이 든 가방이었어요…
 A hw|마침 빈방이 하나 있습니다. 아주 조용한 방이.
 B hl|초면에 이렇게 친절하셔도 되나요?
 A po|이 도시가 워낙 불친절해서요.
-#castle cl AB r|잠긴 방들 사이에서 벤자민이 거울 같은 얼굴을 본다.
+#black cl AB r stair|잠긴 방들 사이에서 벤자민이 거울 같은 얼굴을 본다.
 B pw|이 호텔, 문이 왜 밖에서 잠기죠?
 A po|안이 더 위험한 사람도 있거든요.
 B ps|저는 당신과 달라요.
 A cn|지난주에도 그렇게 말했지요. 조금 더 크게.
 @메피스토|보세티|메피스토|#1b1a20,#8c1f38,#1b1a20,#17161b;t;horns:#8c1f38;cravat:#8c1f38;long lapel:#8c1f38 hair:18;7
 ~높은 빌딩 숲. 악마 메피스토가 인간을 두고 내기를 건다.
-#night tk B r|빌딩 꼭대기에서 하늘에 말을 거는 메피스토.
+#night tk B r lampb|빌딩 꼭대기에서 하늘에 말을 거는 메피스토.
 B op|내려다보니 어떠십니까? 다들 바쁘지요.
 B op|하나만 골라 보죠. 욕심이 제일 많은 놈으로.
 B oj|아, 고를 것도 없겠네요. 줄을 섰군요.
-#office cl AB n|돈이면 다 된다고 믿는 보세티의 사무실.
+#office cl AB n desk|돈이면 다 된다고 믿는 보세티의 사무실.
 A po|젊음을 판다고? 얼마면 되지?
 B pp|가격표는 없어. 대신 영수증은 꼭 주지.
 A wp|영수증에 뭐라고 적히는데?
 B wh|그건 나중에 읽게 될 거야. 아주 나중에.
-@너를 위한 글자|도미니코|캐롤리나|#f6e0a8,#ffffff,#f6e0a8,#8a5636;t;straw:#f0d08c:#6fa3c9;;robe sash:#6fa3c9 hair:11;2|투리|#b5c4a0,#fff6ea,#7a5638,#4a3326;s;;;buttons:#6b4a33 glasses:#8a5636 hair:20;3
+@너를 위한 글자|도미니코|캐롤리나|#a8708c,#ffffff,#a8708c,#5a3a44;t;;collar:#ffffff;robe sash:#7a4a64 hair:11;2|투리|#8a6a4c,#fff6ea,#6b4e38,#4a3326;s;;;vest:#8a6a4c buttons:#e0c08a glasses:#8a5636 hair:20;3
 ~이탈리아 바닷가 마을 마나롤라. 셋은 어릴 적 친구였다.
-#sea mt AB w|유명 작가가 된 도미니코가 캐롤리나의 원고를 읽는다.
-A hlo|여기 이 문장, 파도 소리가 나.
-B hjo|정말? 끝까지 읽어 줄 거지?
-C hwa+C|잠깐! 파도는 초당 스무 번 치지 않아!
-B hjn|투리, 그건 비유라는 거야.
-#library tk ABC p|앞이 흐려지는 캐롤리나를 위한 단 하나의 기계.
+#sea mt AC w arch|투리의 발명 방. 첫 글감 ‘소나기’를 두고 티격태격한다.
+A pol|소나기는 갑자기 와야 해. 사랑처럼.
+C woa|갑자기라니! 구름의 속도를 재면 삼 분 전에 안다고!
+A hoj|그 삼 분 동안 뭘 할 건데?
+C owj|…우산을 하나만 챙기겠지.
+#library tk ABC p type|앞이 흐려지는 캐롤리나를 위해 만든 단 하나의 기계.
 C osl|눌러 봐. 눈을 감고도 쓸 수 있어.
 B owl|글자가… 손끝에서 만져져.
 A ttl|봐, 네 이야기는 아직 안 끝났어.
 B tth|첫 문장은 너희 둘 이야기로 할래.
 @위 윌 락 유|카쇼기|킬러 퀸|#8c1f6a,#f1c25c,#8c1f6a,#1b1a20;t;crown:#f1c25c:#ff6fa5;;robe sash:#f1c25c ruffle:#f1c25c hair:7;4
 ~진짜 악기가 금지된 먼 미래. 킬러 퀸이 세상을 다스린다.
-#lab kn AB v|비밀경찰 대장 카쇼기의 보고 시간.
+#lab kn AB v lab|비밀경찰 대장 카쇼기의 보고 시간.
 A oa|폐하, 어디선가 기타 소리가 났다고 합니다.
 B wa|기타? 그 단어를 어디서 배웠지?
 A wa|저, 저는 방금 잊었습니다!
 B wp|좋아. 그 소리도 잊게 만들어.
-#stage du AB p|전설의 기타가 깨어나고, 발 구르는 소리가 번진다.
+#stage du AB p mic|전설의 기타가 깨어나고, 발 구르는 소리가 번진다.
 B wa|저 쿵쿵 소리는 뭐야! 당장 꺼!
 A wa|폐하, 그런데 제 발이 멈추지 않습니다!
 B ww|…내 발도 왜 이러지?
 A jj|이거, 꽤 좋은데요?
 @로빈|로빈|루나|#c4b2ea,#ffffff,#c4b2ea,#ffffff;t;;collar:#ffffff;robe sash:#ffd35c hair:9;0|레온|#c9d4da,#8fc3e0,#8d95ab,#5a6478;t;helmet:#c9d4da:#6fa3c9;high:#b4c1c9;zip:#ffd35c belt:#8d95ab hair:17;7
 ~지구를 떠나온 우주 벙커. 과학자 아빠와 소설가를 꿈꾸는 딸, 집사 로봇.
-#space tk ABC b|저녁 식탁의 말다툼. 로봇 레온이 안절부절못한다.
+#space tk ABC b bunk|저녁 식탁의 말다툼. 로봇 레온이 안절부절못한다.
 A aow|소설 말고 열역학 책을 읽으라고 했지!
 B aaw|아빠는 별을 보면서 온도만 재잖아!
 C aaw|두 분, 감자가 식고 있습니다. 섭씨 사십 도.
 B njj|봐, 레온도 온도만 재!
 A noj|…감자는 따뜻할 때 먹어야 하는 거다.
-#lab hg AB w|귀환을 앞둔 마지막 밤.
+#lab hg AB w bunk|귀환을 앞둔 마지막 밤.
 A oos|루나, 네 소설 말이다. 다 읽었다.
 B lws|진짜? 과학적으로 틀린 거 있었어?
 A tos|열두 군데. 그런데 하나도 안 고쳤다.
 B tts|…아빠, 우리 내일도 같이 저녁 먹자.
 @머더 발라드|마이클|사라|#1f1e25,#a82a35,#1f1e25,#17161b;t;;open:#a82a35;lapel:#33323c robe hair:18;1
 ~지난 사랑을 잊지 못한 사라와 다정한 남편 마이클.
-#park mt AB w|비틀거리던 밤, 둘의 첫 만남.
+#park mt AB w bench|비틀거리던 밤, 둘의 첫 만남.
 A oh|괜찮아요? 신발이 짝짝이인데.
 B wj|오늘 제 인생이 다 짝짝이예요.
 A hj|저는 시를 가르쳐요. 짝짝이 전문이죠.
 B hh|…그럼 좀 걸을래요?
-#room cl AB r|숨겨 온 만남이 드러난 밤.
+#black cl AB r table|숨겨 온 만남이 드러난 밤.
 A so|아니라고 해 줘. 그럼 믿을게.
 B sc|…
 A aS|왜 아무 말도 안 해, 사라.
 B st|거짓말은 이제 못 하겠어.
 @라파치니의 정원|라파치니|베아트리체|#b48ad6,#ffffff,#b48ad6,#5d3a63;t;flower:#cdbdec:#8c5ab5;;robe sash:#6a3f8a hair:13;5
 ~높은 담 안, 독이 든 꽃과 함께 자란 딸.
-#garden tk AB v|나비 한 마리가 베아트리체의 손끝에 앉는다.
+#garden tk AB v rose|나비 한 마리가 베아트리체의 손끝에 앉는다.
 B ol|아버지, 나비가 또 잠들었어요.
 A co|아름다운 것은 원래 가까이 오지 못한단다.
 B cs|저는 아름답고 싶은 게 아니에요.
 A sn|이 안에서는 아무도 너를 해치지 못해.
-#garden cl AB r|담 너머 세상을 본 딸이 문 앞에 선다.
+#garden cl AB r rose|담 너머 세상을 본 딸이 문 앞에 선다.
 A aa|나가면 네가 다친다! 아니, 네가 해친다!
 B ac|그래도 제 발로 다쳐 볼래요.
 A ts|네 엄마도 그 문으로 나갔다.
 B tt-B|그럼 엄마가 본 하늘을 저도 볼게요.
 @포미니츠|뮈체|제니|#8fa0b5,#8fa0b5,#8fa0b5,#4a3b3f;t;;;pocket:#7b8ca2 hair:2;1
 ~독일의 교도소. 거친 재소자 제니에게 피아노 천재성이 있다.
-#jail cl AB r|첫 수업 날, 교도관 뮈체와 제니의 충돌.
+#jail cl AB r bars|첫 수업 날, 교도관 뮈체와 제니의 충돌.
 A oa|수업을 들으려면 손부터 내밀어. 수갑이야.
 B oa|내 손에 손대지 마.
 A aa|여기선 모두 똑같은 규칙이다.
 B wa|그럼 똑같이 내버려 둬!
-#stage tk B w|콩쿠르 결선. 주어진 시간은 단 사 분.
+#black tk B w piano|콩쿠르 결선. 주어진 시간은 단 사 분.
 B oc|…사 분이면 충분해.
 B oa|악보대로는 안 칠 거야.
 B oj|잘 들어. 이게 나야!
 A wc+A|저 아이… 저렇게 웃을 줄도 아는군.
 @레드북|로렐라이|안나|#c8364f,#ffffff,#c8364f,#4a2c2a;t;;collar:#ffffff;robe sash:#7a1f33 hair:6;3
 ~보수적인 런던. 솔직해서 파혼당한 안나가 문학회의 문을 두드린다.
-#salon mt AB p|여성 문학회 ‘로렐라이 언덕’의 첫날.
+#salon mt AB p sofa|여성 문학회 ‘로렐라이 언덕’의 첫날.
 B hw|저, 제 이야기는 조금… 많이 야한데요.
 A jw|어머, 그걸 왜 이제 말해요?
 B jw|쫓아내시는 거 아니에요?
 A jj|앉아요. 1장부터 큰 소리로!
-#court tk AB r|책 때문에 법정에 서기 전날 밤.
+#court tk AB r bars|책 때문에 법정에 서기 전날 밤.
 A so|미친 척하면 풀어 준대요. 어떻게 할래요?
 B sc|거짓말로 나오면 다음 책은 못 쓰잖아요.
 A tc|그 책, 내가 첫 번째로 살게요.
 B th|아니요. 첫 권은 선물할래요.
 @엘리펀트 송|그린버그|마이클|#c9d4da,#ffffff,#c9d4da,#ffffff;t;;;pocket:#b4c1c9 hair:20;2|피터슨|#f6f8fb,#ffffff,#f6f8fb,#ffffff;t;;collar:#c9d4da;robe sash:#8fa0b5 hair:12;0
 ~정신 병원의 의사가 사라졌다. 마지막 목격자는 환자 마이클.
-#office tk AB n|원장 그린버그와 마이클의 첫 대면.
+#office tk AB n desk|원장 그린버그와 마이클의 첫 대면.
 A ono|로렌스 박사가 어디 있는지 알고 있지?
 B onp|코끼리 임신 기간이 얼마나 되는지 아세요?
 A ano|지금 그게 중요한가?
 B wpo|스물두 달이요. 기다리는 것도 재능이죠.
-#office tk ABC b|게임의 조건을 거는 마이클, 불안한 간호사 피터슨.
+#office tk ABC b desk|게임의 조건을 거는 마이클, 불안한 간호사 피터슨.
 C ons|선생님, 저 아이 기록부터 보셔야 해요.
 B ops|안 돼요. 간호사님은 나가 주세요. 그게 규칙이에요.
 A nos|…피터슨, 잠시만 자리를 비켜 줘요.
@@ -2629,12 +2633,12 @@ C sos-C|초콜릿은, 주지 마세요. 꼭이요.
 B hhs|드디어 저만 봐 주시네요.
 @은하철도의 밤|캄파넬라|조반니|#6b5a4c,#fff6ea,#5a4a3c,#4a3326;t;newsboy:#7a6a58:#5a4c3e;scarf:#c9a878;pocket:#5a4a3c hair:20;1
 ~별 축제의 밤, 외로운 조반니가 은하를 달리는 기차에 오른다.
-#train tk AB w|눈을 뜨니 맞은편에 단짝 친구가 앉아 있다.
+#train tk AB w train|눈을 뜨니 맞은편에 단짝 친구가 앉아 있다.
 B ow|캄파넬라? 우리 언제 기차에 탔지?
 A ho|방금. 네가 별을 보다 잠들었거든.
 B hj|창밖 좀 봐! 은하수에 진짜 물이 흘러!
 A lh|응. 그래서 내 옷이 조금 젖었나 봐.
-#space bk AB v|종점이 가까워진다.
+#space bk AB v train|종점이 가까워진다.
 B ho|우리 끝까지 같이 가는 거지?
 A co|조반니, 진짜 행복이 뭐라고 생각해?
 B cw|몰라. 그래도 같이 찾으면 되잖아.
@@ -2642,84 +2646,84 @@ A tt-A|…너는 꼭 찾을 거야.
 B ts|캄파넬라? 캄파넬라!
 @아몬드|심박사|윤재|#4a5f8f,#ffffff,#3a3f58,#ffffff;t;;collar:#ffffff;pocket:#3f5280 buttons:#fff6ea hair:14;1
 ~머릿속 ‘아몬드’가 작아 감정을 잘 모르는 소년 윤재.
-#bakery mf AB w|혼자가 된 윤재에게 위층 빵집 아저씨가 빵을 내민다.
+#bakery mf AB w oven|혼자가 된 윤재에게 위층 빵집 아저씨가 빵을 내민다.
 A on|크림빵이랑 단팥빵 중에 뭐가 좋니?
 B on|좋다는 게 어떤 건지 잘 모르겠어요.
 A hn|그럼 둘 다 먹고 하나만 또 먹고 싶으면, 그거야.
 B hw|…크림빵이요.
-#bakery hg AB b|친구를 구하고 돌아온 윤재의 볼이 젖어 있다.
+#bakery hg AB b oven|친구를 구하고 돌아온 윤재의 볼이 젖어 있다.
 B wt|아저씨, 눈에서 물이 나요. 고장인가요?
 A tt|아니. 이제야 제대로 켜진 거란다.
 B tw|이상해요. 아픈데 따뜻해요.
 A ht|그게 살아 있다는 맛이야. 빵보다 세지.
 @시데레우스|갈릴레오|케플러|#4a7a8a,#ffffff,#5a4a3c,#3a2a20;t;;ruff:#ffffff;vest:#2f5a68 lapel:#3d6674 hair:19;2|마리아|#3a3f4c,#ffffff,#3a3f4c,#26201c;t;;collar:#ffffff;robe sash:#5a6070 hair:12;0
 ~수학자 갈릴레오에게 케플러라는 낯선 이의 편지가 온다.
-#study tk AB w|얼굴도 모르는 두 사람이 편지로 다툰다.
+#starry tk AB w tele|얼굴도 모르는 두 사람이 편지로 다툰다.
 B ajo|태양이 가운데 있다고 상상해 보세요!
 A ajo|상상은 증명이 아니오. 여기, 여기, 또 여기 틀렸소.
 B awo|세 군데나 읽어 주셨네요! 답장이다!
 A nho|…다음 편지는 언제 오나.
-#church tk AC r|재판을 앞둔 갈릴레오에게 수녀가 된 딸이 찾아온다.
+#church tk AC r altar|재판을 앞둔 갈릴레오에게 수녀가 된 딸이 찾아온다.
 C cos|아버지, 거짓이라고 말하면 살 수 있어요.
 A cos|마리아, 망원경을 들여다봤니?
 C cot|…네. 달에 산이 있었어요.
 A hot|그럼 됐다. 이제 너도 아는구나.
 @인터뷰|유진 킴|싱클레어|#c9c2b4,#ffffff,#5a5248,#3a2a20;t;;ltie:#6b4a33;cardi lapel:#b0a898 buttons:#5a5248 hair:20;0|조안|#f3dfe6,#ffffff,#f3dfe6,#8a5636;t;;collar:#ffffff;robe sash:#a9c4e4 hair:8;0
 ~추리 작가 유진 킴의 사무실. 보조 작가 지원자가 찾아온다.
-#office tk AB n|평범하게 시작된 인터뷰.
+#black tk AB n desk|평범하게 시작된 인터뷰.
 A ooo|자, 여기 유서가 한 장 있습니다. 읽어 보세요.
 B owo|…이건 사건 기록이잖아요.
 A noo|이걸로 이야기를 지어 볼까요, 싱클레어 씨?
 B nno|제 이름을 왜 그렇게 부르세요?
-#sea hg BC b|기억의 바닷가. 누나 조안이 부르는 소리.
+#sea hg BC b rock|기억의 바닷가. 누나 조안이 부르는 소리.
 C oss|파도가 여기까지 오면 돌아가자.
 B ots|싫어. 집에 가면 또 무섭잖아.
 C oth|그럼 이야기를 해 줄게. 옛날 바닷가에…
 A ctt+A|이제 들리는군요. 진짜 당신의 목소리가.
 @98퍼센트|주피터|엑스|#dfe6f0,#8fc3e0,#dfe6f0,#8d95ab;t;;high:#c4d2e4;zip:#6fa3c9 belt:#8d95ab hair:14;7|이든|#4a5568,#4a5568,#3a4252,#1f1e25;t;kepi:#4a5568:#8fa0b5;;belt:#26252d patch:#6b788c hair:17;0
 ~전쟁을 끝내려고 만든 존재 ‘엑스’. 완성까지 2퍼센트가 모자란다.
-#lab tk AB b|시험 도중 쓰러졌던 엑스가 눈을 뜬다.
+#lab tk AB b lab|시험 도중 쓰러졌던 엑스가 눈을 뜬다.
 B own|커다란 창으로 달빛이 들어왔어요.
 A wnn|네 회로에 달빛이라는 말은 없어.
 B wsn|그런데 봤어요. 예뻤어요.
 A lsn|…예뻤다고?
-#lab cl AC r|모든 자료를 없애고 떠나라는 명령이 내려온다.
+#lab cl AC r lab|모든 자료를 없애고 떠나라는 명령이 내려온다.
 C ooa|사흘 안에 본부로 가야 합니다. 저건 두고요.
 A aoa|저것이 아니라 엑스야.
 C aow|박사님, 정이 드신 겁니까?
 A coo|모자란 게 그거였어. 이 퍼센트.
 @문스토리|이헌|용|#f3f3f1,#ffd35c,#dfe6f0,#ffffff;t;;;hood:#ffe9a6 star:#ffd35c hair:20;7
 ~사라진 만화가 이헌은 이제 밤마다 택시를 몬다.
-#night mt AB w|뜻밖의 사고로 만난 두 사람.
+#night mt AB w lampb|뜻밖의 사고로 만난 두 사람.
 A wj|괜찮아요? 어디 다친 데 없어요?
 B wj|괜찮아요! 저 달에서 떨어졌거든요.
 A no|…병원부터 갑시다.
 B nj|달에는 병원이 없어요. 대신 방아가 있죠!
-#moon hg AB v|옥상에서 달을 보는 밤. 멈췄던 만화 이야기.
+#moon hg AB v roof|옥상에서 달을 보는 밤. 멈췄던 만화 이야기.
 B so|그 토끼는 왜 마지막 화가 없어요?
 A so|그리던 사람이 도망쳤거든.
 B hh|그럼 제가 기다릴게요. 달은 매일 오니까.
 A th|…연필이 어디 있더라.
 @빈센트 반 고흐|빈센트 반 고흐|테오|#5a6b8a,#ffffff,#4a5570,#26201c;t;;tie:#c9a45a;vest:#4a5570 lapel:#4c5c7a hair:15;3
 ~화가 빈센트와 그를 믿어 준 단 한 사람, 동생 테오.
-#field tk AB w|해바라기가 가득한 아를에서 보낸 편지.
+#field tk AB w easel|해바라기가 가득한 아를에서 보낸 편지.
 A jo|테오, 노란색을 다 써 버렸어. 또 보내 줘!
 B jh|지난주에 보낸 걸 벌써?
 A jh|해가 너무 많이 떠서 어쩔 수 없었어.
 B hh|알았어. 해만큼 보낼게, 형.
-#starry du AB v|형이 떠난 뒤, 테오가 그림들을 벽에 건다.
+#starry du AB v frames|형이 떠난 뒤, 테오가 그림들을 벽에 건다.
 B ct|형, 오늘 전시회 열었어. 사람들이 왔어.
 A so|뭐래? 물감이 너무 두껍대?
 B ot|아니. 다들 아무 말도 못 하고 서 있어.
 A tt|…그거면 됐다, 테오.
 @보이즈 인 더 밴드|앨런|마이클|#4f7fae,#ffffff,#8a7a5a,#4a3326;t;;;stripe:#2f5a86 buttons:#ffffff hair:15;2
 ~1968년 뉴욕. 친구의 생일 파티에 초대하지 않은 손님이 온다.
-#party mt AB n|문 앞에 선 대학 동창 앨런.
+#party mt AB n swag|문 앞에 선 대학 동창 앨런.
 B ow|앨런? 오늘은 안 온다며.
 A so|지나가는 길에. …손님이 많네.
 B sh|그냥 친구들이야. 아주 평범한!
 A nw|저기 두 사람은 왜 손을 잡고 춤을 춰?
-#room cl AB r|전화 놀이. 평생 사랑한 사람에게 전화를 걸 차례.
+#room cl AB r sofa|전화 놀이. 평생 사랑한 사람에게 전화를 걸 차례.
 B oa|규칙은 하나야. 사랑한다고 말할 것.
 A na|이런 잔인한 놀이는 안 해.
 B sa|걸어 봐. 난 네가 누구한테 걸지 알아.
@@ -2730,14 +2734,14 @@ A tw|여보세요. …여보, 나야. 집에 가고 싶어.
 =줄리엣|#fdf3f0,#ffffff,#f7b3c1,#f7b3c1;t;flower:#ffffff:#f7b3c1;;robe sash:#f7b3c1 hair:13;0
 =파리스|#8a6ab0,#ffffff,#5d3a7a,#26201c;t;bicorne:#5d3a7a:#ffd35c;cravat:#ffffff;long lapel:#ffd35c hair:21;2
 ~이야기꾼 플레이어가 혼자 여러 역을 맡아, 유명한 연인의 뒷이야기를 연다.
-#party tk ABC p|캐퓰렛 집안의 가면무도회. 플레이어가 쉴 새 없이 옷을 갈아입는다.
+#party tk ABC p col|캐퓰렛 집안의 가면무도회. 플레이어가 쉴 새 없이 옷을 갈아입는다.
 A@캐퓰렛 pno|어서들 오시오! 티볼트, 인상 좀 펴라.
 B pap|숙부님, 몬태규 쪽 놈들이 섞여 있습니다.
 A@로미오 lap|저기 저 아가씨는 누구지? 이름이 뭘까?
 A@줄리엣 lwj|저 사람은 누구예요, 유모?
 C hap|저 둘은 바쁘고. 넌 춤 안 춰, 티볼트?
 B hap|…원수와는 안 춘다.
-#moon hg BC v|유명한 발코니가 아니라, 그 아래 골목에서.
+#moon hg BC v lampb|유명한 발코니가 아니라, 그 아래 골목에서.
 C oop|네 칼, 오늘은 왜 안 뽑아?
 B olp|네가 웃으니까. 겨눌 데가 없어.
 C olh|그럼 평생 웃어야겠네.
@@ -2745,27 +2749,27 @@ A@파리스 poo+A|거기 누구요? 아, 나는 줄리엣과 결혼할 파리스
 A cot|…별이 어긋난 건, 저 둘만이 아니었습니다.
 @웨스턴 스토리|조니 링고|제인 존슨|#b5764a,#fff6ea,#8a5636,#5a3a28;t;cowboy:#8a5636:#e2475b;bandana:#e2475b;vest:#6b4a33 robe hair:9;3
 ~사막 한가운데 술집 ‘다이아몬드 살롱’. 주인 제인이 현상금 사냥을 꾸민다.
-#bar mf AB r|문을 박차고 들어온 서부의 저승사자.
+#bar mf AB r saloon|문을 박차고 들어온 서부의 저승사자.
 A po|나, 조니 링고다. 다들 떨어도 좋아.
 B pw|저기… 문은 물어 주셔야 하는데요.
 A wo|뭐? 이 문이 얼만데.
 B wp|현상금이랑 똑같네요. 우연히도!
-#west cl AB r|황야의 결투. 셋을 세면 총을 뽑기로 한다.
+#west cl AB r cact|황야의 결투. 셋을 세면 총을 뽑기로 한다.
 A po|하나, 둘…
 B wa|잠깐! 셋에 뽑아요, 셋 하고 뽑아요?
 A wo|…그걸 이제 물으면 어떡하나.
 B jj/dc|그럼 오렌지나 먹고 다시 할까요?
 @아서 새빌의 범죄|아서 새빌|시빌|#e8d9f0,#ffffff,#e8d9f0,#ffffff;t;flower:#ffffff:#cdbdec;;robe sash:#a98ac9 hair:8;2
 ~결혼을 앞둔 신사 아서가 파티에서 손금을 본다.
-#salon tk A d|손금을 본 사람의 얼굴이 하얗게 질렸다.
+#salon tk A d sofa|손금을 본 사람의 얼굴이 하얗게 질렸다.
 A hw|결혼 운이라도 나쁩니까? 하하.
 A wo|…왜 제 손을 놓으십니까?
 A ws|제가, 누구를요?
-#garden tk AB b|또 미뤄진 결혼. 시빌이 까닭을 묻는다.
+#garden tk AB b rose|또 미뤄진 결혼. 시빌이 까닭을 묻는다.
 B so|이번엔 왜 미루는 거예요?
 A so|먼저 끝내야 할 일이 하나 있어서요.
 B ls|제 손금엔 뭐라고 쓰여 있어요?
-A lh|…아주 좋은 사람을 만난다고요. 늦게요.`.split('\n@').map((b,i)=>{const sp=(n,q,t)=>{q=q.split(';');return{n,hc:+q[5],fit:{id:'~'+t+n,t:'',n,c:q[0].split(','),s:q[1],h:q[2].split(':'),k:q[3].split(':'),x:q[4].split(' ').filter(Boolean).map(e=>e.split(':'))}}},[h,...r]=(i?b:b.slice(1)).split('\n'),[t,a,o,c,o2,c2]=h.split('|'),P={a:[{n:a}],b:o,o:[sp(o,c,t)],sc:[]};if(o2)P.o.push(sp(o2,c2,t));for(const l of r){const q=l.slice(1);if(l[0]==='~')P.i=q;else if(l[0]==='='){const[n,s]=q.split('|');P.a.push(sp(n,s,t))}else if(l[0]==='#'){const[d,n]=q.split('|'),[bg,act,cast,li]=d.split(' ');P.sc.push({bg,act,cast,li,n,L:[]})}else{const m=l.match(/^([ABC])(?:@([^|]*) )? ?([a-zS]+)([+-][ABC])?(?:\/([a-z]+))?\|(.*)$/);if(!m)throw Error(t+' '+l);P.sc.at(-1).L.push({w:m[1],r:m[2]?P.a.findIndex(e=>e.n===m[2]):0,f:m[3].toLowerCase(),m:m[4],act:m[5],s:m[6]})}}return[t,P]}));
+A lh|…아주 좋은 사람을 만난다고요. 늦게요.`.split('\n@').map((b,i)=>{const sp=(n,q,t)=>{q=q.split(';');return{n,hc:+q[5],fit:{id:'~'+t+n,t:'',n,c:q[0].split(','),s:q[1],h:q[2].split(':'),k:q[3].split(':'),x:q[4].split(' ').filter(Boolean).map(e=>e.split(':'))}}},[h,...r]=(i?b:b.slice(1)).split('\n'),[t,a,o,c,o2,c2]=h.split('|'),P={a:[{n:a}],b:o,o:[sp(o,c,t)],sc:[]};if(o2)P.o.push(sp(o2,c2,t));for(const l of r){const q=l.slice(1);if(l[0]==='~')P.i=q;else if(l[0]==='='){const[n,s]=q.split('|');P.a.push(sp(n,s,t))}else if(l[0]==='#'){const[d,n]=q.split('|'),[bg,act,cast,li,st]=d.split(' ');P.sc.push({bg,act,cast,li,st,n,L:[]})}else{const m=l.match(/^([ABC])(?:@([^|]*) )? ?([a-zS]+)([+-][ABC])?(?:\/([a-z]+))?\|(.*)$/);if(!m)throw Error(t+' '+l);P.sc.at(-1).L.push({w:m[1],r:m[2]?P.a.findIndex(e=>e.n===m[2]):0,f:m[3].toLowerCase(),m:m[4],act:m[5],s:m[6]})}}return[t,P]}));
 /* ═══ 장면 배경: 큼직하고 단순한 그림 ═══ */
 function bdp9(c,k){const W=1024,H=512,R=i=>rnd(i+3),al={house:'castle',diner:'bar',salon:'party',study:'library',park:'forest'}[k]||k;
  if(/^(space|west|sea|field|city|castle|palace)$/.test(al))return scenery(c,W,H,al,'#333','#555');
@@ -2806,50 +2810,110 @@ function bdp9(c,k){const W=1024,H=512,R=i=>rnd(i+3),al={house:'castle',diner:'ba
  case'moon':gr('#0f1838','#2f3f7a','#7a7fb8');st(50,.7);gl(512,170,260,'#ffeec455');o(512,170,112,'#ffeec4');o(476,140,16,'#f0dca8');o(548,196,22,'#f0dca8');o(530,120,10,'#f0dca8');hl(410,22,'#26305c',1.4);hl(456,14,'#1a2247',2.2);break;
  case'cliff':gr('#5a4f8a','#d98a8a','#ffcf9a');o(700,190,60,'#fff1c4');r(0,330,W,190,'#4a6a9a');for(let i=0;i<16;i++)r(R(i)*W,340+R(i+5)*150,60+R(i)*70,4,'#ffffff44',2);pg('#3a3344',[0,120],[250,150],[300,240],[260,330],[330,H],[0,H]);pg('#4a4256',[0,120],[250,150],[190,250],[0,240]);for(let i=0;i<22;i++)o(200+R(i)*700,60+R(i+9)*360,7,'#f7b3c1',4);break;
  case'starry':gr('#1b2f6a','#3f6aa8','#6a9ab0');for(const[x,y,q]of[[200,120,60],[430,190,80],[660,100,56],[860,170,70]])for(let i=4;i>0;i--){c.strokeStyle=i%2?'#ffe39a':'#a9d3ec';c.lineWidth=9;c.beginPath();c.arc(x,y,q*i/4,i,i+5);c.stroke()}for(let i=0;i<7;i++){c.strokeStyle='#8fc3e0aa';c.lineWidth=8;c.beginPath();c.moveTo(0,240+i*16);c.bezierCurveTo(300,170+i*20,600,330+i*8,W,220+i*18);c.stroke()}hl(400,24,'#2a4a5a',1.6);pg('#16242c',[90,H],[190,H],[150,150],[120,240]);for(let i=0;i<9;i++){r(330+i*66,410+R(i)*20,46,60,'#22384a');r(344+i*66,426+R(i)*20,12,14,'#ffd98a')}break;
+ case'black':gr('#17131c','#241d2a');for(let j=0;j<11;j++)for(let i=0;i<14;i++)r(i*78-(j%2?39:0),j*40,74,36,i*7+j*3&2?'#ffffff08':'#ffffff04',3);gl(512,230,360,'#ffe6b02a');floor('#120e16',440);break;
  default:scenery(c,W,H,'room','#7a4a3a','#c98a5c')}}
+/* ═══ 무대 위 세트: 소극장처럼 까만 무대에 꼭 필요한 가구 몇 점만. 장면이 바뀔 때 하나로 합쳐 가볍게 ═══ */
+const SW9='#6b4632',SD9='#4a3024',SG9='#e0b04a',SK8='#2c2630';
+const chr9=(g,x,z,ry=0,c=SW9)=>{const q=G(g,x,0,z);q.rotation.y=ry;bx(q,.3,.04,.28,c,0,.28);bx(q,.3,.34,.04,c,0,.47,-.12);for(const a of[-1,1])for(const b of[-1,1])bx(q,.04,.27,.04,SD9,a*.12,.13,b*.11);return q},
+ tab9=(g,x,z,w=.8,d=.42,c=SW9,h=.42)=>{const q=G(g,x,0,z);bx(q,w,.05,d,c,0,h);for(const a of[-1,1])for(const b of[-1,1])bx(q,.05,h,.05,SD9,a*(w/2-.06),h/2,b*(d/2-.06));return q},
+ lmp9=(q,x,y,z,c='#ffd98a')=>{cy(q,.05,.06,.02,SG9,x,y+.01,z);cy(q,.01,.01,.14,SG9,x,y+.08,z);put(q,new T.ConeGeometry(.08,.09,16),c,x,y+.18,z);bulb(q,x,y+.13,z,.04)},
+ bks9=(q,x,y,z,n=3)=>{for(let i=0;i<n;i++)bx(q,.2,.035,.14,['#c8364f','#4a6c9e','#e8dcc0','#4f8f7a'][i%4],x+(i%2)*.015,y+.02+i*.037,z)},
+ can9=(q,x,y,z,h=.16)=>{cy(q,.03,.035,.02,SG9,x,y+.01,z);cy(q,.018,.018,h,'#fff4e0',x,y+h/2+.02,z);bulb(q,x,y+h+.05,z,.03)},
+ post9=(q,x,z,h=1.5)=>{cy(q,.03,.05,h,'#2c2630',x,h/2,z);sp(q,.1,'#ffeab8',x,h+.06,z);bulb(q,x,h+.06,z,.07)},
+ tree9=(q,x,z,h=1.5,c='#4f8a5c')=>{cy(q,.06,.1,h,SD9,x,h/2,z);for(const[a,b,r]of[[0,.12,.36],[-.27,-.05,.26],[.27,-.02,.28]])sp(q,r,c,x+a,h+b,z,sc(1,.8,.55))},
+ stp9=(q,x,z,n=4,d=1,c='#3b3440')=>{for(let i=0;i<n;i++)bx(q,.3,.14*(i+1),.5,c,x+d*i*.28,.07*(i+1),z);for(let i=0;i<n;i++)cy(q,.015,.015,.4,'#1d1820',x+d*i*.28,.14*(i+1)+.2,z+.2)},
+ frm8=(q,x,w,h,c=SW9)=>{for(const a of[-1,1])bx(q,.09,h,.1,c,x+a*w/2,h/2,0);bx(q,w+.09,.1,.1,c,x,h,0)};
+const ST9={
+ chairs:g=>{chr9(g,-1.72,.2,.4);chr9(g,1.72,.2,-.4);chr9(g,-1.2,0,.1);chr9(g,1.2,0,-.1)},
+ desk:g=>{const q=tab9(g,1.62,.12,.95,.4);lmp9(q,.32,.445,-.05);bks9(q,-.28,.445,-.03);bx(q,.24,.01,.17,'#fff8ea',.02,.45,.06);chr9(g,1.62,-.12,0);cy(g,.02,.02,1.1,SK8,-1.8,.55,0);for(const a of[-1,1])bx(g,.2,.03,.03,SK8,-1.8+a*.08,1.05,0)},
+ type:g=>{const q=tab9(g,1.6,.12,.85,.4,'#3a2a26');bx(q,.3,.1,.24,'#1f1c24',0,.49,0);bx(q,.26,.03,.1,'#3d3844',0,.55,.05);cy(q,.03,.03,.34,'#4d4856',0,.6,-.07,roll(Q));bx(q,.2,.16,.01,'#fff8ea',0,.7,-.08);lmp9(q,.32,.445,-.08);stp9(g,-2.1,.05,4,1)},
+ piano:g=>{const q=G(g,-1.72,0,.05);q.rotation.y=.25;bx(q,.95,.8,.26,'#1f1a22',0,.4,-.05);bx(q,.95,.06,.22,'#1f1a22',0,.42,.17);bx(q,.86,.025,.15,'#fffaf0',0,.46,.18);for(let i=0;i<9;i++)bx(q,.03,.02,.08,'#1f1a22',-.36+i*.09,.475,.15);bx(q,.3,.18,.01,'#fff8ea',0,.62,.1);bx(q,.36,.05,.18,SD9,0,.26,.46);for(const a of[-1,1])bx(q,.04,.24,.04,SD9,a*.14,.12,.46);can9(q,.36,.8,-.03)},
+ cemb:g=>{const q=G(g,1.45,0,.08);bx(q,1.25,.16,.42,'#8a5a34',0,.42);bx(q,1.27,.03,.44,SG9,0,.51);bx(q,.24,.03,.36,'#1f1a22',-.5,.53,0);for(let i=0;i<7;i++)bx(q,.2,.02,.035,'#fffaf0',-.52,.55,-.14+i*.047);for(const a of[-1,1])for(const b of[-1,1])cy(q,.03,.02,.34,SG9,a*.54,.17,b*.14);bx(q,1.2,.4,.02,'#a5703f',.02,.72,-.2,e=>e.rotation.x=-.25);can9(q,.45,.52,.1);stp9(g,-2.1,0,3,1,'#33202c')},
+ throne:g=>{bx(g,2.3,.1,.6,'#7a2a30',0,.05,-.02);bx(g,1.5,.1,.45,'#8c3238',0,.15,-.06);const q=G(g,0,.2,-.1);bx(q,.6,.1,.34,'#a82a35',0,.28);bx(q,.66,.95,.07,'#7a1f2a',0,.55,-.16);bx(q,.54,.8,.03,SG9,0,.6,-.115);bx(q,.44,.68,.03,'#a82a35',0,.6,-.1);sp(q,.09,SG9,0,1.08,-.14);for(const a of[-1,1]){bx(q,.07,.26,.34,'#7a1f2a',a*.32,.4);sp(q,.05,SG9,a*.32,.55,.14);cy(g,.09,.1,2.3,'#a8322f',a*2,1.15,-.1);bx(g,.36,.1,.3,'#2f6a5a',a*2,2.2,-.1)}},
+ bench:g=>{const q=G(g,0,0,-.05);bx(q,1.5,.05,.28,'#8a6a4a',0,.3);bx(q,1.5,.2,.04,'#8a6a4a',0,.5,-.14);for(const a of[-1,1])bx(q,.06,.3,.26,SD9,a*.62,.15);tree9(g,-1.95,-.05,1.35);tree9(g,2,-.1,1.55,'#3f7a52')},
+ lampb:g=>{const q=G(g,0,0,-.08);bx(q,1.2,.05,.26,'#5a4a42',0,.3);for(const a of[-1,1])bx(q,.06,.3,.24,SK8,a*.5,.15);post9(g,-1.75,0,1.6);post9(g,1.85,-.1,1.6)},
+ bed:g=>{const q=G(g,1.55,0,.05);bx(q,1.1,.22,.5,'#6b4632',0,.14);bx(q,1.06,.12,.48,'#e8ddf0',0,.3);bx(q,.24,.09,.36,'#ffffff',.36,.39);bx(q,.6,.05,.5,'#8fa3c8',-.2,.37);bx(q,.07,.6,.54,'#5a3a2a',.56,.3);tab9(g,.72,-.05,.26,.26,SW9,.34);lmp9(g,.72,.37,-.05)},
+ sofa:g=>{const q=G(g,1.5,0,.02),c='#8a4a5a';bx(q,1.1,.2,.42,c,0,.2);bx(q,1.1,.36,.14,c,0,.44,-.16);for(const a of[-1,1])bx(q,.15,.34,.44,c,a*.55,.26);bx(q,.24,.2,.08,'#ffd98a',-.3,.4,-.02,roll(.2));cy(g,.02,.02,1.2,SG9,-1.7,.6,-.05);put(g,new T.ConeGeometry(.18,.2,20),'#ffe6b0',-1.7,1.25,-.05);bulb(g,-1.7,1.14,-.05,.06)},
+ table:g=>{const q=G(g,1.5,0,.08);cy(q,.34,.34,.04,'#fff6ea',0,.42);cy(q,.03,.05,.42,SD9,0,.21);cy(q,.05,.05,.1,'#c8364f',.1,.49,.05);cy(q,.05,.05,.1,'#5f9fc0',-.12,.49,-.03);chr9(g,1.05,-.05,.7);chr9(g,1.98,-.05,-.7)},
+ bar:g=>{const q=G(g,1.45,0,0);bx(q,1.3,.5,.3,'#5f3626',0,.25);bx(q,1.4,.05,.38,'#a5663f',0,.52);for(let i=0;i<5;i++){cy(q,.035,.04,.16,['#5fa06a','#c98a45','#8c1f38','#6fa3c9','#e8c86a'][i],-.5+i*.17,.63,-.05);cy(q,.014,.014,.08,'#2c2630',-.5+i*.17,.74,-.05)}cy(q,.045,.03,.09,'#7fce8f',.42,.6,.06);for(const x of[-1.6,-1.15]){cy(g,.13,.13,.05,'#a82a35',x,.4,.05);cy(g,.02,.02,.4,SK8,x,.2,.05);cy(g,.1,.11,.02,SK8,x,.01,.05)}},
+ mic:g=>{for(const x of[-1.7,1.7]){bx(g,.42,.62,.3,'#1f1a24',x,.31,-.05);cy(g,.14,.14,.02,'#4d4856',x,.2,.11,lie);cy(g,.08,.08,.02,'#4d4856',x,.46,.11,lie)}for(const x of[-.98,.98]){cy(g,.012,.012,.7,'#c9ced6',x,.35,-.08);cy(g,.09,.1,.02,SK8,x,.01,-.08);sp(g,.04,'#c9ced6',x,.74,-.06)}for(const[x,c]of[[-1.2,'#ff8c98'],[0,'#ffd35c'],[1.2,'#8fd6f2']]){cy(g,.09,.07,.14,'#1f1a24',x,2.35,-.1);bulb(g,x,2.26,-.08,.08)}},
+ arch:g=>{for(const x of[-1.75,1.75]){frm8(g,x,.72,1.5,'#4a3f52');bx(g,.62,1.4,.02,'#3f7fa8',x,.72,-.04);for(let i=0;i<3;i++)bx(g,.5,.012,.02,'#a9dcea',x,.3+i*.12,-.02);bx(g,.02,1.4,.05,'#4a3f52',x,.72,-.02);bx(g,.62,.02,.05,'#4a3f52',x,.95,-.02)}const q=tab9(g,0,-.12,.8,.3);bx(q,.24,.12,.2,'#8a6a4a',.18,.5);bks9(q,-.22,.445,0,4);cy(q,.05,.06,.03,SG9,-.02,.46,.05)},
+ rose:g=>{for(const x of[-1.8,1.8]){for(const a of[-1,1])bx(g,.05,1.5,.05,'#efe6da',x+a*.42,.75,-.05);tr(g,.42,.03,Math.PI,'#efe6da',x,1.5,-.05);for(let i=0;i<15;i++){const s=i%2?1:-1,y=.1+rnd(i+x)*1.5;sp(g,.12,'#3f7a4a',x+s*.42+(rnd(i+9)-.5)*.14,y,-.02);sp(g,.06,['#d12f45','#b01f3a','#e8566a'][i%3],x+s*.42+(rnd(i+5)-.5)*.2,y+.03,.09)}}for(const x of[-1,1]){cy(g,.012,.012,.2,SG9,x,1.75,-.1);bulb(g,x,1.88,-.08,.06)}},
+ col:g=>{for(const x of[-2.1,-1.3,1.3,2.1]){cy(g,.1,.11,1.9,'#d9cdbf',x,1,-.08);bx(g,.32,.09,.3,'#efe4d4',x,1.97,-.08);bx(g,.32,.09,.3,'#efe4d4',x,.045,-.08)}},
+ shelf:g=>{for(const x of[-1.75,1.75]){bx(g,.95,1.55,.24,SD9,x,.78,-.08);for(let j=0;j<4;j++){bx(g,.85,.3,.03,'#2c1c16',x,.24+j*.37,.045);let u=x-.38;for(let i=0;u<x+.36;i++){const w=.05+rnd(i+j*7)*.03,h=.18+rnd(i*3+j)*.09;bx(g,w-.008,h,.1,['#c8364f','#e0a53c','#4f8f7a','#4a6c9e','#d9c3a0'][Math.floor(rnd(i*5+j*3+x)*5)],u,.1+j*.37+h/2,.07);u+=w}}}const q=tab9(g,0,-.12,.7,.28);lmp9(q,.22,.445,0);bx(q,.22,.01,.16,'#fff8ea',-.1,.45,.02)},
+ boat:g=>{const q=G(g,0,0,.02);bx(q,1.9,.16,.5,'#3a2a34',0,.1);bx(q,1.94,.05,.54,SG9,0,.2);for(const a of[-1,1])put(q,new T.ConeGeometry(.2,.5,4),'#3a2a34',a*1.05,.2,0,e=>{e.rotation.z=-a*1.15});cy(q,.015,.015,1.1,SG9,1.2,.6,0,roll(-.2));bulb(q,1.32,1.15,.02,.07);for(let i=0;i<8;i++){const x=(i<4?-1:1)*(1.45+(i%4)*.24);cy(g,.02,.03,.3+(i%3)*.16,SG9,x,.15+(i%3)*.08,-.05-(i%2)*.1);can9(g,x,.3+(i%3)*.16,-.05-(i%2)*.1,.12)}},
+ bars:g=>{for(const s of[-1,1]){for(let i=0;i<6;i++)cy(g,.022,.022,2,'#7b8492',s*(1.15+i*.22),1,-.05);for(const y of[.25,1.1,1.95])bx(g,1.25,.05,.05,'#7b8492',s*1.7,y,-.05)}bx(g,.8,.05,.26,'#5a5f6a',0,.3,-.12);for(const a of[-1,1])bx(g,.05,.3,.24,'#3f444e',a*.34,.15,-.12)},
+ train:g=>{for(const s of[-1,1]){const q=G(g,s*1.5,0,.02);bx(q,.7,.18,.4,'#2f6a5a',0,.22);bx(q,.7,.5,.12,'#3f7f6c',0,.52,-.16);bx(q,.74,.05,.14,'#8a5636',0,.8,-.16);for(const a of[-1,1])bx(q,.06,.24,.36,'#8a5636',a*.34,.32)}for(let i=0;i<5;i++){bx(g,.02,.22,.02,'#d9b25a',-1.9+i*.95,2.2,-.05);tr(g,.07,.016,7,'#fff1d6',-1.9+i*.95,2.02,-.05)}},
+ roof:g=>{bx(g,1.3,.09,.5,'#a5764a',0,.26,-.08);for(const a of[-1,1])bx(g,.07,.24,.44,SD9,a*.55,.12,-.08);for(const[x,h]of[[1.7,.3],[1.98,.24],[1.42,.2]]){cy(g,.13,.11,h,'#8a4a3a',x,h/2,-.05);sp(g,.13,'#4f8a5c',x,h+.05,-.05,sc(1,.7,1))}for(const x of[-2.2,-1.4])cy(g,.02,.02,1.3,SK8,x,.65,-.1);bx(g,.8,.012,.012,'#c9ced6',-1.8,1.25,-.1);for(const[x,c]of[[-2,'#ffffff'],[-1.75,'#8fc3e0'],[-1.52,'#f7b3c1']])bx(g,.18,.26,.015,c,x,1.1,-.1)},
+ moon:g=>{sp(g,.52,'#ffeec4',0,2.15,-.28,sc(1,1,.12));for(const s of[-1,1]){bx(g,.9,.3,.36,'#2b3364',s*1.75,.15,-.05);bx(g,.55,.24,.3,'#36407a',s*1.95,.42,-.08);cy(g,.012,.012,.5,SG9,s*1.45,.55,-.02);sp(g,.09,'#ffd98a',s*1.45,.84,-.02);bulb(g,s*1.45,.84,0,.06)}},
+ rock:g=>{for(const[x,w,h,c]of[[-2.1,.9,.95,'#4a4458'],[-1.45,.6,.5,'#575068'],[2.15,.8,.7,'#4a4458'],[1.6,.55,.36,'#575068']])put(g,new T.IcosahedronGeometry(.5,1),c,x,h*.42,-.05,e=>e.scale.set(w,h,.5))},
+ reed:g=>{for(let i=0;i<46;i++){const x=-2.4+rnd(i)*4.8,h=.4+rnd(i+7)*.5;if(Math.abs(x)<.35&&h>.7)continue;cy(g,.01,.014,h,'#8a8f4a',x,h/2,-.18+rnd(i+3)*.16,roll((rnd(i+1)-.5)*.3));sp(g,.045,'#d9c48a',x-(rnd(i+1)-.5)*.2*h,h+.05,-.1,sc(.6,1.8,.6))}},
+ sand:g=>{for(const s of[-1,1])for(const[x,y]of[[0,.09],[.34,.09],[.68,.09],[.17,.25],[.51,.25],[.34,.41]])sp(g,.2,'#a08f68',s*(1.2+x),y,-.02,sc(1,.5,.7));const q=tab9(g,0,-.12,.7,.3,'#6b5a40',.36);cy(q,.04,.05,.08,SK8,.2,.42);bulb(q,.2,.52,0,.05);bx(q,.14,.05,.1,'#c8364f',-.12,.41,.02)},
+ altar:g=>{for(const x of[-1.7,1.7]){bx(g,1.1,.06,.2,'#8a5636',x,.3,.1);bx(g,1.1,.26,.05,'#8a5636',x,.5,0);for(const a of[-1,1])bx(g,.06,.32,.22,SD9,x+a*.48,.16,.08)}const q=tab9(g,0,-.16,.7,.24,'#efe4d4',.5);can9(q,-.24,.52,0);can9(q,.24,.52,0);bx(q,.05,.34,.04,SG9,0,.7,-.02);bx(q,.2,.05,.04,SG9,0,.76,-.02)},
+ hanji:g=>{for(const s of[-1,1])for(let i=0;i<3;i++){const x=s*(1.2+i*.48);bx(g,.46,1.5,.04,'#5a3826',x,.76,-.05-(i%2)*.04);bx(g,.4,1.42,.02,'#fff0cf',x,.76,-.02-(i%2)*.04);for(let j=1;j<4;j++)bx(g,.4,.015,.02,'#5a3826',x,.1+j*.34,-.005-(i%2)*.04);bx(g,.015,1.4,.02,'#5a3826',x,.76,-.005-(i%2)*.04)}const q=tab9(g,0,-.1,.8,.3,'#7a4a30',.24);cy(q,.05,.06,.1,'#efe9da',.18,.31);cy(q,.035,.03,.04,'#efe9da',.02,.28,.05);can9(q,-.26,.26,0,.12)},
+ seo:g=>{ST9.hanji(g);bks9(g,1.1,0,.2,5);bks9(g,-1.15,0,.2,4);bx(g,.26,.01,.18,'#fffaf0',.02,.272,-.06)},
+ oven:g=>{const q=G(g,1.5,0,0);bx(q,1.1,.42,.32,'#8a5636',0,.21);bx(q,1.14,.04,.36,'#fff1d9',0,.44);for(let i=0;i<6;i++)sp(q,.075,['#e0a05a','#c98045'][i%2],-.42+i*.17,.5,0,sc(1.2,.7,1));for(const y of[.75,1.05,1.35]){bx(g,.9,.04,.2,'#8a5636',-1.6,y,-.08);for(let i=0;i<5;i++)sp(g,.07,['#e0a05a','#c98045','#f0c27a'][(i+y*10|0)%3],-1.95+i*.17,y+.07,-.05,sc(1.2,.7,1))}for(const a of[-1,1])bx(g,.05,1.4,.18,SD9,-1.6+a*.45,.7,-.08)},
+ lab:g=>{const q=G(g,1.55,0,0);bx(q,1.05,.4,.32,'#8fa0b5',0,.2);bx(q,1.05,.04,.34,'#dfe6f0',0,.42);bx(q,.44,.3,.04,'#1c2c3f',-.2,.62,-.08);bx(q,.38,.24,.02,'#7fe0c0',-.2,.62,-.055);for(let i=0;i<3;i++)bulb(q,.18+i*.12,.47,.06,.035);const p=G(g,-1.65,0,-.02);cy(p,.36,.38,.12,'#8fa0b5',0,.06);cy(p,.3,.3,1.3,'#9fe0ea',0,.75);cy(p,.36,.34,.12,'#8fa0b5',0,1.44)},
+ bunk:g=>{ST9.lab(g);const q=tab9(g,0,-.14,.8,.28,'#c9d4da',.36);cy(q,.07,.05,.05,'#ffffff',-.2,.41);cy(q,.07,.05,.05,'#ffffff',.2,.41);cy(q,.05,.05,.08,'#ffb04a',0,.42);tr(g,.42,.05,7,'#8fa0b5',0,1.75,-.25);cy(g,.4,.4,.02,'#1b2150',0,1.75,-.27,lie);sp(g,.12,'#6fb7e0',.1,1.78,-.24,sc(1,1,.3))},
+ tele:g=>{const q=G(g,1.6,0,0);for(let i=0;i<3;i++)cy(q,.018,.024,.7,SD9,Math.cos(i*2.1)*.13,.33,Math.sin(i*2.1)*.1,e=>{e.rotation.z=Math.cos(i*2.1)*.35;e.rotation.x=-Math.sin(i*2.1)*.35});cy(q,.06,.08,.8,SG9,0,.82,0,roll(-1));cy(q,.09,.09,.06,SD9,.32,1.03,0,roll(-1));const p=tab9(g,-1.6,0,.85,.36);can9(p,.3,.445,0);for(let i=0;i<4;i++)bx(p,.18,.01,.12,'#fff3d8',-.28+i*.13,.45+i*.008,.03*(i%2),e=>e.rotation.y=i*.4);sp(p,.1,'#6f9fc0',-.3,.56,-.08)},
+ door:g=>{const q=G(g,1.6,0,0);frm8(q,0,.7,1.35,'#8a5636');bx(q,.6,1.28,.02,'#fff1c4',0,.65,-.03);bx(q,.5,1.26,.04,'#a5663f',.52,.65,.17,e=>e.rotation.y=-1);sp(q,.035,SG9,.6,.62,.3);sp(q,.12,'#ffd0e6',-.1,.8,-.01,sc(1,1,.1));const p=tab9(g,-1.6,0,.7,.34);bks9(p,.18,.445,0);bx(p,.24,.1,.18,'#5a6478',-.14,.5)},
+ saloon:g=>{ST9.bar(g);for(const s of[-1,1])bx(g,.3,.62,.04,'#a5663f',-1.75+s*.17,.62,-.12);for(const s of[-1,1])bx(g,.08,1.5,.08,SD9,-1.75+s*.38,.75,-.13);bx(g,.95,.24,.05,'#8a5636',-1.75,1.55,-.12)},
+ cact:g=>{for(const[x,h]of[[-1.85,1],[1.9,.8]]){cy(g,.11,.12,h,'#5f8f5a',x,h/2,-.05);sp(g,.11,'#5f8f5a',x,h,-.05);for(const s of[-1,1]){cy(g,.06,.06,.2,'#5f8f5a',x+s*.18,h*.5,-.05,roll(Q));cy(g,.06,.06,.26,'#5f8f5a',x+s*.27,h*.5+.12,-.05)}}cy(g,.16,.18,.36,'#8a5636',1.3,.18,0);for(const y of[.08,.28])tr(g,.175,.014,7,SK8,1.3,y,0,lie)},
+ easel:g=>{const q=G(g,1.6,0,0);for(const s of[-1,1])bx(q,.04,1.2,.04,'#a5764a',s*.2,.6,0,roll(-s*.12));bx(q,.6,.04,.08,'#a5764a',0,.5,.05);bx(q,.62,.5,.03,'#fff8ea',0,.78,.04);bx(q,.56,.44,.01,'#4a7ab8',0,.78,.06);for(let i=0;i<4;i++)sp(q,.06,'#ffd35c',-.18+i*.13,.84+(i%2)*.09,.07,sc(1,1,.15));chr9(g,-1.62,.05,.4,'#e0b04a');for(let i=0;i<5;i++){const x=-2.2+i*.18;cy(g,.012,.012,.5,'#4f8a5c',x,.25,-.12);cy(g,.09,.09,.03,'#ffc53d',x,.55,-.1,lie);cy(g,.045,.045,.035,SD9,x,.55,-.09,lie)}},
+ frames:g=>{for(const[x,y,w,h,c,d]of[[-1.95,1.3,.6,.46,'#ffc53d','#4a7ab8'],[-1.2,1.05,.46,.36,'#2f4a8a','#ffe39a'],[1.2,1.1,.46,.38,'#4f8f5c','#ffd35c'],[1.95,1.35,.62,.48,'#1b2f6a','#a9d3ec']]){bx(g,w,h,.05,SG9,x,y,-.1);bx(g,w-.08,h-.08,.02,c,x,y,-.07);for(let i=0;i<4;i++)sp(g,.045,d,x-w*.28+i*w*.18,y+(i%2)*.09-.03,-.055,sc(1,1,.2))}chr9(g,1.62,.02,-.4,'#e0b04a')},
+ fire:g=>{for(const[x,h]of[[-2,1.1],[-1.4,.7],[1.5,.6],[2.05,1.2]]){bx(g,.12,h,.12,'#2a1f22',x,h/2,-.05,roll((rnd(h*9)-.5)*.3));bx(g,.5,.07,.1,'#3a2a2a',x,h*.7,-.05,roll(.5))}for(let i=0;i<7;i++)put(g,new T.ConeGeometry(.09,.26,10),i%2?'#ff8a3a':'#ffd35c',(i<4?-2.1:1)+i*.2,.12,.02)},
+ snow:g=>{for(const s of[-1,1]){bx(g,.36,.9,.3,'#6b6f8a',s*1.9,.45,-.05);sp(g,.2,'#a9adc4',s*1.9,1.05,-.05);put(g,new T.ConeGeometry(.12,.5,8),'#a9adc4',s*1.9+s*.18,1.12,-.08,roll(-s*.9));put(g,new T.ConeGeometry(.12,.5,8),'#a9adc4',s*1.9-s*.18,1.12,-.08,roll(s*.9));sp(g,.24,'#ffffff',s*1.9,.02,.05,sc(1.6,.35,.8))}bx(g,2.6,.12,.08,'#6b6f8a',0,.42,-.16);for(let i=0;i<9;i++)cy(g,.03,.04,.36,'#8d92ae',-1.2+i*.3,.2,-.16);bx(g,2.5,.05,.1,'#ffffff',0,.5,-.16)},
+ jung:g=>{for(const[x,h]of[[-2.05,1.5],[1.95,1.7],[-1.4,.9]]){cy(g,.05,.08,h,'#7a5a3a',x,h/2,-.08);for(let i=0;i<6;i++){const a=i*1.05;sp(g,.3,i%2?'#3f7a4a':'#4f925a',x+Math.cos(a)*.26,h+.02+Math.sin(a)*.05,-.06+Math.sin(a)*.05,e=>{e.scale.set(1,.16,.4);e.rotation.z=Math.cos(a)*-.5})}}bx(g,.6,.34,.34,'#5f6b45',1.35,.17,0);bx(g,.62,.04,.36,'#4a5436',1.35,.36,0)},
+ swag:g=>{for(let j=0;j<2;j++)for(let i=0;i<12;i++){const u=i/11,x=-2.3+u*4.6;sp(g,.05,['#ffd35c','#ff8c98','#8fd6f2','#a8dacb'][i%4],x,2.45-Math.sin(u*Math.PI*2+j*1.6)**2*.3-j*.12,-.1)}for(const[x,c]of[[-2,'#ff8c98'],[-1.7,'#ffd35c'],[1.75,'#8fd6f2'],[2.05,'#cdbdec']]){sp(g,.18,c,x,1.25+(x%1)*.2,-.05,sc(1,1.15,1));cy(g,.006,.006,1,'#ffffff',x,.65,-.05)}const q=tab9(g,1.5,.02,.7,.3,'#fff6ea');cy(q,.1,.1,.1,'#ffb7bf',0,.5);cy(q,.05,.05,.12,SG9,.24,.5)},
+ stair:g=>{stp9(g,-2.15,0,5,.95);const q=G(g,1.7,0,-.05);frm8(q,0,.7,1.45,'#4a3a34');bx(q,.6,1.38,.03,'#2a1f22',0,.7,-.02);for(let i=0;i<3;i++)bx(q,.62,.05,.03,'#6b4a3a',0,.3+i*.42,.01);sp(q,.04,SG9,.2,.7,.04);cy(g,.012,.012,.5,SK8,0,2.4,-.1);put(g,new T.ConeGeometry(.16,.13,18),'#4d4856',0,2.12,-.1);bulb(g,0,2.05,-.1,.07)},
+ none:()=>{}};
+function set9p(g,k){const L0=g.st9??={};for(const n in L0)L0[n].visible=n===k;if(!k||L0[k])return;const s=L0[k]=G(g,0,.32,-RR+.98);(ST9[k]||ST9.none)(s);ink(s,.012,INKC);bake(s);s.traverse(o=>{o.castShadow=false;o.raycast=()=>{}})}
+/* 1열 관객은 까만 머리 윗부분만 살짝. 가운데 둘이 토큰이와 동그리 */
+function row9p(g){const m=new T.MeshBasicMaterial({color:'#2b1722'}),r=g.row9=G(g,0,.47,-RR+3.1),b=(R,x,y,f)=>put(r,ball(R,14),m,x,y,0,f);for(const x of[-2.7,-1.85,1.55,2.4])b(.3,x,-.36+rnd(x+4)*.05,sc(1,.95,.6));b(.33,-.52,-.35,sc(1.05,.95,.6));b(.27,.45,-.33,sc(1.05,1,.6));for(const s of[-1,1])b(.06,.45+s*.06,-.05,sc(1.25,.7,.5));put(r,box(9,3,.1,.01),m,0,-1.95,.1);r.traverse(o=>{o.castShadow=o.receiveShadow=false;o.raycast=()=>{}});bake(r)}
 /* 무대 위 두 사람 */
 const FA9={o:['open','smile',''],h:['happy','smile',''],j:['happy','open',''],l:['side','wave','b'],p:['proud','smirk',''],a:['angry','grit',''],s:['sad','frown',''],t:['sad','smile','t'],w:['wide','o',''],n:['half','flat',''],c:['shut','flat','']},LI9={n:'#fff1c4',w:'#ffd9a4',p:'#ffd0e6',b:'#c4d8ff',r:'#ffb8a6',d:'#b8b0e0',v:'#dccdff',g:'#d3f0cf'};
-const ASZ9=.66,UP9=new T.Vector3(0,-.01,0);
+const ASZ9=.52,UP9=new T.Vector3(0,-.01,0);
 function actor10(v,slot=0,FS='h'){who.h.name='h';who.b.name='b';who.up.name='up';who.face.name='face';who.arms.forEach((a,i)=>a.name='a'+i);who.legs.forEach((a,i)=>a.name='l'+i);const vis=Object.values(props).map(p=>[p,p.visible]);for(const[p]of vis)p.visible=false;const tv=L.tbl.visible;L.tbl.visible=false;acc0(false);dress({...view(),ho:false,hn:false,rb:false,hs:18,hc:0,...v});const fm={};for(const f of new Set(FS+'h')){setFace(...FA9[f]);const m=who.face.material.map,t=fm[f]=v.mask?tex(m.image.width,m.image.height,(q,W,H)=>{q.drawImage(m.image,0,0);q.globalCompositeOperation='destination-over';q.beginPath();q.translate(W*.0,H*.1);q.moveTo(W*.515,H*.16);q.bezierCurveTo(W*.6,H*.0,W*.84,H*.02,W*.87,H*.32);q.bezierCurveTo(W*.88,H*.56,W*.8,H*.74,W*.7,H*.76);q.bezierCurveTo(W*.62,H*.75,W*.56,H*.66,W*.515,H*.56);q.closePath();q.fillStyle='#fffdf8';q.fill();q.globalCompositeOperation='source-over';q.lineWidth=W*.008;q.strokeStyle='#4a2f2c';q.stroke()}):m.clone();t.needsUpdate=true}
  who.g.visible=true;const pv9=[who.h,who.b,who.up,who.face,...who.arms,...who.legs].map(o=>[o,o.visible]);for(const[o]of pv9)o.visible=true;const c=who.g.clone(true),M9=new Map;for(const[o,w]of pv9)o.visible=w;for(const[p,w]of vis)p.visible=w;L.tbl.visible=tv;acc0(true);
- c.traverse(o=>{if(!o.isMesh)return;const m=o.material;if(!M9.has(m)){const n=m.clone();if(m.gradientMap)n.gradientMap=m.gradientMap;n.onBeforeCompile=m.onBeforeCompile;n.customProgramCacheKey=m.customProgramCacheKey;if(m.map&&m.map===L.ft9){const F=L.fta9??=[];F[slot]?.dispose();const f=F[slot]=tex(1024,512,q=>q.drawImage(L.ft9.image,0,0,1024,512));f.wrapS=T.RepeatWrapping;f.anisotropy=16;n.map=f}M9.set(m,n)}o.material=M9.get(m);o.raycast=()=>{}});c.traverse(o=>{if(o.isSprite)o.visible=false});const drop=[];c.traverse(o=>{if(!o.visible)drop.push(o)});drop.forEach(o=>o.removeFromParent());who.key=who.fk=null;dress(view());const q=n=>c.getObjectByName(n);c.pt={h:q('h'),b:q('b'),face:q('face'),a:[q('a0'),q('a1')],l:[q('l0'),q('l1')]};c.fm=fm;c.pt.face.material.map=fm.h;c.off=()=>{c.removeFromParent();for(const f in fm)fm[f].dispose();for(const m of M9.values())m.dispose()};c.rotation.set(0,0,0);for(const o of[c.pt.b,c.pt.h,q('up'),...c.pt.a,...c.pt.l])o?.rotation.set(0,0,0);q('up').position.copy(UP9);c.scale.setScalar(ASZ9);c.position.set(0,.33,-RR+1.15);c.visible=false;return c}
+ c.traverse(o=>{if(!o.isMesh)return;const m=o.material;if(!M9.has(m)){const n=m.clone();if(m.gradientMap)n.gradientMap=m.gradientMap;n.onBeforeCompile=m.onBeforeCompile;n.customProgramCacheKey=m.customProgramCacheKey;if(m.map&&m.map===L.ft9){const F=L.fta9??=[];F[slot]?.dispose();const f=F[slot]=tex(1024,512,q=>q.drawImage(L.ft9.image,0,0,1024,512));f.wrapS=T.RepeatWrapping;f.anisotropy=16;n.map=f}M9.set(m,n)}o.material=M9.get(m);o.raycast=()=>{}});c.traverse(o=>{if(o.isSprite)o.visible=false});const drop=[];c.traverse(o=>{if(!o.visible)drop.push(o)});drop.forEach(o=>o.removeFromParent());who.key=who.fk=null;dress(view());const q=n=>c.getObjectByName(n);c.pt={h:q('h'),b:q('b'),face:q('face'),a:[q('a0'),q('a1')],l:[q('l0'),q('l1')]};c.fm=fm;c.pt.face.material.map=fm.h;c.off=()=>{c.removeFromParent();c.traverse(o=>o.isMesh&&o.geometry.dispose());for(const f in fm)fm[f].dispose();for(const m of M9.values())m.dispose()};c.rotation.set(0,0,0);for(const o of[c.pt.b,c.pt.h,q('up'),...c.pt.a,...c.pt.l])o?.rotation.set(0,0,0);q('up').position.copy(UP9);c.scale.setScalar(ASZ9);c.position.set(0,.33,-RR+1.15);c.visible=false;return c}
 /* 두 사람이 있을 때의 자리와 바라보는 쪽 */
-const ACT8={tk:[.66,.75],mt:[.62,.75],mf:[.62,.75],cl:[.58,1.05],hg:[.33,.7],bk:[.52,-.8],dc:[.5,0],wa:[.5,.75],du:[.46,.18],kn:[.56,.9]};
-const play9=P=>{const E=[[0,'in'],[4.8,'open']];let t=9;P.sc.forEach((q,i)=>{E.push([t,'sc',i]);t+=1.9;q.L.forEach((l,j)=>{const d=Math.max(2.6,Math.min(4.4,1.7+l.s.length*.09));E.push([t,'ln',i,j,d]);t+=d});t+=.9});E.push([t,'dim'],[t+3,'e'],[t+14,'end']);return E};
+const ACT8={tk:[.78,.6],mt:[.74,.6],mf:[.74,.6],cl:[.66,.8],hg:[.56,.5],bk:[.72,-.6],dc:[.66,.3],wa:[.72,.6],du:[.66,.18],kn:[.74,.75]};
+const play9=P=>{const E=[[0,'in'],[4.8,'open']];let t=9;P.sc.forEach((q,i)=>{E.push([t,'sc',i]);t+=1.9;q.L.forEach((l,j)=>{const d=Math.max(2.6,Math.min(4.4,1.7+l.s.length*.09));E.push([t,'ln',i,j,d]);t+=d});t+=.9});E.push([t,'dim'],[t+2.4,'e'],[t+10.4,'end']);return E};
 function line9(p,q){const e=$('shL');if(!q){e.hidden=true;return}const n=q.w==='A'?p.P.a[q.r].n:p.P.o[q.w==='B'?0:1].n;e.hidden=false;e.dataset.w=q.w;e.replaceChildren(el('b','',n),el('span','',q.s));if(!still)e.animate([{opacity:.2},{opacity:1}],{duration:200})}
 /* 나오는 사람: 자리는 왼쪽부터 순서대로 */
 function cast9(g,P){const fs=(k,r)=>[...new Set(P.sc.flatMap(q=>q.L.map(l=>(r==null||l.w!=='A'||l.r===r||!l.r&&!r)?l.f[k]||'o':'o')))].join('')+'oh',C={};let sl=0;const mk=(e,k,b)=>{L.ptn=e.fit||null;const a=actor10(b||{fit:e.fit.id,hc:e.hc,mask:e.fit.x.some(x=>x[0]==='mask')},sl++,fs(k));g.add(a);return a};
  C.A={m:P.a.map((e,i)=>mk(e,0,i?null:{fit:P.fA}))};P.o.forEach((e,i)=>C['BC'[i]]={m:[mk(e,i+1)]});for(const k in C)Object.assign(C[k],{k,x:0,z:0,ry:0,on:0,r:0,sp:0,f:'o'});g.duo8=Object.values(C).flatMap(c=>c.m);return C}
 function show10(dt,s){const p=L.sh,g=L.sg;p.t+=dt;const P=p.P,TL=p.tl??=play9(P),t=p.t,w=WORKS[p.i],c=$('shC'),mu=/뮤지컬/.test(w[1]),C=p.C,K9=Object.values(C),end=TL.at(-1)[0],tE=TL.at(-2)[0],tD=TL.at(-3)[0];
- const names=()=>[P.a[0].n,...P.o.map(o=>o.n)],lay=(snap)=>{const O=p.ord,n=O.length,A=ACT8[p.act]||ACT8.tk;O.forEach((k,i)=>{const a=C[k];a.on=1;a.out=0;if(n===1){a.tx=0;a.tz=.08;a.tr=0}else if(n===2){a.tx=(i?1:-1)*A[0];a.tz=0;a.tr=(i?-1:1)*A[1]}else{a.tx=(i-1)*1.06;a.tz=i===1?-.26:.04;a.tr=(1-i)*.7}if(snap){a.x=a.tx;a.z=a.tz;a.ry=a.tr}})};
+ const names=()=>[P.a[0].n,...P.o.map(o=>o.n)],lay=(snap)=>{const O=p.ord,n=O.length,A=ACT8[p.act]||ACT8.tk;O.forEach((k,i)=>{const a=C[k];a.on=1;a.out=0;if(n===1){a.tx=0;a.tz=.08;a.tr=0}else if(n===2){a.tx=(i?1:-1)*A[0];a.tz=0;a.tr=(i?-1:1)*A[1]}else{a.tx=(i-1)*1.2;a.tz=i===1?-.1:.04;a.tr=(1-i)*.7}if(snap){a.x=a.tx;a.z=a.tz;a.ry=a.tr}})};
  while(p.ph+1<TL.length&&t>=TL[p.ph+1][0]){p.ph++;const[t0,k,i,j,d]=TL[p.ph];
   if(k==='open'){p.qt=1;clearTimeout(next);document.documentElement.classList.add('hsh9');c.textContent=P.i;tone(196,0,1.5,.08);tone(294,.3,1.8,.07);tone(392,.6,2,.06)}
-  if(k==='sc'){const q=p.q=P.sc[i];p.si=i;p.s0=t0;p.go=0;p.act=q.act;line9(p);c.textContent=q.n;if(p.bg!==q.bg){p.bg=q.bg;bdp9(L.sgt.image.getContext('2d'),q.bg);L.sgt.needsUpdate=true}for(const a of K9){a.on=0;a.out=0;a.r=0;a.sp=0;a.f=q.L[0].f['ABC'.indexOf(a.k)]||'o'}const S=[...q.cast];p.ord=S.length===3?['A','C','B']:S;const f=q.L[0];if(f.r)C.A.r=f.r;lay(1);if(/^m/.test(q.act)&&S.length===2){const e=(q.act==='mf')===(f.w===p.ord[1])?p.ord[1]:p.ord[0];C[e].x=e===p.ord[1]?3.4:-3.4}p.sl=i+1<P.sc.length?TL.find(e=>e[1]==='sc'&&e[2]===i+1)[0]:tD;if(!L.pf){const m=mu?[['piano','elise'],['guitar','canon'],['piano','bach'],['guitar','green']]:[['piano','gym'],['guitar','cello']];perform(...m[(p.i+i)%m.length])}}
+  if(k==='sc'){const q=p.q=P.sc[i];p.si=i;p.s0=t0;p.go=0;p.act=q.act;line9(p);c.textContent=q.n;set9p(g,q.st);if(p.bg!==q.bg){p.bg=q.bg;bdp9(L.sgt.image.getContext('2d'),q.bg);L.sgt.needsUpdate=true}for(const a of K9){a.on=0;a.out=0;a.r=0;a.sp=0;a.f=q.L[0].f['ABC'.indexOf(a.k)]||'o'}const S=[...q.cast];p.ord=S.length===3?['A','C','B']:S;const f=q.L[0];if(f.r)C.A.r=f.r;lay(1);if(/^m/.test(q.act)&&S.length===2){const e=(q.act==='mf')===(f.w===p.ord[1])?p.ord[1]:p.ord[0];C[e].x=e===p.ord[1]?3.4:-3.4}p.sl=i+1<P.sc.length?TL.find(e=>e[1]==='sc'&&e[2]===i+1)[0]:tD;if(!L.pf){const m=mu?[['piano','elise'],['guitar','canon'],['piano','bach'],['guitar','green']]:[['piano','gym'],['guitar','cello']];perform(...m[(p.i+i)%m.length])}}
   if(k==='ln'){const l=p.l=P.sc[i].L[j];if(p.go){const a=C[p.go];p.ord=p.ord.filter(k=>k!==p.go);if(!a.out){a.out=a.tx>=0?1:-1;}p.go=0;if(p.ord.length)lay()}if(l.act)p.act=l.act;if(l.m?.[0]==='+'){const k=l.m[1];if(!p.ord.includes(k)){k==='A'?p.ord.unshift(k):p.ord.push(k);C[k].x=k==='A'?-3.4:3.4;C[k].z=0}}lay();if(l.m?.[0]==='-'){p.go=l.m[1];p.gt=t0+d*.62}for(const a of K9){a.f=l.f['ABC'.indexOf(a.k)]||'o';a.sp=a.k===l.w}if(l.w==='A'&&C.A.r!==l.r){C.A.r=l.r;C.A.tw=1;tone(784,0,.12,.07);tone(1175,.07,.2,.06)}line9(p,l)}
   if(k==='dim'){p.go=0;c.textContent='마지막 조명이 천천히 꺼진다.';stopPf();line9(p)}
   if(k==='e'){p.qt=0;document.documentElement.classList.remove('hsh9');const n=names();c.textContent='커튼콜! '+n.join(', ');p.ord=n.length>2?['A','C','B']:['A','B'];p.act='du';K9.forEach(a=>{a.out=0;a.sp=0;a.f='h';a.r=0});lay(1);p.ord.forEach((k,i)=>{const a=C[k];a.tx*=1.12;a.x=i?i===1&&p.ord.length>2?0:2.4:-2.4;a.tr=0});noise('clap',10);[523,659,784,1047,1319].forEach((f,i)=>tone(f,i*.12,1.6,.12));say(pick(R10.e))}
   if(k==='end')return end10()}
  const k=TL[p.ph][1],sc=k==='sc'||k==='ln',E=k==='e',u=sc?t-p.s0:0;if(p.go&&t>p.gt){const a=C[p.go];if(!a.out)a.out=a.tx>=0?1:-1}
  const o=t<4.8?0:t<7.3?(t-4.8)/2.5:t<tD?1:t<tD+2?1-(t-tD)/2:t<tE?0:t<tE+1.5?(t-tE)/1.5:1,e=o*o*(3-2*o);g.cu.forEach(q=>q.scale.x=1-.8*e);const dark=k==='in'?Math.max(0,1-t/4.4):E?.35:0;L.hemi.intensity=.78+dark*1.1;L.sun.intensity=.3+dark;L.lamp.intensity=6+dark*20;
- const fd=sc?Math.min(1,u/.5,p.si<P.sc.length-1?Math.max(0,(p.sl-t)/.4):1):1,bow=E?Math.max(0,Math.sin((t-tE-2)*1.25))*(t>tE+2?1:0):0,act=sc?p.act:'',sp=sc&&k==='ln'?C[p.l.w]:null,n9=p.ord?.length||0;
+ const fd=sc?Math.min(1,u/.5,p.si<P.sc.length-1?Math.max(0,(p.sl-t)/.4):1):1,bow=E?Math.max(0,Math.sin((t-tE-1.6)*1.1))*(t>tE+1.6&&t<tE+4.6?1:0):0,act=sc?p.act:'',sp=sc&&k==='ln'?C[p.l.w]:null,n9=p.ord?.length||0;
  for(const a of K9){for(let i=0;i<a.m.length;i++)a.m[i].visible=!!a.on&&i===a.r&&t>4.8;if(!a.on)continue;const m=a.m[a.r],n=m.pt,i=a.k==='A'?0:a.k==='B'?1:2,f=a.f,sad=/[stcn]/.test(f),talk=a===sp,dc=act==='dc'&&n9===2&&!a.out,wk=act==='wa'&&!a.out;let tx=a.tx,tz=a.tz,tr=a.tr;
-  if(a.out){tx=a.out*3.7;tr=a.out*1.1}else if(dc){const q=u*1.3+(a.tx<0?Math.PI:0);tx=.52*Math.cos(q);tz=Math.sin(q)*.18;tr=Math.sin(u*1.3)*.8}else if(wk){tx=a.tx-.35+Math.min(.7,u*.05)}else if(n9===3&&sp&&!E)tr=talk?a.tx>.1?-.45:a.tx<-.1?.45:0:Math.sign(sp.tx-a.tx)*.8;
+  if(a.out){tx=a.out*3.7;tr=a.out*1.1}else if(dc){const q=u*1.3+(a.tx<0?Math.PI:0);tx=a.tx+Math.sin(u*1.7)*.09;tz=0;tr=Math.sin(u*1.7)*.5;void q}else if(wk){tx=a.tx-.1+Math.min(.2,u*.02)}else if(n9===3&&sp&&!E)tr=talk?a.tx>.1?-.45:a.tx<-.1?.45:0:Math.sign(sp.tx-a.tx)*.8;
   const dx=tx-a.x,mv=Math.abs(dx)>.035,v=dc?9:a.out||Math.abs(dx)>1.6?1.9:1.25;a.x+=Math.sign(dx)*Math.min(Math.abs(dx),dt*v);a.z+=(tz-a.z)*Math.min(1,dt*4);if(a.out&&Math.abs(dx)<.1)a.on=0;const go9=mv||wk||dc,far=mv&&Math.abs(dx)>.14&&!dc;a.ry+=((far?Math.sign(dx)*1.1:tr)-a.ry)*Math.min(1,dt*7);if(a.tw>0)a.tw=Math.max(0,a.tw-dt*2);const z9=a.tw>0?a.tw*a.tw:0;
-  m.position.set(a.x,.33+Math.sin(Math.min(1,a.tw||0)*Math.PI)*.1,-RR+1.15+a.z);m.rotation.y=a.ry+z9*Math.PI*2;m.pt.face.material.map=m.fm[f]||m.fm.h;const F=s*(dc?7:9)+i;n.l.forEach((l,j)=>{if(l)l.rotation.x=go9?Math.sin(F+j*Math.PI)*.55:0});
+  m.position.set(a.x,.33+Math.sin(Math.min(1,a.tw||0)*Math.PI)*.1,-RR+1.42+a.z);m.rotation.y=a.ry+z9*Math.PI*2;m.pt.face.material.map=m.fm[f]||m.fm.h;const F=s*(dc?7:9)+i;n.l.forEach((l,j)=>{if(l)l.rotation.x=go9?Math.sin(F+j*Math.PI)*.55:0});
   const hg=act==='hg'&&n9===2&&!far&&!E,cl=act==='cl'&&!far&&!E,kn=act==='kn'&&a.k==='A'&&!far;n.b.rotation.set(bow*.5+(kn?.36:0)+(hg?.09:0)+(cl&&talk?.12:0),0,(cl&&talk?Math.sin(s*21)*.012:0)+(dc?Math.sin(u*2.6)*.1:talk?Math.sin(s*2)*.035:0));n.b.position.y=go9?Math.abs(Math.cos(F))*.06:f==='j'?Math.abs(Math.sin(s*5+i))*.05:Math.sin(s*2+i)*.01+.02;n.h.rotation.set(sad?.14+Math.sin(s*.9+i)*.03:talk?-.05+Math.sin(s*3)*.05:Math.sin(s*1.1+i)*.03,0,Math.sin(s*.9+i*2)*.05+(hg?(a.tx>0?.12:-.12):0));
   let L0=[0,0,-.2],R0=[0,0,.2];if(E){L0=[0,0,-2.1+Math.sin(s*8+i)*.15];R0=[0,0,2.1+Math.sin(s*8+i)*.15];if(bow>.1){L0=[0,0,-.4];R0=[0,0,.4]}}else if(far){}else if(hg){L0=[-1.15,0,.12];R0=[-1.15,0,-.12]}else if(dc){L0=[0,0,-1.3-Math.sin(u*5)*.4];R0=[0,0,1.3+Math.sin(u*5+1)*.4]}else if(kn&&talk){R0=[-1.1,0,-.3]}else if(talk&&f==='j'){L0=[0,0,-1.7-Math.sin(s*7)*.35];R0=[0,0,1.7+Math.sin(s*7+1)*.35]}else if(talk&&/[aw]/.test(f)){R0=[-1.4+Math.sin(s*8)*.14,0,.05];L0=[-.3,0,-.4]}else if(talk&&sad){R0=[-.75+Math.sin(s*1.6)*.12,0,-.15]}else if(talk){R0=[-.95+Math.sin(s*3.2)*.3,0,.35];L0=[-.4+Math.cos(s*2.6)*.25,0,-.35]}
   [L0,R0].forEach((r,j)=>{const a9=n.a[j].rotation,z=Math.min(1,dt*8);a9.x+=(r[0]-a9.x)*z;a9.z+=(r[2]-a9.z)*z})}
  const V9=K9.filter(a=>a.on&&!a.out&&Math.abs(a.x)<2.2),xs=V9.map(a=>a.x),X=V9.length?(Math.min(...xs)+Math.max(...xs))/2:0,wd=V9.length>2?1.5:V9.length>1?1.15:.72,li=LI9[p.q?.li]||'#fff1c4';
- L.spot.intensity=k==='in'||k==='open'?0:70*fd;L.spot.angle=.3*Math.min(1.45,.35+wd*.75);L.spot.position.set(X*.4,8,-RR+7);L.spot.target.position.set(X,.8,-RR+1.1);L.spot.color.set(sc?li:'#fff1c4');g.bm.visible=e>.5;g.bm.position.x=X;g.bm.position.z=-RR+.8;g.bm.scale.set(wd,1,.1);g.bm.material.color.set(sc?li:'#fff1c4');g.bm.material.opacity=.12*e*fd;g.bd.material.color.setScalar(k==='in'?.3:k==='dim'?Math.max(.12,1-(t-tD)/2.2):E?1:(.35+.6*e)*(.12+.88*fd));g.slot.rotation.y=Math.sin(s*.7)*.35;conf.visible=E;if(E)conf.position.set(0,0,-RR+2.6);
- /* 말풍선은 말하는 사람 머리 위에 */{const b=$('shL');if(!b.hidden&&sp){const v=(p.v??=new T.Vector3).set(sp.x,1.8,-RR+1.15+sp.z).project(cam),W=innerWidth,H=innerHeight,hw=b.offsetWidth/2+8,x=(v.x+1)/2*W,X9=Math.max(hw,Math.min(W-hw,x)),mn=($('shP').parentNode.getBoundingClientRect().bottom||90)+b.offsetHeight+8,tm=b.offsetWidth/2-26;b.style.transform=`translate(${X9.toFixed(1)}px,${Math.max(mn,(1-v.y)/2*H).toFixed(1)}px) translate(-50%,-100%)`;b.style.setProperty('--t',Math.max(-tm,Math.min(tm,x-X9)).toFixed(0)+'px')}}
- /* 관객석의 토큰이와 동그리: 무대가 잘 보이게 조금 낮게 앉는다 */g.seat.position.y=-SK9;Object.assign(dgp,{x:.95,z:-RR+4.42,y:.52-SK9,mv:0,hop:0,w:null,wt:9});who.d.position.set(.95,.52-SK9+(E&&!still?Math.abs(Math.sin(s*3.4))*.05:0),-RR+4.42);who.d.rotation.y=Math.PI;who.dr.quaternion.identity();who.d.position.y+=.27;who.db.position.y=.37;who.db.rotation.set(0,0,0);who.db.scale.set(1,1,1);L.wh=0;Object.assign(me,{x:-.95,z:-RR+4.42,y:.53-SK9,ry:Math.PI,sit:1,at:'show'});g.pp?.forEach((q,i)=>{const c=E||p.clap>0;q.position.y=.52+(c?Math.abs(Math.sin(s*5+i))*.035:0);q.rotation.z=0});for(const w of L.RW[0])w.visible=false;if(p.clap>0)p.clap-=dt;if(!E){for(const o of[who.h,who.b,who.up])o.rotation.set(0,0,0);p.y9??=[who.b.position.y,who.h.position.y,who.up.position.y];who.b.position.y=p.y9[0];who.h.position.y=p.y9[1];who.up.position.y=p.y9[2];who.b.scale.set(1,1,1);who.arms.forEach((a,i)=>a.rotation.set(0,0,i?.2:-.2))}if(E)who.arms.forEach((a,i)=>a.rotation.set(-1.45,0,(i?-1:1)*(.35+Math.abs(Math.sin(s*11))*.4)));$('shP').style.width=Math.min(100,t/end*100)+'%';
- if(E&&t>tE+4.6&&!p.pic){p.pic=1;L.snp=1}}
+ L.spot.intensity=k==='in'||k==='open'?0:70*fd;L.spot.angle=.3*Math.min(1.45,.35+wd*.75);L.spot.position.set(X*.4,8,-RR+7);L.spot.target.position.set(X,.8,-RR+1.1);L.spot.color.set(sc?li:'#fff1c4');g.bm.visible=e>.5;g.bm.position.x=X;g.bm.position.z=-RR+.8;g.bm.scale.set(wd,1,.1);g.bm.material.color.set(sc?li:'#fff1c4');g.bm.material.opacity=.12*e*fd;g.bd.material.color.setScalar(k==='in'?.3:k==='dim'?Math.max(.12,.8-(t-tD)/2.2):E?.8:(.35+.45*e)*(.12+.88*fd));g.slot.rotation.y=Math.sin(s*.7)*.35;conf.visible=E;if(E)conf.position.set(0,0,-RR+2.6);
+ /* 말풍선은 말하는 사람 머리 위에 */{const b=$('shL');if(!b.hidden&&sp){const v=(p.v??=new T.Vector3).set(sp.x,1.56,-RR+1.42+sp.z).project(cam),W=innerWidth,H=innerHeight,hw=b.offsetWidth/2+8,x=(v.x+1)/2*W,X9=Math.max(hw,Math.min(W-hw,x)),mn=($('shP').parentNode.getBoundingClientRect().bottom||90)+b.offsetHeight+8,tm=b.offsetWidth/2-26;b.style.transform=`translate(${X9.toFixed(1)}px,${Math.max(mn,(1-v.y)/2*H).toFixed(1)}px) translate(-50%,-100%)`;b.style.setProperty('--t',Math.max(-tm,Math.min(tm,x-X9)).toFixed(0)+'px')}}
+ /* 관객석의 토큰이와 동그리: 무대가 잘 보이게 조금 낮게 앉는다 */for(const r of[base3,scene3])for(const o of r.children)if(o!==g&&o!==base3&&o!==conf&&!o.isLight&&!o.isCamera&&o!==L.sun.target&&o!==L.spot.target&&o.visible){if(!p.hid.includes(o))p.hid.push(o);o.visible=false}scene3.background=L.shb;Object.assign(dgp,{x:.95,z:-RR+4.42,y:.2,mv:0,hop:0,w:null,wt:9});Object.assign(me,{x:-.95,z:-RR+4.42,y:.2,ry:Math.PI,sit:1,at:'show'});L.wh=0;$('shP').style.width=Math.min(100,t/end*100)+'%';
+ if(E&&t>tE+3.4&&!p.pic){p.pic=1;L.snp=1}}
 const SK9=.34;
-function end10(sk){const p=L.sh;if(!p)return;const w=WORKS[p.i];if(!p.shot){try{L.sg.cu.forEach(q=>q.scale.x=.2);R3.render(scene3,cam);p.shot=snp10()}catch{}}L.sh=null;L.sg.visible=false;for(const g of propG)g.visible=true;conf.position.set(0,0,0);conf.visible=false;L.spot.angle=.34;L.spot.color.set('#fff1c4');stopPf();stopNoise();document.documentElement.classList.remove('on');document.documentElement.classList.remove('hsh9');$('sh9').hidden=true;$('shL').hidden=true;L.sg.duo8?.forEach(a=>a.off());L.sg.duo8=null;L.cm=null;fo0();me.sit=0;swapRoom('h');me.x=0;me.z=1.500;SPOT.free=[-1,0,1.500,.04,0];
+function end10(sk){const p=L.sh;if(!p)return;const w=WORKS[p.i];if(!p.shot&&!sk){try{L.sg.cu.forEach(q=>q.scale.x=.2);R3.render(scene3,cam);p.shot=snp10()}catch{}}L.sh=null;for(const o of p.hid)o.visible=true;scene3.background=p.bk;L.sg.visible=false;for(const g of propG)g.visible=true;conf.position.set(0,0,0);conf.visible=false;L.spot.angle=.34;L.spot.color.set('#fff1c4');stopPf();stopNoise();document.documentElement.classList.remove('on');document.documentElement.classList.remove('hsh9');$('sh9').hidden=true;$('shL').hidden=true;L.sg.duo8?.forEach(a=>a.off());L.sg.duo8=null;for(const k in L.sg.st9||{}){L.sg.st9[k].traverse(o=>o.isMesh&&o.geometry.dispose());L.sg.st9[k].removeFromParent()}L.sg.st9={};L.cm=null;fo0();me.sit=0;swapRoom('h');me.x=0;me.z=1.500;SPOT.free=[-1,0,1.500,.04,0];
+ if(sk){say(pick(['오늘은 여기까지. 다음에 이어서 보자.','동:살금살금 나왔어! 또 보러 가자.']));L.nx=performance.now()+14000;return}
  S.nd.rest=S.nd.food=S.nd.fun=100;S.joy=100;S.alb.push({w:w[0],v:hallN(p.th,p.hl),d:iso(),r:p.F?.n||''});gsave();gauge();hud();mood('t','moved',9000);mood('d','fun',9000);say('공연 보고 왔더니 온몸이 가득 찼어. 기운도, 배도, 마음도!||동:나 아직도 심장이 데굴데굴해!');L.nx=performance.now()+20000;
  const r=$('tkB');r.replaceChildren();const c=el('div','stubt');if(p.shot){const m=el('img');m.src=p.shot;m.alt=w[0]+' 커튼콜';c.append(m)}const n=S.alb.filter(a=>a.w===w[0]).length;c.append(el('small','',hallN(p.th,p.hl)+' · '+dstr(iso())),el('b','',w[0]),el('span','',w[1]+' · '+w[3]),el('em','',n+'번째 관극'));r.append(c,el('p','note','기운, 배부름, 재미, 행복이 모두 100이 됐어요. 이 표는 티켓북에 붙여 둘게요.'),btn('관극 일기 쓰기','go2',()=>{$('dTk').close();if(p.shot&&assets){const[,b]=p.shot.split(','),d=atob(b),u=new Uint8Array(d.length);for(let i=0;i<d.length;i++)u[i]=d.charCodeAt(i);files.push(new File([u],'curtaincall.jpg',{type:'image/jpeg'}));thumbs()}openDia(w[0]);$('sS').value=hallN(p.th,p.hl)+(p.F?' · '+p.F.n:'');keepDraft()}),btn('티켓북 보기','quiet',()=>{$('dTk').close();openAlb()}));$('dTk').showModal()}
 const snp10=()=>{const s=R3.domElement,W=s.width,H=s.height,h=Math.min(H,W*.8),c=document.createElement('canvas');c.width=900;c.height=Math.round(900*h/W);c.getContext('2d').drawImage(s,0,(H-h)*.42,W,h,0,0,900,c.height);return c.toDataURL('image/jpeg',.88)};
-function openAlb(){const r=$('tkA');r.replaceChildren();const m=new Map;for(const a of S.alb)m.set(a.w,[...(m.get(a.w)||[]),a]);r.append(el('p','note',S.alb.length?`지금까지 ${S.alb.length}번 관극했고, ${PLAYS.length}편 가운데 ${m.size}편을 만났어요.`:'아직 붙인 표가 없어요. 별 60개를 모아 첫 공연을 보러 가요.'));const l=el('div','albl');for(const i of PLAYS){const w=WORKS[i],a=m.get(w[0]),b=btn('',a?'has':'',()=>{$('dAlb').close();L.swp=i;sw.i=i;sw.f=0;openShow()});b.append(el('b','',w[0]),el('small','',a?a.at(-1).d.replace(/-/g,'. ')+' · '+a.at(-1).v.replace(/^대명문화공장 (\d관).*/,'예스24스테이지 $1').replace('대학로 문화공간 이다','대학로 TOM'):'아직 못 본 공연'));if(a)b.append(el('em','',a.length+'번'));pict(b,'prop'+i,thProp(i));l.append(b)}r.append(l);$('dAlb').showModal()}
+function openAlb(){const r=$('tkA');r.replaceChildren();const m=new Map;for(const a of S.alb)m.set(a.w,[...(m.get(a.w)||[]),a]);r.append(el('p','note',S.alb.length?`지금까지 ${S.alb.length}번 관극했고, ${PLAYS.length}편 가운데 ${m.size}편을 만났어요.`:'아직 붙인 표가 없어요. 첫 공연을 보러 가요.'));const l=el('div','albl');for(const i of PLAYS){const w=WORKS[i],a=m.get(w[0]),b=btn('',a?'has':'',()=>{$('dAlb').close();L.swp=i;sw.i=i;sw.f=0;openShow()});b.append(el('b','',w[0]),el('small','',a?a.at(-1).d.replace(/-/g,'. ')+' · '+a.at(-1).v.replace(/^대명문화공장 (\d관).*/,'예스24스테이지 $1').replace('대학로 문화공간 이다','대학로 TOM'):'아직 못 본 공연'));if(a)b.append(el('em','',a.length+'번'));pict(b,'prop'+i,thProp(i));l.append(b)}r.append(l);$('dAlb').showModal()}
 
 /* ── 삐약이 실장님: 가게를 돌아다니다가, 부르면 뒤에 서서 머리를 만져 준다 ── */
 const npc9=id=>L.npc.find(x=>x[1]===id)?.[0],STP=[[0,-4.700],[0,-2.400],[2.100,-4.300],[-2.100,-4.200],[-1.300,-.7],[1.700,-.9],[.4,.9]],SAY9={brush:['삐:결 따라 살살 빗을게요, 삐약.','삐:엉킨 데는 끝부터 풀어야 안 아파요.','아… 졸려. 삐약 실장님 손, 아니 날개는 마법이야.'],massage:['삐:여기가 뭉쳤네요. 꾹, 꾸욱.','삐:두피가 말랑해야 분장도 잘 먹어요, 삐약.','으어어… 녹는다. 나 지금 녹고 있어.','동:토큰이 표정 좀 봐! 치즈 됐어!'],wash:['삐:거품 올라갑니다! 눈 꼭 감으세요, 삐약.','삐:물 온도 괜찮으세요?','보글보글. 구름을 뒤집어쓴 기분이야.'],dry:['삐:찬 바람으로 마무리할게요.'],dye:['삐:색이 골고루 들게 한 올씩 발라요.'],cut:['삐:싹둑. 앞머리는 1밀리만 더요, 삐약.']};
@@ -3234,9 +3298,18 @@ function vo9(){const W=innerWidth,H=innerHeight,t=bi9>=0?H*(W<700?.12:.19):$('ch
 
 /* 매 장면마다 */
 function crowd9(){const l=L.crd9??=(()=>{const a=[],c=[];ext.traverse(o=>{if(o.isInstancedMesh)a.push(o);if(o.isMesh&&o.castShadow)c.push(o)});return{a,c}})(),st=L.st!=null,v=st||L.rm==='h',k=st+':'+v;if(l.k===k)return;l.k=k;for(const o of l.a)o.visible=v;for(const o of l.c)o.castShadow=st;L.now=1}
+/* ═══ 가볍게 하기: 무거워지면 먼저 말하고, 무엇을 줄일지는 직접 고른다 ═══ */
+const LT9=[['o','창밖 거리','하늘만 남기고 건물을 쉬게 해요. 가장 많이 가벼워져요.'],['w','눈, 비, 꽃가루','날리는 것들을 멈춰요.'],['p','조금 부드러운 화질','그림이 살짝 덜 또렷해져요.']];
+function lih9(r){r.replaceChildren();for(const[k,n,d]of LT9){const b=el('button','sw9'),t=el('b','',n),on=!!S.lt?.[k];t.append(el('small','',d));b.type='button';b.setAttribute('role','switch');b.setAttribute('aria-checked',on);b.append(t,el('i','',on?'쉬는 중':'켜짐'));b.onclick=()=>{S.lt={...S.lt,[k]:on?0:1};save();lta9(k);lih9(r);tone(on?660:520,0,.12,.08)};r.append(b)}}
+function lta9(k){if(k==='p'&&R3&&!L.prf){L.pr=PRS()[0];R3.setPixelRatio(L.pr);const r=$('scene').getBoundingClientRect();size3(r.width,r.height)}LY9.ok=0;L.now=1;if(k==='w')paint()}
+/* 거리에 나갔을 때와 오는 길에는 거리를 꼭 보여준다 */
+function ltf9(){if(!ext)return;const h=!!S.lt?.o&&L.st==null&&!L.ride&&!L.sh&&!L.shot;if(h){if(ext.visible){ext.visible=false;L.exh=1;LY9.ok=0}}else if(L.exh&&!L.sh){L.exh=0;ext.visible=true;LY9.ok=0}if(S.lt?.w)for(const w of wins)w.snow.visible=w.rain.visible=false}
+/* 이미 스스로 낮출 만큼 낮췄는데도 느릴 때, 하루 한 번만 */
+function hvy9(){const d=iso();if(S.lth===d||L.hv9||L.sh||L.ride||L.mu||G9||D9||L.st!=null||document.querySelector('dialog[open]')||LT9.every(x=>S.lt?.[x[0]]))return;L.hv9=1;S.lth=d;save();lih9($('ltD'));$('dLt').showModal()}
+{const r=$('ltS');if(r)$('set').addEventListener('click',()=>lih9(r))}
 function bedcam9(){const w=L.rm==='h'&&(me.lie||me.u9&&at9())&&!me.path.length&&!S.fo&&!D9&&!L.cm&&L.st==null&&!L.sh&&!L.mu&&!L.fit&&sel<0;if(w&&!L.bc9){L.bc9=1;if(me.lie){FC[0]=me.x*.86;FC[1]=me.z-.2;zf=cam.aspect<1?.5:.55;ct.el=.86}else ucam9();aim()}else if(!w&&L.bc9){L.bc9=0;if(L.rm==='h'&&!S.fo&&!D9&&!L.cm&&L.st==null&&!L.sh&&!L.mu&&!L.fit&&sel<0)roomView()}}
-function hook10(ms,dt,s){if(L.vs)vst8(dt,s);bedcam9();step9u();crowd9();step9e(ms,s);rugv();step9g(s);const sh=!!L.shot;if(L.sg)L.sg.visible=!!L.sh&&!sh;for(const k in L.ac||{}){const g=L.ac[k].g;if(g)g.visible=k==='tb'?who.tor.visible:k==='th'?!L.hat9&&cur.prop!=='foam':true}if(sh){for(const n of L.npc)if(n[0].tl)for(const k in n[0].tl)n[0].tl[k].visible=false;return}if(L.rm===3&&(L.tvn??0)<ms){L.tvn=ms+6500;tv10(L.tvi=(L.tvi??-1)+1)}ppi10(ms,dt,s);jja10(ms,dt,s);if(L.mu)mu9(ms,dt,s);if(L.sh)try{show10(dt,s)}catch(x){if(!L.se9){L.se9=1;console.error(x)}}}
-$('vw').onclick=()=>{const o=$('side').classList.toggle('open');$('vw').setAttribute('aria-expanded',o)};addEventListener('click',e=>{if(e.target.closest?.('button')&&S.snd&&ac?.state==='running')tone(1240,0,.045,.022)},true);$('gDay').onclick=openDay;$('gShop').onclick=()=>{shI=null;openShop()};$('gPic').onclick=openPh;$('gTix').onclick=openAlb;$('shK').onclick=()=>{const p=L.sh;if(!p)return;{const e=p.tl?.at(-2)[0]??50;if(p.t>e+.5)return end10();if(p.tl)p.ph=p.tl.length-4;p.go=0;p.t=Math.max(p.t,e-.05)}};$('shB').onclick=()=>{if(L.sh&&!L.sh.qt){L.sh.clap=2.200;noise('clap',2.600);const h=el('span','fly');h.innerHTML=e9('clapping-hands');$('stage').append(h);setTimeout(()=>h.remove(),1700)}};$('muX').onclick=()=>muOff();$('muC').onclick=()=>{S.mu={};L.mu&&(L.mu.q=[],L.mu.c=null,L.mu.ap=0);who.fk=null;skin10();gsave();say('삐:클렌징 끝! 뽀득뽀득, 삐약.');muUi()};$('dShow').addEventListener('close',()=>{L.swp=null});
+function hook10(ms,dt,s){ltf9();if(L.vs)vst8(dt,s);bedcam9();step9u();crowd9();step9e(ms,s);rugv();step9g(s);const sh=!!L.shot;if(L.sg)L.sg.visible=!!L.sh&&!sh;for(const k in L.ac||{}){const g=L.ac[k].g;if(g)g.visible=k==='tb'?who.tor.visible:k==='th'?!L.hat9&&cur.prop!=='foam':true}if(sh){for(const n of L.npc)if(n[0].tl)for(const k in n[0].tl)n[0].tl[k].visible=false;return}if(L.rm===3&&(L.tvn??0)<ms){L.tvn=ms+6500;tv10(L.tvi=(L.tvi??-1)+1)}ppi10(ms,dt,s);jja10(ms,dt,s);if(L.mu)mu9(ms,dt,s);if(L.sh)try{show10(dt,s)}catch(x){if(!L.se9){L.se9=1;console.error(x)}}}
+$('vw').onclick=()=>{const o=$('side').classList.toggle('open');$('vw').setAttribute('aria-expanded',o)};addEventListener('click',e=>{if(e.target.closest?.('button')&&S.snd&&ac?.state==='running')tone(1240,0,.045,.022)},true);$('gDay').onclick=openDay;$('gShop').onclick=()=>{shI=null;openShop()};$('gPic').onclick=openPh;$('gTix').onclick=openAlb;$('shK').onclick=()=>{const p=L.sh;if(p)end10(p.t<(p.tl?.at(-2)[0]??50))};$('muX').onclick=()=>muOff();$('muC').onclick=()=>{S.mu={};L.mu&&(L.mu.q=[],L.mu.c=null,L.mu.ap=0);who.fk=null;skin10();gsave();say('삐:클렌징 끝! 뽀득뽀득, 삐약.');muUi()};$('dShow').addEventListener('close',()=>{L.swp=null});
 
 /* ── 설정과 시작 ── */
 const WXF={'2026-12-29':['sun',2,-4],'2026-12-30':['cloud',4,-3],'2026-12-31':['snow',3,-4],'2027-01-01':['sun',-6,-12],'2027-01-02':['snow',-3,-9],'2027-01-03':['snow',-1,-10],'2027-01-04':['snow',-2,-6],'2027-01-05':['snow',-3,-9]};
@@ -3531,7 +3604,7 @@ function acc9d(){const r=$('jwB');r.replaceChildren();const seg=el('div','seg');
  const pv=el('div','acp'),im=el('img');im.alt='';pv.append(im);try{im.src=accP9()}catch{}r.append(seg,pv);
  for(const[slot,n]of AS9[acT]){r.append(el('h4','',n));const l=el('div','shl'),none=!S.eq[slot]&&!(slot==='th'&&S.rb),z=btn('없음','ac0',()=>{S.eq[slot]='';if(slot==='th')S.rb=false;put9a()});z.setAttribute('aria-pressed',none);l.append(z);
   if(slot==='th'){const b=btn('빨간 리본','',()=>{S.rb=!S.rb;if(S.rb)S.ho=true;put9a()});b.insertAdjacentHTML('afterbegin',e9('ribbon'));b.classList.add('rbn');b.setAttribute('aria-pressed',!!S.rb);b.append(el('small','',S.rb?'달고 있어요':'가지고 있어요'));if(S.rb)b.classList.add('on');l.append(b)}
-  for(const i of ownS8(SHOP.filter(i=>i[2]===slot))){const own=S.own.includes(i[0]),on=onI(i),b=btn(i[3],'',()=>{if(own){S.eq[slot]=on?'':i[0];if(slot==='th'&&!on)S.ho=true;return put9a()}if((S.star||0)<i[4]){tone(220,0,.3);return msg9a('별이 '+(i[4]-(S.star||0))+'개 더 필요해요.')}if(!b.dataset.ok){b.dataset.ok=1;p.textContent='한 번 더 누르면 사요';return}S.star-=i[4];S.own.push(i[0]);S.eq[slot]=i[0];if(slot==='th')S.ho=true;[659,784,988,1319].forEach((f,j)=>tone(f,j*.08,.4,.12));hud();put9a()}),p=el('small','');shPic(b,i);if(own)p.textContent=on?'달고 있어요':'가지고 있어요';else{p.innerHTML=stp;p.append(i[4])}b.append(p);b.setAttribute('aria-pressed',on);if(on)b.classList.add('on');if(!own)b.classList.add('lk');l.append(b)}r.append(l)}
+  for(const i of ownS8(SHOP.filter(i=>i[2]===slot))){const own=S.own.includes(i[0]),on=onI(i),b=btn(i[3],'',()=>{if(own){S.eq[slot]=on?'':i[0];if(slot==='th'&&!on)S.ho=true;return put9a()}if((S.star||0)<i[4]){tone(220,0,.3);return msg9a('별 '+(i[4]-(S.star||0))+'개 더 모으면 달 수 있어요.')}S.own.push(i[0]);S.eq[slot]=i[0];if(slot==='th')S.ho=true;[659,784,988,1319].forEach((f,j)=>tone(f,j*.08,.4,.12));hud();put9a()}),p=el('small','');shPic(b,i);if(own)p.textContent=on?'달고 있어요':'가지고 있어요';else{p.innerHTML=stp;p.append((S.star||0)>=i[4]?'데려오기':i[4]+' 모으면')}b.append(p);b.setAttribute('aria-pressed',on);if(on)b.classList.add('on');if(!own)b.classList.add('lk');l.append(b)}r.append(l)}
  r.append(el('p','note','내 별 '+(S.star||0).toLocaleString()+'개 · 별 표시가 있는 건 아직 없는 장신구예요.'))}
 const msg9a=t=>{const n=$('jwB').querySelector('.note');if(n)n.textContent=t},put9a=()=>{L.ac9=1;gsave();look10();paint();tone(660,0,.2);const y=$('dJew').scrollTop;acc9d();$('dJew').scrollTop=y};
 /* 지금 모습을 미리 보기 */
@@ -3648,10 +3721,10 @@ const pvrun9=()=>{if(L.pv9)return;L.pv9=1;const f=()=>{const q=pvq9.shift();if(!
 /* 동그란 견본 */
 const sw9=(slot,c,k)=>{const n='g'+slot+(sw9.n=(sw9.n||0)+1),st=(x,y,r,f)=>`<path d="M${[...Array(10)].map((_,i)=>{const a=i*.6283-1.571,q=i%2?r*.45:r;return(x+Math.cos(a)*q).toFixed(1)+' '+(y+Math.sin(a)*q).toFixed(1)}).join('L')}Z" fill="${f}"/>`,B=slot==='wall'?[0,1,2,3].map(i=>`<rect x="${i*10}" width="10" height="40" fill="${c[i%2]}"/>`).join('')+`<path d="M0 32H40V40H0z" fill="#fff6ea"/>`:slot==='cur'?`<rect width="40" height="40" fill="${c[0]}"/>`+[5,15,25,35].map(x=>`<rect x="${x-2}" width="4.500" height="40" fill="${c[1]}"/>`).join('')+'<path d="M0 0H40V6H0z" fill="#e9b04a"/>':slot==='blk'?`<rect width="40" height="40" fill="${c[0]}"/><path d="M8 0h8v40H8zM24 0h8v40H24z" fill="${c[1]}"/><path d="M0 0H40V11H0z" fill="#fff6ea"/>`+st(13,24,6,c[2])+st(28,31,5,c[2]):k==='keys'?`<rect width="40" height="40" fill="${c[0]}"/><path d="M10 0V40M20 0V40M30 0V40" stroke="#cfc4b8" stroke-width="1.200"/><path d="M7 0h6v24H7zM17 0h6v24h-6zM27 0h6v24h-6z" fill="${c[1]}"/>`:k==='chk'?`<rect width="40" height="40" fill="${c[0]}"/><path d="M0 0h10v10H0zM20 0h10v10H20zM10 10h10v10H10zM30 10h10v10H30zM0 20h10v10H0zM20 20h10v10H20zM10 30h10v10H10zM30 30h10v10H30z" fill="${c[1]}"/>`:k==='book'?`<rect width="40" height="40" fill="#fff8ea"/><g stroke="#fffdf4" stroke-width="1"><rect x="3" y="8" width="11" height="17" rx="1.500" fill="#a9c6e8"/><rect x="15" y="6" width="11" height="17" rx="1.500" fill="#f6bfca"/><rect x="27" y="8" width="11" height="17" rx="1.500" fill="#f9d79a"/><rect x="9" y="25" width="11" height="17" rx="1.500" fill="#a8dacb"/><rect x="21" y="24" width="11" height="17" rx="1.500" fill="#cdbdec"/></g>`:k==='lp'?`<rect width="40" height="40" fill="#e6daf6"/><circle cx="20" cy="20" r="14.500" fill="#5d5576"/><circle cx="20" cy="20" r="11" fill="none" stroke="#8278a0"/><circle cx="20" cy="20" r="8.500" fill="none" stroke="#8278a0"/><circle cx="20" cy="20" r="5.500" fill="#f6bfca"/><circle cx="20" cy="20" r="1.200" fill="#5d5576"/>`:k==='berry'?`<rect width="40" height="40" fill="#fff0f3"/><path d="M20 32C8 25 9 13 16 13q4-2 8 0c7 0 8 12-4 19z" fill="${c[1]}"/><path d="M20 14l-6-4 5 0 1-4 1 4 5 0z" fill="${c[2]}"/><path d="M16 19v1.500M23 18.500v1.500M20 24v1.500" stroke="#fff6e2" stroke-width="1.600" stroke-linecap="round"/>`:k==='rain'?['#f9cfd8','#fbdcc2','#fdf0c4','#d3ebcf','#cde6f4','#dccff0'].map((f,i)=>`<rect y="${i*6.7}" width="40" height="7" fill="${f}"/>`).join('')+'<path d="M12 26a5 5 0 0 1 1-9.800 7 7 0 0 1 13-1 5.500 5.500 0 0 1 2 10.800z" fill="#fffdf8"/>':k==='sky'?`<rect width="40" height="40" fill="#c4e0f6"/><path d="M23 9a10 10 0 1 0 8 14A9 9 0 0 1 23 9z" fill="#ffe9a6"/>`+st(29,12,3.600,'#fffdf8')+st(11,29,3.200,'#ffe39a'):k==='flow'?`<rect width="40" height="40" fill="#dcebd4"/>`+[[14,14,'#fffdf8'],[28,20,'#f9cfd8'],[15,29,'#d5c4f0']].map(([X,Y,f])=>[0,1,2,3,4].map(i=>`<circle cx="${(X+Math.cos(i*1.257)*4.4).toFixed(1)}" cy="${(Y+Math.sin(i*1.257)*4.4).toFixed(1)}" r="3.400" fill="${f}"/>`).join('')+`<circle cx="${X}" cy="${Y}" r="2.600" fill="#ffe39a"/>`).join(''):k==='gr'?`<rect width="40" height="40" fill="${c[0]}"/><path d="M0 0h8v40H0zM16 0h8v40h-8zM32 0h8v40h-8z" fill="${c[1]}"/>`+st(12,14,4.500,'#fff')+st(28,27,4.500,c[2]):`<rect width="40" height="40" fill="${c[1]}"/><circle cx="20" cy="20" r="15" fill="${c[0]}"/>`+st(20,19,8,c[2]);return`<svg viewBox="0 0 40 40" aria-hidden="true"><defs><clipPath id="${n}"><circle cx="20" cy="20" r="18.500"/></clipPath></defs><g clip-path="url(#${n})">${B}</g><circle cx="20" cy="20" r="18.500" fill="none" stroke="#fffaf0" stroke-width="3"/><circle cx="20" cy="20" r="19.500" fill="none" stroke="#0002"/></svg>`};
 function cds9(r){const l=el('div','cgl');for(const[slot,nm,ds,dn,dc]of CG9){const now=SI[S.eq[slot]]?S.eq[slot]:'';let pk=cq9[slot]??now;if(pk&&!SI[pk])pk=now;const box9=el('section','cgc'),hd=el('div','cgh'),im=el('img','wt'),tx=el('div'),sw=el('div','cgs'),go=btn('','cgb');im.alt='';tx.append(el('b','',nm),el('p','',slot==='blk'&&!S.eq['f:x0']?'침대를 방에 꺼내 두면 덮은 모습도 볼 수 있어요.':ds));hd.append(im,tx);const OP=[['',dn,dc,0],...SHOP.filter(i=>i[2]===slot).map(i=>[i[0],i[3].split(' · ')[1]||i[3],i[6],i[4]])],bs=[];
-  const paint9=()=>{const o=OP.find(o=>o[0]===pk),own=!pk||S.own.includes(pk),on=pk===(SI[S.eq[slot]]?S.eq[slot]:''),need=own?0:Math.max(0,o[3]-(S.star||0));im.dataset.k=slot+':'+pk;im.alt=nm+' '+o[1]+' 미리 보기';const u=PVC9.get(pvk9(slot,pk));if(u){im.src=u;im.classList.remove('wt')}else{im.classList.add('wt');pvq9.push([slot,pk,im]);pvrun9()}bs.forEach((b,i)=>b.setAttribute('aria-pressed',OP[i][0]===pk));go.className='cgb '+(on?'on':need?'no':own?'us':'go2');go.disabled=on||!!need;go.replaceChildren();if(own)go.append(on?'지금 쓰고 있어요':'이걸로 바꾸기');else{go.innerHTML=stp;go.append(' '+o[3]+(need?' ':'개로 사서 바꾸기'));if(need)go.append(el('small','',need+'개 더 모으면 돼요'))}};
+  const paint9=()=>{const o=OP.find(o=>o[0]===pk),own=!pk||S.own.includes(pk),on=pk===(SI[S.eq[slot]]?S.eq[slot]:''),need=own?0:Math.max(0,o[3]-(S.star||0));im.dataset.k=slot+':'+pk;im.alt=nm+' '+o[1]+' 미리 보기';const u=PVC9.get(pvk9(slot,pk));if(u){im.src=u;im.classList.remove('wt')}else{im.classList.add('wt');pvq9.push([slot,pk,im]);pvrun9()}bs.forEach((b,i)=>b.setAttribute('aria-pressed',OP[i][0]===pk));go.className='cgb '+(on?'on':need?'no':own?'us':'go2');go.disabled=on||!!need;go.replaceChildren();if(own)go.append(on?'지금 쓰고 있어요':'이걸로 바꾸기');else{if(need){go.innerHTML=stp;go.append(' '+need+'개 더 모으면 돼요')}else go.append('데려와서 바꾸기')}};
   for(const o of OP){const b=btn('','',()=>{cq9[slot]=pk=o[0];tone(560+bs.indexOf(b)*40,0,.12,.08);paint9()});b.innerHTML=sw9(slot,o[2],o[0]?o[2][3]&&slot==='rug'?o[2][3]:'':slot==='rug'?'gr':'');b.append(el('span','',o[1]));if(o[0]&&S.own.includes(o[0]))b.classList.add('hv');bs.push(b);sw.append(b)}
-  go.onclick=()=>{const o=OP.find(o=>o[0]===pk),own=!pk||S.own.includes(pk);if(!own){if((S.star||0)<o[3])return;S.star-=o[3];S.own.push(pk);[659,784,988,1319].forEach((f,j)=>tone(f,j*.08,.4,.12));say(pick(['와, 방이 새로 태어난 것 같아!','골라 줘서 고마워. 마음에 쏙 들어!','동:새 색깔 냄새! 데굴데굴 해 볼래!']))}else tone(660,0,.3);S.eq[slot]=pk;gsave();hud();look10();const y=$('dShop').scrollTop;openShop();$('dShop').scrollTop=y};
-  paint9();box9.append(hd,sw,go);l.append(box9)}r.append(l,el('p','note','색을 누르면 우리 방에 입힌 모습을 먼저 볼 수 있어요. 별은 바꾸기를 눌러야 써요.'))}
+  go.onclick=()=>{const o=OP.find(o=>o[0]===pk),own=!pk||S.own.includes(pk);if(!own){if((S.star||0)<o[3])return;S.own.push(pk);[659,784,988,1319].forEach((f,j)=>tone(f,j*.08,.4,.12));say(pick(['와, 방이 새로 태어난 것 같아!','골라 줘서 고마워. 마음에 쏙 들어!','동:새 색깔 냄새! 데굴데굴 해 볼래!']))}else tone(660,0,.3);S.eq[slot]=pk;gsave();hud();look10();const y=$('dShop').scrollTop;openShop();$('dShop').scrollTop=y};
+  paint9();box9.append(hd,sw,go);l.append(box9)}r.append(l,el('p','note','색을 누르면 우리 방에 입힌 모습을 먼저 볼 수 있어요. 별은 모으기만 하고 줄지 않아요.'))}
 
 /* ── 처음 온 날의 집 구경 ── */
 const TU9=[
